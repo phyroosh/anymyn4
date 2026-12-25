@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_010874d5ef26",
+  "seriesSlug": "learn-money-like-a-baby-longform",
+  "seriesTitle": "Learn Money Like a Baby (Long-Form)",
+  "episodeId": "ep_5145bb1268ce",
+  "partNumber": 4,
+  "projectSlug": "learn-money-long-part-4",
+  "episodeTitle": "Why Buying a House Costs Double What You Think",
+  "centralTopic": "How buying a house vs renting works from zero: 30-year mortgage amortization (~7.0% Freddie Mac 2026 range), Year-1 interest split (88% to bank), three hidden ownership ghost leaks (property tax, insurance, maintenance), closing costs (CFPB 2%-5% buyer + ~6% seller), and the 28% safe housing rule + 7-year stay rule",
+  "uniqueAngle": "The Giant Brick Castle vs The Light Backpack Tent: uncovering why a $300,000 30-year loan costs over $700,000, why roof ghosts leak cash every month, and when renting actually beats buying",
+  "hook": "Walk up to a shiny house with a three-hundred-thousand-dollar sticker. Sign the loan... and watch seven hundred thousand bucks vanish out of your wallet!",
+  "mainTakeaway": "Count the hidden interest pipe and three roof leaks before buying, stay seven-plus years to beat closing fees, and cap housing under twenty-eight percent of your paycheck.",
+  "topicsCovered": [
+    "Buying a House",
+    "Rent vs Buy",
+    "Mortgage Amortization",
+    "Hidden Home Costs",
+    "28 Percent Rule"
+  ],
+  "episodeSummary": "",
+  "projectDir": null,
+  "artifacts": {
+    "scriptPath": null,
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [],
+    "calculationsPath": null,
+    "voiceoverPath": null,
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": null,
+    "youtubeMetadataPath": null
+  },
+  "youtube": {
+    "videoId": "9lVUnhalqZ8",
+    "url": "https://youtu.be/9lVUnhalqZ8",
+    "publicationStatus": "published",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-17T06:39:14.951Z",
+  "updatedAt": "2026-12-25T12:37:47.691Z",
+  "completedAt": "2026-12-18T12:58:27.863Z"
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_d9c14b45546d",
+  "seriesSlug": "learn-money-like-a-baby",
+  "seriesTitle": "Learn Money Like a Baby",
+  "episodeId": "ep_8a52fcb6fa89",
+  "partNumber": 1,
+  "projectSlug": "learn-money-part-1",
+  "episodeTitle": "What Money Actually Is (The Pizza-Ticket Trick)",
+  "centralTopic": "What money actually is: solving the barter swap problem as trusted work tickets, and why printing extra tickets without making extra stuff shrinks what each ticket buys",
+  "uniqueAngle": "Barter Swap Freeze vs. Thank-You Tickets & Photocopied Pizza Tickets: money has zero taste, works as a trusted work ticket everyone accepts, and loses buying power if tickets multiply faster than real pizzas",
+  "hook": "Why can a tiny piece of green paper... buy an entire hot cheesy pizza?",
+  "mainTakeaway": "Money isn't magic—it's just a thank-you ticket for helping someone, and it only stays strong when the tickets match real stuff.",
+  "topicsCovered": [
+    "What Is Money",
+    "Barter System",
+    "Double Coincidence of Wants",
+    "Medium of Exchange",
+    "Money Supply & Purchasing Power"
+  ],
+  "episodeSummary": "",
+  "projectDir": null,
+  "artifacts": {
+    "scriptPath": null,
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [],
+    "calculationsPath": null,
+    "voiceoverPath": null,
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": null,
+    "youtubeMetadataPath": null
+  },
+  "youtube": {
+    "videoId": "9l1GanlXGw8",
+    "url": "https://youtu.be/9l1GanlXGw8",
+    "publicationStatus": "published",
+    "playlistId": null
+  },
+  "status": "published",
+  "statusLabel": "Published",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-05T10:40:29.151Z",
+  "updatedAt": "2026-12-25T12:37:47.522Z",
+  "completedAt": "2026-12-05T11:59:15.810Z"
+}

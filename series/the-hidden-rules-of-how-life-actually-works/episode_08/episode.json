@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_951b2db673fb",
+  "seriesSlug": "the-hidden-rules-of-how-life-actually-works",
+  "seriesTitle": "The Hidden Rules of How Life Actually Works",
+  "episodeId": "ep_a7e2927aee74",
+  "partNumber": 8,
+  "projectSlug": "lifethings-part-8",
+  "episodeTitle": "Why Future-You Feels Like a Total Stranger",
+  "centralTopic": "Future Self-Continuity & the Future-Self Stranger Trap (Ersner-Hershfield et al. 2009 SCAN fMRI study; Hershfield, Goldstein et al. 2011 JMR VR age-progression study): why the brain treats future-you like a stranger, and how seeing/helping future-you doubles long-term saving ($172 vs $80-$84)",
+  "uniqueAngle": "The Stranger Mask & Heavy Backpack: your brain hides Tomorrow-You behind a stranger's mask—give Tomorrow-You a 60-second high-five tonight so they become your teammate",
+  "hook": "Ever stay up way too late scrolling... and dump all the sleepy misery on morning-you at seven?",
+  "mainTakeaway": "Stop treating Tomorrow-You like a stranger across the street. Give Future-You one 60-second high-five tonight so they feel like your favorite teammate.",
+  "topicsCovered": [
+    "Future Self Continuity",
+    "Procrastination",
+    "Self Control",
+    "Behavioral Psychology",
+    "Habits"
+  ],
+  "episodeSummary": "",
+  "projectDir": null,
+  "artifacts": {
+    "scriptPath": null,
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [],
+    "calculationsPath": null,
+    "voiceoverPath": null,
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": null,
+    "youtubeMetadataPath": null
+  },
+  "youtube": {
+    "videoId": "L07YFIyQmfg",
+    "url": "https://youtu.be/L07YFIyQmfg",
+    "publicationStatus": "published",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-17T05:22:50.333Z",
+  "updatedAt": "2026-12-25T12:37:47.664Z",
+  "completedAt": "2026-12-17T05:41:53.747Z"
+}

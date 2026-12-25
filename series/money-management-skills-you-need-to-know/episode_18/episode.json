@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_a5ed2045a057",
+  "seriesSlug": "money-management-skills-you-need-to-know",
+  "seriesTitle": "Money Management Skills You Need to Know",
+  "episodeId": "ep_95fa35137bba",
+  "partNumber": 18,
+  "projectSlug": "money-management-part-18",
+  "episodeTitle": "Why You Keep Throwing Cash at Bad Buys",
+  "centralTopic": "The Sunk-Cost Money Trap (Arkes & Blumer 1985): why 54% of people choose worse $100 plans over better $50 plans and keep pouring cash into broken cars, unused memberships, and bad buys just because they already paid",
+  "uniqueAngle": "The Awful Movie Ticket & Broken Bike Toy: your old twenty-dollar bill is already gone forever—don't waste new Saturdays or new repair cash rescuing a dead ticket",
+  "hook": "Ever force yourself to sit through an awful movie... just because you already bought the ticket?",
+  "mainTakeaway": "Old cash is gone forever. Ask: if someone handed me this for free today, would I pick it? If no, walk away and keep your wallet safe.",
+  "topicsCovered": [
+    "Sunk Cost Fallacy",
+    "Behavioral Economics",
+    "Smart Spending",
+    "Money Traps",
+    "Decision Making"
+  ],
+  "episodeSummary": "",
+  "projectDir": null,
+  "artifacts": {
+    "scriptPath": null,
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [],
+    "calculationsPath": null,
+    "voiceoverPath": null,
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": null,
+    "youtubeMetadataPath": null
+  },
+  "youtube": {
+    "videoId": "dlHX_yp-ZbQ",
+    "url": "https://youtu.be/dlHX_yp-ZbQ",
+    "publicationStatus": "published",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-17T04:40:53.079Z",
+  "updatedAt": "2026-12-25T12:37:47.620Z",
+  "completedAt": "2026-12-17T04:54:24.795Z"
+}

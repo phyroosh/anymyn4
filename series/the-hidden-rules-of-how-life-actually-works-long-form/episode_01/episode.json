@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_0acf4afa45c6",
+  "seriesSlug": "the-hidden-rules-of-how-life-actually-works-long-form",
+  "seriesTitle": "The Hidden Rules of How Life Actually Works (Long-Form)",
+  "episodeId": "ep_55d949b6e368",
+  "partNumber": 1,
+  "projectSlug": "lifethings-long-part-1",
+  "episodeTitle": "Why Your Brain Delays Easy Tasks (And How to Fix It)",
+  "centralTopic": "Mood-repair procrastination (Sirois & Pychyl 2013), action-before-motivation, habit automaticity (Wood et al. 2002 ~43%, Lally et al. 2010 median 66 days), 20-second friction design, and If-Then implementation intentions (Gollwitzer 1999)",
+  "uniqueAngle": "The Foggy Monster Door vs Train Tracks: your brain avoids tiny tasks to dodge bad feelings—use a 2-minute cold engine key and If-Then train tracks to make starting automatic",
+  "hook": "Staring at one five-minute chore on your desk... while suddenly scrubbing the entire kitchen counter instead?",
+  "mainTakeaway": "Procrastination is mood repair, not laziness: shrink the start to two effortless minutes, remove 20 seconds of friction, and lay one clear If-Then track.",
+  "topicsCovered": [
+    "Procrastination Science",
+    "Mood Repair",
+    "Habit Formation",
+    "Friction Design",
+    "Implementation Intentions"
+  ],
+  "episodeSummary": "",
+  "projectDir": null,
+  "artifacts": {
+    "scriptPath": null,
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [],
+    "calculationsPath": null,
+    "voiceoverPath": null,
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-lite-tts",
+    "finalVideoPath": null,
+    "youtubeMetadataPath": null
+  },
+  "youtube": {
+    "videoId": "ZdW1yr5j8ow",
+    "url": "https://youtu.be/ZdW1yr5j8ow",
+    "publicationStatus": "published",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-17T05:36:56.157Z",
+  "updatedAt": "2026-12-25T12:37:47.541Z",
+  "completedAt": "2026-12-17T06:20:58.220Z"
+}

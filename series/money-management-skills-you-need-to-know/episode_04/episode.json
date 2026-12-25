@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_a5ed2045a057",
+  "seriesSlug": "money-management-skills-you-need-to-know",
+  "seriesTitle": "Money Management Skills You Need to Know",
+  "episodeId": "ep_f4e252c6ae96",
+  "partNumber": 4,
+  "projectSlug": "money-management-part-4",
+  "episodeTitle": "The Silent Thief: Lifestyle Creep",
+  "centralTopic": "Defeating Lifestyle Inflation and the Hedonic Treadmill via the 50% Raise Rule",
+  "uniqueAngle": "The Upward Ratchet Gear vs The Proportional Splitter Valve: Splitting every salary raise 50/50 to build ₹8 Lakhs in extra wealth while upgrading lifestyle guilt-free",
+  "hook": "Getting a twenty thousand rupee raise might be the most expensive mistake you ever make.",
+  "mainTakeaway": "Split every salary increase in half on Day 1 — 50% to Future You, 50% to lifestyle upgrades — building ₹8 Lakhs extra in 5 years while keeping your emergency runway secure.",
+  "topicsCovered": [
+    "Lifestyle Creep",
+    "Hedonic Treadmill",
+    "The 50% Raise Rule",
+    "Ratchet Effect",
+    "Emergency Buffer Protection"
+  ],
+  "episodeSummary": "",
+  "projectDir": null,
+  "artifacts": {
+    "scriptPath": null,
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [],
+    "calculationsPath": null,
+    "voiceoverPath": null,
+    "voiceId": "PmelHiOxd6s1PUEdOmwF",
+    "voiceModel": "eleven_multilingual_v2",
+    "finalVideoPath": null,
+    "youtubeMetadataPath": null
+  },
+  "youtube": {
+    "videoId": null,
+    "url": null,
+    "publicationStatus": "not_uploaded",
+    "playlistId": null
+  },
+  "status": "voiceover_generated",
+  "statusLabel": "Voiceover Generated",
+  "isProduced": false,
+  "isInProgress": true,
+  "qcPassed": false,
+  "lastError": null,
+  "createdAt": "2026-11-16T06:48:17.849Z",
+  "updatedAt": "2026-12-25T07:14:06.223Z",
+  "completedAt": null
+}

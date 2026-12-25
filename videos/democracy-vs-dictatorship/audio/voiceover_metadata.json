@@ -1,0 +1,30 @@
+{
+  "projectSlug": "democracy-vs-dictatorship",
+  "channelKey": null,
+  "voicePreset": null,
+  "provider": "gemini-tts",
+  "modelId": "gemini-3.8-flash-tts",
+  "voiceId": "en-us-mako",
+  "voiceName": "Mako \u2014 Energetic and colorful, Low pitch",
+  "style": "Intense dramatic",
+  "temperature": null,
+  "languageCode": "en-US",
+  "mimeType": "audio/wav",
+  "chunkCount": 1,
+  "scriptSource": "/home/phyroosh/anymyn4/videos/democracy-vs-dictatorship/voiceover/elevenlabs_script.txt",
+  "scriptFingerprint": "1c6462554fcfb3badc5bb28f3dff7a1bdea5dc127704008d68aee6a8519a3b3d",
+  "characterCount": 305,
+  "wordCount": 50,
+  "duration": 24.06,
+  "durationSec": 24.06,
+  "audioFormat": "mp3_44100_192",
+  "qc": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 24.06,
+    "sizeBytes": 579335
+  },
+  "status": "ready",
+  "generatedAt": "2026-12-25T09:21:50.568614+00:00"
+}

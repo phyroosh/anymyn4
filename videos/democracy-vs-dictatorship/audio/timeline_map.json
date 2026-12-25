@@ -1,0 +1,74 @@
+{
+  "tempo": 1.15,
+  "leadIn": 0.14,
+  "totalDuration": 20.0,
+  "speechEnd": 19.99,
+  "segments": [
+    {
+      "id": 1,
+      "slug": "hook_vs",
+      "srcStart": 0.0,
+      "srcEnd": 4.38,
+      "timelineStart": 0.14,
+      "timelineEnd": 3.956,
+      "duration": 3.816,
+      "startFrame": 8,
+      "endFrame": 237
+    },
+    {
+      "id": 2,
+      "slug": "democracy",
+      "srcStart": 4.64,
+      "srcEnd": 8.4,
+      "timelineStart": 4.176,
+      "timelineEnd": 7.457,
+      "duration": 3.281,
+      "startFrame": 251,
+      "endFrame": 447
+    },
+    {
+      "id": 3,
+      "slug": "dictatorship",
+      "srcStart": 8.88,
+      "srcEnd": 12.02,
+      "timelineStart": 7.677,
+      "timelineEnd": 10.417,
+      "duration": 2.74,
+      "startFrame": 461,
+      "endFrame": 625
+    },
+    {
+      "id": 4,
+      "slug": "laws_control",
+      "srcStart": 12.88,
+      "srcEnd": 15.7,
+      "timelineStart": 10.637,
+      "timelineEnd": 13.092,
+      "duration": 2.455,
+      "startFrame": 638,
+      "endFrame": 786
+    },
+    {
+      "id": 5,
+      "slug": "silence_stay",
+      "srcStart": 16.2,
+      "srcEnd": 19.98,
+      "timelineStart": 13.312,
+      "timelineEnd": 16.609,
+      "duration": 3.297,
+      "startFrame": 799,
+      "endFrame": 997
+    },
+    {
+      "id": 6,
+      "slug": "many_vs_one",
+      "srcStart": 20.36,
+      "srcEnd": 23.98,
+      "timelineStart": 16.829,
+      "timelineEnd": 19.99,
+      "duration": 3.161,
+      "startFrame": 1010,
+      "endFrame": 1199
+    }
+  ]
+}

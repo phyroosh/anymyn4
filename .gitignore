@@ -1,0 +1,45 @@
+node_modules
+dist
+.DS_Store
+.env
+scripts/media/.venv
+**/__pycache__
+*.pyc
+public/assets/.cache
+
+# ANYMYN Control Center, local state, credentials & heavy episode media
+studio/control-center/node_modules
+studio/control-center/dist
+studio/control-center/data
+studio/renders
+*.db
+*.db-wal
+*.db-shm
+client_secret*.json
+
+# Ignore rendered/output videos and generated voiceover audio
+out
+videos/**/out
+videos/**/renders
+videos/**/qc/frames
+videos/**/*.mp4
+videos/**/*.mov
+videos/**/*.mkv
+videos/**/*.webm
+videos/**/audio/*.mp3
+videos/**/audio/*.wav
+videos/**/audio/*.aac
+videos/**/audio/*.m4a
+videos/**/audio/*.ogg
+videos/**/audio/*.flac
+public/audio/**/*.mp3
+public/audio/**/*.wav
+public/audio/**/*.aac
+public/audio/**/*.m4a
+public/audio/**/*.ogg
+public/audio/**/*.flac
+
+# Keep sound effects if added
+!public/sfx/**
+!public/sound-effects/**
+backups/

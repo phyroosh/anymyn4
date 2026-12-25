@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_a5ed2045a057",
+  "seriesSlug": "money-management-skills-you-need-to-know",
+  "seriesTitle": "Money Management Skills You Need to Know",
+  "episodeId": "ep_4c8548cf54b9",
+  "partNumber": 17,
+  "projectSlug": "money-management-part-17",
+  "episodeTitle": "The Fake-Sale Trick: Why '50% Off' Still Empties Your Wallet",
+  "centralTopic": "Deceptive retail reference pricing (FTC 16 CFR Part 233) and price anchoring: why a crossed-out $100 tag next to $50 SALE triggers an illusion of winning $50, and how skipping two $50 impulse deals a month compounds over 20 years",
+  "uniqueAngle": "The Crossed-Out Price Sticker Toy: a store prints $100 on a $50 jacket and yells HALF OFF so you feel like you won $50—even though your piggy bank just lost $50 on something you were not shopping for",
+  "hook": "See a giant red half-off sticker and feel like you just won fifty bucks? Wait—your wallet just got tricked!",
+  "mainTakeaway": "You don't save fifty bucks by spending fifty bucks. Erase the crossed-out price in your head, wait one day, and ask: would I happily pay full cash for this right now?",
+  "topicsCovered": [
+    "Anchoring Bias",
+    "Deceptive Pricing",
+    "Impulse Spending",
+    "Retail Psychology",
+    "Smart Shopping"
+  ],
+  "episodeSummary": "",
+  "projectDir": null,
+  "artifacts": {
+    "scriptPath": null,
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [],
+    "calculationsPath": null,
+    "voiceoverPath": null,
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": null,
+    "youtubeMetadataPath": null
+  },
+  "youtube": {
+    "videoId": "Wb5J8ZtVKW0",
+    "url": "https://youtu.be/Wb5J8ZtVKW0",
+    "publicationStatus": "published",
+    "playlistId": null
+  },
+  "status": "published",
+  "statusLabel": "Published",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-10T06:34:32.410Z",
+  "updatedAt": "2026-12-25T12:37:47.616Z",
+  "completedAt": "2026-12-10T06:50:37.466Z"
+}

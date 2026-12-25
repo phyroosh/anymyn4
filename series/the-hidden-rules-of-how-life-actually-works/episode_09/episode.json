@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_951b2db673fb",
+  "seriesSlug": "the-hidden-rules-of-how-life-actually-works",
+  "seriesTitle": "The Hidden Rules of How Life Actually Works",
+  "episodeId": "ep_695a85d02417",
+  "partNumber": 9,
+  "projectSlug": "lifethings-part-9",
+  "episodeTitle": "Why Every 20-Minute Task Takes Two Hours",
+  "centralTopic": "The Planning Fallacy (Buehler, Griffin & Ross 1994): why people predict 27.4 best-case days and 33.9 typical days for projects that actually take 55.5 days (>2x longer, under 30% finishing on time), why the brain measures with an optimistic inside-view ruler, and the Outside-View Last-Time Check + Double-the-Clock fix",
+  "uniqueAngle": "The Stretchy Toy Ruler Inside Your Head: your brain uses a sunny one-inch ruler that erases traffic lights and flat tires—ask how long it took LAST time and double your clock",
+  "hook": "Think a quick twenty-minute errand will wrap up before lunch... and suddenly half your afternoon is gone?",
+  "mainTakeaway": "Stop trusting your brain's sunny guess. Check how long a task actually took last time and double your timer before you start.",
+  "topicsCovered": [
+    "Planning Fallacy",
+    "Time Management",
+    "Behavioral Psychology",
+    "Procrastination",
+    "Productivity"
+  ],
+  "episodeSummary": "",
+  "projectDir": null,
+  "artifacts": {
+    "scriptPath": null,
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [],
+    "calculationsPath": null,
+    "voiceoverPath": null,
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": null,
+    "youtubeMetadataPath": null
+  },
+  "youtube": {
+    "videoId": "BdFSx5ZBE4I",
+    "url": "https://youtu.be/BdFSx5ZBE4I",
+    "publicationStatus": "published",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-17T06:42:37.416Z",
+  "updatedAt": "2026-12-25T12:37:47.668Z",
+  "completedAt": "2026-12-18T13:22:28.131Z"
+}

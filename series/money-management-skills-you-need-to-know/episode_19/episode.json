@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_a5ed2045a057",
+  "seriesSlug": "money-management-skills-you-need-to-know",
+  "seriesTitle": "Money Management Skills You Need to Know",
+  "episodeId": "ep_87dfae5ade30",
+  "partNumber": 19,
+  "projectSlug": "money-management-part-19",
+  "episodeTitle": "Why Your Big Bank Only Pays Fifty Cents",
+  "centralTopic": "The Sleepy Bank Trap: why big US banks pay 0.01% APY ($0.50/yr on $5,000) while 3.7% BLS CPI inflation shrinks buying power by ~$178, versus FDIC-insured High-Yield Savings at 4.00% APY ($200/yr — 400x more)",
+  "uniqueAngle": "The Sleepy Bear Bank vs The Awake Bee Jar: your ,000 naps in a giant bank earning fifty cents while an invisible mouse nibbles 80 of snacks—slide it to an awake FDIC-safe jar and collect 00 instead",
+  "hook": "Drop five thousand bucks in a giant famous bank... and wait a whole year. Guess your reward? Fifty cents!",
+  "mainTakeaway": "Move idle emergency cash out of 0.01% big-bank checking or savings into an FDIC-insured high-yield savings jar paying ~4% APY.",
+  "topicsCovered": [
+    "High-Yield Savings",
+    "Bank Interest",
+    "Inflation",
+    "Emergency Fund",
+    "Smart Saving"
+  ],
+  "episodeSummary": "",
+  "projectDir": null,
+  "artifacts": {
+    "scriptPath": null,
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [],
+    "calculationsPath": null,
+    "voiceoverPath": null,
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-lite-tts",
+    "finalVideoPath": null,
+    "youtubeMetadataPath": null
+  },
+  "youtube": {
+    "videoId": "kq4X5-a2TX0",
+    "url": "https://youtu.be/kq4X5-a2TX0",
+    "publicationStatus": "published",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-17T06:33:07.643Z",
+  "updatedAt": "2026-12-25T12:37:47.624Z",
+  "completedAt": "2026-12-18T11:53:50.028Z"
+}

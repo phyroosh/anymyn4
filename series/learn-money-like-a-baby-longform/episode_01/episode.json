@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_010874d5ef26",
+  "seriesSlug": "learn-money-like-a-baby-longform",
+  "seriesTitle": "Learn Money Like a Baby (Long-Form)",
+  "episodeId": "ep_259f41adb9a8",
+  "partNumber": 1,
+  "projectSlug": "learn-money-long-part-1",
+  "episodeTitle": "The Whole Money Game From Zero (4 Rules Nobody Taught You)",
+  "centralTopic": "How cash shrinks over time, why normal bank accounts lag behind, how credit card debt snowballs backward, and how a simple 3-jar system + 500-company basket builds wealth",
+  "uniqueAngle": "The 4-Part Money Engine: Shrinking Grocery Cart -> Bank Drip vs Shield -> Uphill Debt Snowball -> 500-Company Rolling Snowball -> 3 Kitchen Jars",
+  "hook": "Imagine locking a crisp hundred-dollar bill inside a glass box for ten years. Nobody steals a single penny—yet half your snacks vanish anyway. Wait... how?",
+  "mainTakeaway": "Cash sitting still slowly melts, debt makes snowballs roll over you, and splitting every dollar into three simple jars puts time on your side.",
+  "topicsCovered": [
+    "Inflation",
+    "High-Yield Savings",
+    "Credit Card Debt",
+    "Index Fund Compounding",
+    "Three-Jar Budgeting"
+  ],
+  "episodeSummary": "",
+  "projectDir": null,
+  "artifacts": {
+    "scriptPath": null,
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [],
+    "calculationsPath": null,
+    "voiceoverPath": null,
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": null,
+    "youtubeMetadataPath": null
+  },
+  "youtube": {
+    "videoId": "rWNeUXp9y5A",
+    "url": "https://youtu.be/rWNeUXp9y5A",
+    "publicationStatus": "published",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-09T07:50:06.564Z",
+  "updatedAt": "2026-12-25T12:37:47.682Z",
+  "completedAt": "2026-12-14T13:43:32.927Z"
+}

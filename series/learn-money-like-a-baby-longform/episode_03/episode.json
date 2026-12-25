@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_010874d5ef26",
+  "seriesSlug": "learn-money-like-a-baby-longform",
+  "seriesTitle": "Learn Money Like a Baby (Long-Form)",
+  "episodeId": "ep_d1468cddfde0",
+  "partNumber": 3,
+  "projectSlug": "learn-money-long-part-3",
+  "episodeTitle": "How the Stock Market Actually Works From Zero",
+  "centralTopic": "How the stock market and index investing work from zero: company ownership slices, why 89.5% of pro pickers lag the S&P 500 over 15 years (SPIVA 2024), why market crashes act as clearance sales for steady monthly buyers, and how a 1% fee vs 0.03% quietly drains tens of thousands over 30 years",
+  "uniqueAngle": "The 500-Stand Street Basket Toy: turning flashing red-and-green Wall Street charts into neighborhood stores, clearance-sale price drops, and a fee-free oak tree",
+  "hook": "Why do grown-ups stare at flashing green and red arrows all day... and yell that millions of dollars vanished overnight?",
+  "mainTakeaway": "Stop trying to guess one hot stock. Buy the whole 500-company street basket every month, treat red crash days like clearance sales, and guard against sneaky 1% fees.",
+  "topicsCovered": [
+    "Stock Market Basics",
+    "Index Funds",
+    "Market Crashes",
+    "Dollar Cost Averaging",
+    "Expense Ratio Fees"
+  ],
+  "episodeSummary": "",
+  "projectDir": null,
+  "artifacts": {
+    "scriptPath": null,
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [],
+    "calculationsPath": null,
+    "voiceoverPath": null,
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": null,
+    "youtubeMetadataPath": null
+  },
+  "youtube": {
+    "videoId": "D7FwgmEegbQ",
+    "url": "https://youtu.be/D7FwgmEegbQ",
+    "publicationStatus": "published",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-17T04:56:29.957Z",
+  "updatedAt": "2026-12-25T12:37:47.686Z",
+  "completedAt": "2026-12-17T05:35:49.144Z"
+}

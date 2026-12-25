@@ -1,0 +1,831 @@
+{
+  "source": "openai-whisper-small-word-timestamps",
+  "language": "en",
+  "fps": 60,
+  "audio_duration_sec": 24.06,
+  "total_frames": 1444,
+  "transcript": "Democracy versus dictatorship. One simple difference. In a democracy, power belongs to the people. You vote. In a dictatorship, one ruler holds all the power. Democracies follow laws and share control. Dictators silence critics and stay as long as they want. One is ruled by many. The other by one.",
+  "total_words": 50,
+  "speech_end_sec": 23.92,
+  "emphasis_threshold_dbfs": -20.28,
+  "words": [
+    {
+      "word": "Democracy",
+      "start_sec": 0.0,
+      "end_sec": 0.56,
+      "duration_sec": 0.56,
+      "probability": 0.558,
+      "start_frame": 0,
+      "end_frame": 34,
+      "rms_dbfs": -18.35,
+      "markers": [
+        "[P]",
+        "[S]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "versus",
+      "start_sec": 0.56,
+      "end_sec": 1.28,
+      "duration_sec": 0.72,
+      "probability": 0.739,
+      "start_frame": 34,
+      "end_frame": 77,
+      "rms_dbfs": -25.56,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "dictatorship.",
+      "start_sec": 1.28,
+      "end_sec": 1.88,
+      "duration_sec": 0.6,
+      "probability": 0.879,
+      "start_frame": 77,
+      "end_frame": 113,
+      "rms_dbfs": -26.22,
+      "markers": [
+        "[P]",
+        "[S]",
+        "[~]"
+      ],
+      "pause_after_ms": 760,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "One",
+      "start_sec": 2.64,
+      "end_sec": 3.14,
+      "duration_sec": 0.5,
+      "probability": 0.981,
+      "start_frame": 158,
+      "end_frame": 188,
+      "rms_dbfs": -21.74,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "simple",
+      "start_sec": 3.14,
+      "end_sec": 3.82,
+      "duration_sec": 0.68,
+      "probability": 0.984,
+      "start_frame": 188,
+      "end_frame": 229,
+      "rms_dbfs": -24.85,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "difference.",
+      "start_sec": 3.82,
+      "end_sec": 4.34,
+      "duration_sec": 0.52,
+      "probability": 0.999,
+      "start_frame": 229,
+      "end_frame": 260,
+      "rms_dbfs": -27.43,
+      "markers": [
+        "[P]",
+        "[S]",
+        "[~]"
+      ],
+      "pause_after_ms": 340,
+      "pause_symbol": "[\u25ae]"
+    },
+    {
+      "word": "In",
+      "start_sec": 4.68,
+      "end_sec": 4.86,
+      "duration_sec": 0.18,
+      "probability": 0.799,
+      "start_frame": 281,
+      "end_frame": 292,
+      "rms_dbfs": -17.29,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "a",
+      "start_sec": 4.86,
+      "end_sec": 4.94,
+      "duration_sec": 0.08,
+      "probability": 0.956,
+      "start_frame": 292,
+      "end_frame": 296,
+      "rms_dbfs": -18.46,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "democracy,",
+      "start_sec": 4.94,
+      "end_sec": 5.4,
+      "duration_sec": 0.46,
+      "probability": 0.999,
+      "start_frame": 296,
+      "end_frame": 324,
+      "rms_dbfs": -18.86,
+      "markers": [
+        "[P]",
+        "[S]",
+        "[!]"
+      ],
+      "pause_after_ms": 380,
+      "pause_symbol": "[\u25ae]"
+    },
+    {
+      "word": "power",
+      "start_sec": 5.78,
+      "end_sec": 6.1,
+      "duration_sec": 0.32,
+      "probability": 0.997,
+      "start_frame": 347,
+      "end_frame": 366,
+      "rms_dbfs": -19.75,
+      "markers": [
+        "[P]",
+        "[S]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "belongs",
+      "start_sec": 6.1,
+      "end_sec": 6.54,
+      "duration_sec": 0.44,
+      "probability": 0.997,
+      "start_frame": 366,
+      "end_frame": 392,
+      "rms_dbfs": -19.11,
+      "markers": [
+        "[P]",
+        "[S]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "to",
+      "start_sec": 6.54,
+      "end_sec": 6.8,
+      "duration_sec": 0.26,
+      "probability": 1.0,
+      "start_frame": 392,
+      "end_frame": 408,
+      "rms_dbfs": -25.54,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "the",
+      "start_sec": 6.8,
+      "end_sec": 6.9,
+      "duration_sec": 0.1,
+      "probability": 0.998,
+      "start_frame": 408,
+      "end_frame": 414,
+      "rms_dbfs": -28.91,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "people.",
+      "start_sec": 6.9,
+      "end_sec": 7.2,
+      "duration_sec": 0.3,
+      "probability": 0.996,
+      "start_frame": 414,
+      "end_frame": 432,
+      "rms_dbfs": -31.5,
+      "markers": [
+        "[P]",
+        "[~]"
+      ],
+      "pause_after_ms": 580,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "You",
+      "start_sec": 7.78,
+      "end_sec": 8.06,
+      "duration_sec": 0.28,
+      "probability": 0.992,
+      "start_frame": 467,
+      "end_frame": 484,
+      "rms_dbfs": -21.74,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "vote.",
+      "start_sec": 8.06,
+      "end_sec": 8.36,
+      "duration_sec": 0.3,
+      "probability": 0.993,
+      "start_frame": 484,
+      "end_frame": 502,
+      "rms_dbfs": -20.17,
+      "markers": [
+        "[!]",
+        "[~]"
+      ],
+      "pause_after_ms": 560,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "In",
+      "start_sec": 8.92,
+      "end_sec": 9.14,
+      "duration_sec": 0.22,
+      "probability": 0.994,
+      "start_frame": 535,
+      "end_frame": 548,
+      "rms_dbfs": -19.87,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "a",
+      "start_sec": 9.14,
+      "end_sec": 9.24,
+      "duration_sec": 0.1,
+      "probability": 0.988,
+      "start_frame": 548,
+      "end_frame": 554,
+      "rms_dbfs": -19.09,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "dictatorship,",
+      "start_sec": 9.24,
+      "end_sec": 9.62,
+      "duration_sec": 0.38,
+      "probability": 1.0,
+      "start_frame": 554,
+      "end_frame": 577,
+      "rms_dbfs": -21.84,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 500,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "one",
+      "start_sec": 10.12,
+      "end_sec": 10.42,
+      "duration_sec": 0.3,
+      "probability": 0.997,
+      "start_frame": 607,
+      "end_frame": 625,
+      "rms_dbfs": -19.29,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "ruler",
+      "start_sec": 10.42,
+      "end_sec": 10.82,
+      "duration_sec": 0.4,
+      "probability": 0.994,
+      "start_frame": 625,
+      "end_frame": 649,
+      "rms_dbfs": -20.31,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "holds",
+      "start_sec": 10.82,
+      "end_sec": 11.2,
+      "duration_sec": 0.38,
+      "probability": 0.996,
+      "start_frame": 649,
+      "end_frame": 672,
+      "rms_dbfs": -22.54,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "all",
+      "start_sec": 11.2,
+      "end_sec": 11.5,
+      "duration_sec": 0.3,
+      "probability": 0.998,
+      "start_frame": 672,
+      "end_frame": 690,
+      "rms_dbfs": -21.28,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "the",
+      "start_sec": 11.5,
+      "end_sec": 11.66,
+      "duration_sec": 0.16,
+      "probability": 0.99,
+      "start_frame": 690,
+      "end_frame": 700,
+      "rms_dbfs": -20.94,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "power.",
+      "start_sec": 11.66,
+      "end_sec": 11.98,
+      "duration_sec": 0.32,
+      "probability": 0.999,
+      "start_frame": 700,
+      "end_frame": 719,
+      "rms_dbfs": -26.98,
+      "markers": [
+        "[P]",
+        "[S]",
+        "[~]"
+      ],
+      "pause_after_ms": 940,
+      "pause_symbol": "[\u25ae\u25ae\u25ae]"
+    },
+    {
+      "word": "Democracies",
+      "start_sec": 12.92,
+      "end_sec": 13.6,
+      "duration_sec": 0.68,
+      "probability": 0.834,
+      "start_frame": 775,
+      "end_frame": 816,
+      "rms_dbfs": -20.58,
+      "markers": [
+        "[P]",
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "follow",
+      "start_sec": 13.6,
+      "end_sec": 14.0,
+      "duration_sec": 0.4,
+      "probability": 0.986,
+      "start_frame": 816,
+      "end_frame": 840,
+      "rms_dbfs": -22.05,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "laws",
+      "start_sec": 14.0,
+      "end_sec": 14.46,
+      "duration_sec": 0.46,
+      "probability": 0.997,
+      "start_frame": 840,
+      "end_frame": 868,
+      "rms_dbfs": -20.38,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "and",
+      "start_sec": 14.46,
+      "end_sec": 14.74,
+      "duration_sec": 0.28,
+      "probability": 0.987,
+      "start_frame": 868,
+      "end_frame": 884,
+      "rms_dbfs": -26.63,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "share",
+      "start_sec": 14.74,
+      "end_sec": 15.08,
+      "duration_sec": 0.34,
+      "probability": 0.998,
+      "start_frame": 884,
+      "end_frame": 905,
+      "rms_dbfs": -21.92,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "control.",
+      "start_sec": 15.08,
+      "end_sec": 15.66,
+      "duration_sec": 0.58,
+      "probability": 0.998,
+      "start_frame": 905,
+      "end_frame": 940,
+      "rms_dbfs": -26.71,
+      "markers": [
+        "[S]",
+        "[~]"
+      ],
+      "pause_after_ms": 580,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "Dictators",
+      "start_sec": 16.24,
+      "end_sec": 16.74,
+      "duration_sec": 0.5,
+      "probability": 0.941,
+      "start_frame": 974,
+      "end_frame": 1004,
+      "rms_dbfs": -21.94,
+      "markers": [
+        "[P]",
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "silence",
+      "start_sec": 16.74,
+      "end_sec": 17.56,
+      "duration_sec": 0.82,
+      "probability": 0.77,
+      "start_frame": 1004,
+      "end_frame": 1054,
+      "rms_dbfs": -21.98,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "critics",
+      "start_sec": 17.56,
+      "end_sec": 17.96,
+      "duration_sec": 0.4,
+      "probability": 0.946,
+      "start_frame": 1054,
+      "end_frame": 1078,
+      "rms_dbfs": -30.01,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "and",
+      "start_sec": 17.96,
+      "end_sec": 18.46,
+      "duration_sec": 0.5,
+      "probability": 0.9,
+      "start_frame": 1078,
+      "end_frame": 1108,
+      "rms_dbfs": -28.67,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "stay",
+      "start_sec": 18.46,
+      "end_sec": 18.78,
+      "duration_sec": 0.32,
+      "probability": 0.996,
+      "start_frame": 1108,
+      "end_frame": 1127,
+      "rms_dbfs": -20.38,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "as",
+      "start_sec": 18.78,
+      "end_sec": 19.04,
+      "duration_sec": 0.26,
+      "probability": 0.999,
+      "start_frame": 1127,
+      "end_frame": 1142,
+      "rms_dbfs": -20.96,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "long",
+      "start_sec": 19.04,
+      "end_sec": 19.38,
+      "duration_sec": 0.34,
+      "probability": 1.0,
+      "start_frame": 1142,
+      "end_frame": 1163,
+      "rms_dbfs": -20.53,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "as",
+      "start_sec": 19.38,
+      "end_sec": 19.54,
+      "duration_sec": 0.16,
+      "probability": 1.0,
+      "start_frame": 1163,
+      "end_frame": 1172,
+      "rms_dbfs": -19.69,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "they",
+      "start_sec": 19.54,
+      "end_sec": 19.68,
+      "duration_sec": 0.14,
+      "probability": 1.0,
+      "start_frame": 1172,
+      "end_frame": 1181,
+      "rms_dbfs": -24.51,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "want.",
+      "start_sec": 19.68,
+      "end_sec": 19.94,
+      "duration_sec": 0.26,
+      "probability": 0.999,
+      "start_frame": 1181,
+      "end_frame": 1196,
+      "rms_dbfs": -30.25,
+      "markers": [
+        "[~]"
+      ],
+      "pause_after_ms": 460,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "One",
+      "start_sec": 20.4,
+      "end_sec": 20.96,
+      "duration_sec": 0.56,
+      "probability": 0.988,
+      "start_frame": 1224,
+      "end_frame": 1258,
+      "rms_dbfs": -22.89,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "is",
+      "start_sec": 20.96,
+      "end_sec": 21.22,
+      "duration_sec": 0.26,
+      "probability": 0.998,
+      "start_frame": 1258,
+      "end_frame": 1273,
+      "rms_dbfs": -25.2,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "ruled",
+      "start_sec": 21.22,
+      "end_sec": 21.5,
+      "duration_sec": 0.28,
+      "probability": 1.0,
+      "start_frame": 1273,
+      "end_frame": 1290,
+      "rms_dbfs": -23.23,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "by",
+      "start_sec": 21.5,
+      "end_sec": 21.74,
+      "duration_sec": 0.24,
+      "probability": 1.0,
+      "start_frame": 1290,
+      "end_frame": 1304,
+      "rms_dbfs": -23.1,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "many.",
+      "start_sec": 21.74,
+      "end_sec": 22.02,
+      "duration_sec": 0.28,
+      "probability": 0.999,
+      "start_frame": 1304,
+      "end_frame": 1321,
+      "rms_dbfs": -25.66,
+      "markers": [
+        "[~]"
+      ],
+      "pause_after_ms": 460,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "The",
+      "start_sec": 22.48,
+      "end_sec": 22.74,
+      "duration_sec": 0.26,
+      "probability": 0.995,
+      "start_frame": 1349,
+      "end_frame": 1364,
+      "rms_dbfs": -34.39,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "other",
+      "start_sec": 22.74,
+      "end_sec": 22.98,
+      "duration_sec": 0.24,
+      "probability": 0.997,
+      "start_frame": 1364,
+      "end_frame": 1379,
+      "rms_dbfs": -20.34,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "by",
+      "start_sec": 22.98,
+      "end_sec": 23.64,
+      "duration_sec": 0.66,
+      "probability": 0.858,
+      "start_frame": 1379,
+      "end_frame": 1418,
+      "rms_dbfs": -35.69,
+      "markers": [
+        "[P]",
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "one.",
+      "start_sec": 23.64,
+      "end_sec": 23.92,
+      "duration_sec": 0.28,
+      "probability": 0.991,
+      "start_frame": 1418,
+      "end_frame": 1435,
+      "rms_dbfs": -30.58,
+      "markers": [
+        "[~]"
+      ],
+      "pause_after_ms": 0
+    }
+  ],
+  "pauses": [
+    {
+      "after_word_index": 2,
+      "after_word": "dictatorship.",
+      "before_word": "One",
+      "start_sec": 1.88,
+      "end_sec": 2.64,
+      "duration_ms": 760,
+      "start_frame": 113,
+      "end_frame": 158,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 5,
+      "after_word": "difference.",
+      "before_word": "In",
+      "start_sec": 4.34,
+      "end_sec": 4.68,
+      "duration_ms": 340,
+      "start_frame": 260,
+      "end_frame": 281,
+      "symbol": "[\u25ae]"
+    },
+    {
+      "after_word_index": 8,
+      "after_word": "democracy,",
+      "before_word": "power",
+      "start_sec": 5.4,
+      "end_sec": 5.78,
+      "duration_ms": 380,
+      "start_frame": 324,
+      "end_frame": 347,
+      "symbol": "[\u25ae]"
+    },
+    {
+      "after_word_index": 13,
+      "after_word": "people.",
+      "before_word": "You",
+      "start_sec": 7.2,
+      "end_sec": 7.78,
+      "duration_ms": 580,
+      "start_frame": 432,
+      "end_frame": 467,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 15,
+      "after_word": "vote.",
+      "before_word": "In",
+      "start_sec": 8.36,
+      "end_sec": 8.92,
+      "duration_ms": 560,
+      "start_frame": 502,
+      "end_frame": 535,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 18,
+      "after_word": "dictatorship,",
+      "before_word": "one",
+      "start_sec": 9.62,
+      "end_sec": 10.12,
+      "duration_ms": 500,
+      "start_frame": 577,
+      "end_frame": 607,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 24,
+      "after_word": "power.",
+      "before_word": "Democracies",
+      "start_sec": 11.98,
+      "end_sec": 12.92,
+      "duration_ms": 940,
+      "start_frame": 719,
+      "end_frame": 775,
+      "symbol": "[\u25ae\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 30,
+      "after_word": "control.",
+      "before_word": "Dictators",
+      "start_sec": 15.66,
+      "end_sec": 16.24,
+      "duration_ms": 580,
+      "start_frame": 940,
+      "end_frame": 974,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 40,
+      "after_word": "want.",
+      "before_word": "One",
+      "start_sec": 19.94,
+      "end_sec": 20.4,
+      "duration_ms": 460,
+      "start_frame": 1196,
+      "end_frame": 1224,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 45,
+      "after_word": "many.",
+      "before_word": "The",
+      "start_sec": 22.02,
+      "end_sec": 22.48,
+      "duration_ms": 460,
+      "start_frame": 1321,
+      "end_frame": 1349,
+      "symbol": "[\u25ae\u25ae]"
+    }
+  ]
+}

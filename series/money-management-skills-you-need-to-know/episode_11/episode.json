@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_a5ed2045a057",
+  "seriesSlug": "money-management-skills-you-need-to-know",
+  "seriesTitle": "Money Management Skills You Need to Know",
+  "episodeId": "ep_5089ccf9f9b2",
+  "partNumber": 11,
+  "projectSlug": "money-management-part-11",
+  "episodeTitle": "The Triple-Tax-Free Vault: The HSA",
+  "centralTopic": "Using a Health Savings Account (HSA) as a triple-tax-free stealth retirement investment vehicle rather than a short-term medical debit card",
+  "uniqueAngle": "The Three Tax Gates (Entry, Growth, Exit): why a 401(k) pays tax at the end, a Roth IRA pays tax at the start, and an invested HSA passes all three gates tax-free",
+  "hook": "A four-oh-one-k gets taxed at the end. A Roth I-R-A gets taxed at the start. But there is one hidden account in America that gets taxed zero times.",
+  "mainTakeaway": "Stop treating your HSA like a spending card. Invest it in low-cost index funds, pay current medical bills out of pocket if you can, and let the triple-tax-free vault compound for decades.",
+  "topicsCovered": [
+    "Health Savings Account (HSA)",
+    "Triple Tax Advantage",
+    "FICA Payroll Tax Exemption",
+    "Stealth Retirement Account",
+    "Medical Receipt Reimbursement"
+  ],
+  "episodeSummary": "",
+  "projectDir": null,
+  "artifacts": {
+    "scriptPath": null,
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [],
+    "calculationsPath": null,
+    "voiceoverPath": null,
+    "voiceId": "PmelHiOxd6s1PUEdOmwF",
+    "voiceModel": "eleven_multilingual_v2",
+    "finalVideoPath": null,
+    "youtubeMetadataPath": null
+  },
+  "youtube": {
+    "videoId": "1KmlnEVLvfc",
+    "url": "https://youtu.be/1KmlnEVLvfc",
+    "publicationStatus": "published",
+    "playlistId": null
+  },
+  "status": "published",
+  "statusLabel": "Published",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-11-30T19:17:12.624Z",
+  "updatedAt": "2026-12-25T12:37:47.587Z",
+  "completedAt": "2026-12-02T21:12:11.133Z"
+}
