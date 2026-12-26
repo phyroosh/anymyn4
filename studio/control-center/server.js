@@ -92,6 +92,11 @@ const {
   moderateComment,
   listVideoCaptions
 } = require('./youtube');
+const {
+  getNextFreeSlotForChannel,
+  syncChannelLastScheduledFromYouTube,
+  getAllChannelScheduleStates
+} = require('./schedule_state');
 
 const {
   generateProjectMetadata,
@@ -1409,6 +1414,7 @@ const handleUploadVideo = async (req, res) => {
     }
 
     let effectiveScheduledTime = null;
+    let effectiveTimezone = timezone || project.channel?.defaultTimezone || project.metadata?.schedulingTimezone || DEFAULT_SCHEDULE_TIMEZONE;
     if (validatedPrivacy === 'scheduled') {
       if (!hasExplicitConfirmation) {
         return res.status(400).json({
@@ -1418,19 +1424,22 @@ const handleUploadVideo = async (req, res) => {
         });
       }
       if (!scheduledPublishTime) {
-        return res.status(400).json({
-          success: false,
-          error: 'A future publication date and time is required when scheduling.'
+        const nextSlot = await getNextFreeSlotForChannel({
+          channelKey: resolvedChannelKey,
+          port: PORT
         });
+        effectiveScheduledTime = nextSlot.isoString;
+        effectiveTimezone = nextSlot.timezone;
+      } else {
+        const pubDate = new Date(scheduledPublishTime);
+        if (isNaN(pubDate.getTime()) || pubDate.getTime() <= Date.now()) {
+          return res.status(400).json({
+            success: false,
+            error: 'Scheduled publication time must be in the future.'
+          });
+        }
+        effectiveScheduledTime = pubDate.toISOString();
       }
-      const pubDate = new Date(scheduledPublishTime);
-      if (isNaN(pubDate.getTime()) || pubDate.getTime() <= Date.now()) {
-        return res.status(400).json({
-          success: false,
-          error: 'Scheduled publication time must be in the future.'
-        });
-      }
-      effectiveScheduledTime = pubDate.toISOString();
     }
 
     const fullVideoPath = path.join(ROOT_DIR, project.renderPath);
@@ -1453,7 +1462,7 @@ const handleUploadVideo = async (req, res) => {
       defaultLanguage: defaultLanguage || project.metadata?.defaultLanguage || 'en',
       privacyStatus: validatedPrivacy,
       scheduledPublishTime: effectiveScheduledTime,
-      timezone: timezone || project.channel?.defaultTimezone || project.metadata?.schedulingTimezone || DEFAULT_SCHEDULE_TIMEZONE,
+      timezone: effectiveTimezone,
       isSyntheticMedia: isSyntheticMedia !== undefined ? !!isSyntheticMedia : !!project.metadata?.isSyntheticMedia,
       port: PORT
     });
@@ -1461,6 +1470,8 @@ const handleUploadVideo = async (req, res) => {
     res.json({
       success: true,
       uploadId: uploadSession.uploadId,
+      scheduledPublishTime: uploadSession.scheduledPublishTime || effectiveScheduledTime,
+      timezone: uploadSession.timezone || effectiveTimezone,
       message: 'Upload started successfully.'
     });
   } catch (err) {
@@ -1499,6 +1510,73 @@ app.get('/api/youtube/schedule', async (req, res) => {
     res.json({ success: true, count: schedule.length, schedule });
   } catch (err) {
     console.error('Error fetching schedule list:', err);
+    res.status(500).json({ success: false, error: err.message });
+  }
+});
+
+app.get('/api/youtube/schedule-state', (req, res) => {
+  try {
+    const states = getAllChannelScheduleStates();
+    res.json({ success: true, count: states.length, states });
+  } catch (err) {
+    console.error('Error fetching channel schedule states:', err);
+    res.status(500).json({ success: false, error: err.message });
+  }
+});
+
+app.get('/api/youtube/next-slot/:channelKey', async (req, res) => {
+  try {
+    const slot = await getNextFreeSlotForChannel({
+      channelKey: req.params.channelKey,
+      port: PORT,
+      syncIfMissing: req.query.sync !== 'false'
+    });
+    res.json({ success: true, ...slot });
+  } catch (err) {
+    console.error('Error computing next free slot:', err);
+    res.status(500).json({ success: false, error: err.message });
+  }
+});
+
+app.get('/api/youtube/next-slot', async (req, res) => {
+  try {
+    const slot = await getNextFreeSlotForChannel({
+      channelKey: req.query.channelKey || null,
+      port: PORT,
+      syncIfMissing: req.query.sync !== 'false'
+    });
+    res.json({ success: true, ...slot });
+  } catch (err) {
+    console.error('Error computing next free slot:', err);
+    res.status(500).json({ success: false, error: err.message });
+  }
+});
+
+app.post('/api/youtube/schedule-state/sync', async (req, res) => {
+  try {
+    const targetChannel = req.body?.channelKey || req.query.channelKey || null;
+    if (targetChannel) {
+      const result = await syncChannelLastScheduledFromYouTube({
+        channelKey: targetChannel,
+        port: PORT
+      });
+      return res.json({ success: true, results: [result] });
+    }
+    const allChannels = ChannelsDAO.getAll({ status: 'active' });
+    const results = [];
+    for (const ch of allChannels) {
+      try {
+        results.push(await syncChannelLastScheduledFromYouTube({
+          channelKey: ch.id,
+          port: PORT
+        }));
+      } catch (err) {
+        results.push({ synced: false, channelId: ch.id, error: err.message });
+      }
+    }
+    res.json({ success: true, results });
+  } catch (err) {
+    console.error('Error syncing schedule state from YouTube:', err);
     res.status(500).json({ success: false, error: err.message });
   }
 });

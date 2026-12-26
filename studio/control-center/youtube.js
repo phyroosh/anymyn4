@@ -6,6 +6,7 @@ const { YouTubeAuth, YouTubeOAuthApps, ChannelsDAO, UploadLedger, ActivityLog, P
 const { SCOPES, getRedirectUri, decodeOAuthState, getOAuthClient, getAuthUrl } = require('./youtube_client');
 const { syncEpisodeWithYouTubeState, getEpisodeByProjectSlug } = require('./series_manager');
 const { getLocalizationConfig } = require('./localization_manager');
+const { getNextFreeSlotForChannel, recordScheduledPublish } = require('./schedule_state');
 
 let activeUploads = new Map(); // uploadId -> { progress, bytesUploaded, totalBytes, status, error }
 const pendingOAuthSelections = new Map(); // pendingId -> { tokens, resolvedAppId, stateObj, channels, expiresAt }
@@ -396,15 +397,23 @@ async function uploadVideo({
   const normalizedPrivacy = (privacyStatus || 'private').toLowerCase();
   const isScheduledMode = normalizedPrivacy === 'scheduled' || Boolean(scheduledPublishTime);
   let isoPublishAt = null;
+  let effectiveTimezone = timezone || DEFAULT_SCHEDULE_TIMEZONE;
   if (isScheduledMode) {
     if (!scheduledPublishTime) {
-      throw new Error('A future publication date and time is required for scheduling.');
+      const nextSlot = await getNextFreeSlotForChannel({
+        channelKey: resolvedChannelKey,
+        port
+      });
+      isoPublishAt = nextSlot.isoString;
+      effectiveTimezone = nextSlot.timezone;
+      console.log(`[YouTube Upload] Auto-assigned next free slot for "${resolvedChannelKey}": ${nextSlot.istDisplay} (stagger +${nextSlot.staggerMinutes}m)`);
+    } else {
+      const pubDate = new Date(scheduledPublishTime);
+      if (isNaN(pubDate.getTime()) || pubDate.getTime() <= Date.now()) {
+        throw new Error('Scheduled publication time must be in the future.');
+      }
+      isoPublishAt = pubDate.toISOString();
     }
-    const pubDate = new Date(scheduledPublishTime);
-    if (isNaN(pubDate.getTime()) || pubDate.getTime() <= Date.now()) {
-      throw new Error('Scheduled publication time must be in the future.');
-    }
-    isoPublishAt = pubDate.toISOString();
   }
 
   // YouTube API requires privacyStatus='private' when publishAt is specified
@@ -427,7 +436,7 @@ async function uploadVideo({
     bytes_uploaded: 0,
     total_bytes: totalBytes,
     scheduled_publish_time: isoPublishAt,
-    scheduling_timezone: timezone || DEFAULT_SCHEDULE_TIMEZONE
+    scheduling_timezone: effectiveTimezone
   });
 
   activeUploads.set(uploadId, {
@@ -437,7 +446,7 @@ async function uploadVideo({
     status: 'uploading',
     privacyStatus: ledgerPrivacyStatus,
     scheduledPublishTime: isoPublishAt,
-    schedulingTimezone: timezone || DEFAULT_SCHEDULE_TIMEZONE,
+    schedulingTimezone: effectiveTimezone,
     bytesUploaded: 0,
     totalBytes: totalBytes,
     progress: 0,
@@ -513,6 +522,18 @@ async function uploadVideo({
       const apiReturnedPrivacy = response.data?.status?.privacyStatus || apiPrivacyStatus;
       const apiReturnedPublishAt = response.data?.status?.publishAt || isoPublishAt;
 
+      // Update per-channel queue pointer ONLY after YouTube confirms the video is scheduled
+      if (apiReturnedPublishAt) {
+        try {
+          recordScheduledPublish({
+            channelKey: resolvedChannelKey,
+            publishAt: apiReturnedPublishAt
+          });
+        } catch (stateErr) {
+          console.warn('[Schedule State] Failed to update last_scheduled_at:', stateErr.message);
+        }
+      }
+
       // Upload custom thumbnail if provided and within YouTube's 2MB thumbnail limit
       if (thumbnailPath && fs.existsSync(thumbnailPath)) {
         try {
@@ -543,7 +564,7 @@ async function uploadVideo({
         status: finalStatus,
         privacyStatus: finalPrivacy,
         scheduledPublishTime: apiReturnedPublishAt || null,
-        schedulingTimezone: timezone || 'America/New_York',
+        schedulingTimezone: effectiveTimezone,
         bytesUploaded: totalBytes,
         totalBytes,
         progress: 100,
@@ -559,7 +580,7 @@ async function uploadVideo({
         status: finalStatus,
         bytes_uploaded: totalBytes,
         scheduled_publish_time: apiReturnedPublishAt || null,
-        scheduling_timezone: timezone || 'America/New_York',
+        scheduling_timezone: effectiveTimezone,
         scheduling_confirmed_at: apiReturnedPublishAt ? new Date().toISOString() : null
       });
 
@@ -567,7 +588,7 @@ async function uploadVideo({
         channel_key: resolvedChannelKey,
         privacy_status: finalPrivacy,
         scheduled_publish_time: apiReturnedPublishAt || null,
-        scheduling_timezone: timezone || 'America/New_York',
+        scheduling_timezone: effectiveTimezone,
         youtube_status: apiReturnedPublishAt ? 'scheduled' : (apiReturnedPrivacy === 'public' ? 'published' : apiReturnedPrivacy),
         youtube_published_at: apiReturnedPrivacy === 'public' ? new Date().toISOString() : null
       });
@@ -633,6 +654,8 @@ async function uploadVideo({
 
   return {
     uploadId,
+    scheduledPublishTime: isoPublishAt,
+    timezone: effectiveTimezone,
     message: 'Upload started'
   };
 }
@@ -669,18 +692,25 @@ function getUploadProgress(uploadId) {
  * Carefully preserves all existing snippet properties (title, description, tags, etc.)
  */
 async function scheduleExistingVideo({ projectSlug, videoId, scheduledPublishTime, timezone = DEFAULT_SCHEDULE_TIMEZONE, port = 4242, channelKey = null }) {
+  const resolvedChannelKey = channelKey || ProjectMeta.get(projectSlug)?.channel_key || ChannelsDAO.getDefault()?.id || 'anymyn-finance';
+  let isoPublishAt = null;
+  let effectiveTimezone = timezone || DEFAULT_SCHEDULE_TIMEZONE;
+
   if (!scheduledPublishTime) {
-    throw new Error('A future publication date and time is required for scheduling.');
+    const nextSlot = await getNextFreeSlotForChannel({
+      channelKey: resolvedChannelKey,
+      port
+    });
+    isoPublishAt = nextSlot.isoString;
+    effectiveTimezone = nextSlot.timezone;
+  } else {
+    const pubDate = new Date(scheduledPublishTime);
+    if (isNaN(pubDate.getTime()) || pubDate.getTime() <= Date.now()) {
+      throw new Error('Publication time must be in the future.');
+    }
+    isoPublishAt = pubDate.toISOString();
   }
 
-  const pubDate = new Date(scheduledPublishTime);
-  if (isNaN(pubDate.getTime()) || pubDate.getTime() <= Date.now()) {
-    throw new Error('Publication time must be in the future.');
-  }
-
-  const isoPublishAt = pubDate.toISOString();
-
-  const resolvedChannelKey = channelKey || ProjectMeta.get(projectSlug)?.channel_key || null;
   const oauth2Client = getOAuthClient(port, resolvedChannelKey);
   if (!oauth2Client) {
     throw new Error('YouTube channel is not connected. Please authorize your channel in YouTube Studio Hub first.');
@@ -729,10 +759,20 @@ async function scheduleExistingVideo({ projectSlug, videoId, scheduledPublishTim
 
   const confirmedPublishAt = updateRes.data.status?.publishAt || isoPublishAt;
 
+  // Update per-channel queue pointer ONLY after YouTube confirms the schedule
+  try {
+    recordScheduledPublish({
+      channelKey: resolvedChannelKey,
+      publishAt: confirmedPublishAt
+    });
+  } catch (stateErr) {
+    console.warn('[Schedule State] Failed to update last_scheduled_at:', stateErr.message);
+  }
+
   // 3. Persist confirmed schedule to SQLite
   ProjectMeta.save(projectSlug, {
     scheduled_publish_time: confirmedPublishAt,
-    scheduling_timezone: timezone,
+    scheduling_timezone: effectiveTimezone,
     youtube_status: 'scheduled'
   });
 
@@ -749,7 +789,7 @@ async function scheduleExistingVideo({ projectSlug, videoId, scheduledPublishTim
     UploadLedger.update(existingUploads[0].id, {
       status: 'scheduled',
       scheduled_publish_time: confirmedPublishAt,
-      scheduling_timezone: timezone,
+      scheduling_timezone: effectiveTimezone,
       scheduling_confirmed_at: new Date().toISOString()
     });
   }
@@ -758,14 +798,14 @@ async function scheduleExistingVideo({ projectSlug, videoId, scheduledPublishTim
     'YOUTUBE_SCHEDULED',
     projectSlug,
     'Video Publication Scheduled on YouTube',
-    `Confirmed by YouTube for release at ${confirmedPublishAt} (${timezone})`
+    `Confirmed by YouTube for release at ${confirmedPublishAt} (${effectiveTimezone})`
   );
 
   return {
     success: true,
     videoId,
     publishAt: confirmedPublishAt,
-    timezone,
+    timezone: effectiveTimezone,
     status: 'scheduled'
   };
 }

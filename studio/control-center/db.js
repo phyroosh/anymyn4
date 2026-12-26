@@ -333,6 +333,15 @@ db.exec(`
     updated_at TEXT NOT NULL
   );
 
+  CREATE TABLE IF NOT EXISTS channel_schedule_state (
+    channel_id TEXT PRIMARY KEY,
+    youtube_channel_id TEXT,
+    last_scheduled_at TEXT,
+    stagger_minutes INTEGER NOT NULL DEFAULT 0,
+    synced_from_youtube_at TEXT,
+    updated_at TEXT NOT NULL
+  );
+
   CREATE INDEX IF NOT EXISTS idx_yt_videos_privacy ON youtube_videos(privacy_status);
   CREATE INDEX IF NOT EXISTS idx_yt_videos_slug ON youtube_videos(local_project_slug);
   CREATE INDEX IF NOT EXISTS idx_yt_videos_published ON youtube_videos(published_at DESC);
@@ -1964,6 +1973,69 @@ const SeriesEventsDAO = {
   }
 };
 
+const ChannelScheduleState = {
+  get(channelId) {
+    if (!channelId) return null;
+    return db.prepare('SELECT * FROM channel_schedule_state WHERE channel_id = ?').get(channelId) || null;
+  },
+  getAll() {
+    return db.prepare('SELECT * FROM channel_schedule_state ORDER BY stagger_minutes ASC, channel_id ASC').all() || [];
+  },
+  upsert({ channel_id, youtube_channel_id, last_scheduled_at, stagger_minutes, synced_from_youtube_at }) {
+    if (!channel_id) {
+      throw new Error('channel_id is required for channel_schedule_state');
+    }
+    const now = new Date().toISOString();
+    const existing = this.get(channel_id) || {};
+    const resolvedYtChannelId = youtube_channel_id !== undefined ? youtube_channel_id : (existing.youtube_channel_id || null);
+    const resolvedLastScheduledAt = last_scheduled_at !== undefined ? last_scheduled_at : (existing.last_scheduled_at ?? null);
+    const resolvedStagger = stagger_minutes !== undefined ? Number(stagger_minutes) : (existing.stagger_minutes ?? 0);
+    const resolvedSyncedAt = synced_from_youtube_at !== undefined ? synced_from_youtube_at : (existing.synced_from_youtube_at || null);
+
+    db.prepare(`
+      INSERT OR REPLACE INTO channel_schedule_state (
+        channel_id, youtube_channel_id, last_scheduled_at, stagger_minutes, synced_from_youtube_at, updated_at
+      ) VALUES (?, ?, ?, ?, ?, ?)
+    `).run(
+      channel_id,
+      resolvedYtChannelId,
+      resolvedLastScheduledAt,
+      Number.isFinite(resolvedStagger) ? resolvedStagger : 0,
+      resolvedSyncedAt,
+      now
+    );
+    return this.get(channel_id);
+  },
+  setLastScheduledAt(channelId, publishAtIso, youtubeChannelId = undefined) {
+    if (!channelId) throw new Error('channel_id is required');
+    const now = new Date().toISOString();
+    const existing = this.get(channelId);
+    let nextValue = publishAtIso || null;
+    if (nextValue) {
+      const parsed = new Date(nextValue);
+      if (isNaN(parsed.getTime())) {
+        throw new Error(`Invalid ISO timestamp for last_scheduled_at: ${nextValue}`);
+      }
+      nextValue = parsed.toISOString();
+    }
+    const ytId = youtubeChannelId !== undefined ? youtubeChannelId : (existing?.youtube_channel_id || null);
+    if (!existing) {
+      return this.upsert({
+        channel_id: channelId,
+        youtube_channel_id: ytId,
+        last_scheduled_at: nextValue,
+        stagger_minutes: 0
+      });
+    }
+    db.prepare(`
+      UPDATE channel_schedule_state
+      SET last_scheduled_at = ?, youtube_channel_id = ?, updated_at = ?
+      WHERE channel_id = ?
+    `).run(nextValue, ytId, now, channelId);
+    return this.get(channelId);
+  }
+};
+
 module.exports = {
   db,
   DB_PATH,
@@ -1971,6 +2043,7 @@ module.exports = {
   runInTransaction,
   YouTubeOAuthApps,
   ChannelsDAO,
+  ChannelScheduleState,
   AppStateDAO,
   ProjectMeta,
   YouTubeAuth,

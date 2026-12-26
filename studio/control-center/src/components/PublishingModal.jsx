@@ -117,6 +117,23 @@ export default function PublishingModal({
     } else {
       setStep('configure');
     }
+
+    // Fetch the channel's smart next-free IST slot from the server when no explicit future slot exists
+    if (!hasValidFutureSchedule && project.channelKey) {
+      let cancelled = false;
+      fetch(`/api/youtube/next-slot/${encodeURIComponent(project.channelKey)}`)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data) => {
+          if (cancelled || !data?.success || !data.scheduledDate || !data.scheduledTime) return;
+          setScheduledDate(data.scheduledDate);
+          setScheduledTime(data.scheduledTime);
+          setTimezone(data.timezone || 'Asia/Kolkata');
+        })
+        .catch(() => {});
+      return () => {
+        cancelled = true;
+      };
+    }
   }, [isOpen, project?.slug]);
 
   if (!isOpen || !project) return null;
