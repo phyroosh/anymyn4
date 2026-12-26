@@ -103,11 +103,13 @@ function computeNextFreeSlot({
   let anchorMs = minFromNowMs;
 
   let normalizedLastScheduledAt = null;
+  let lastScheduledMs = null;
   if (lastScheduledAt) {
     const lastDate = new Date(lastScheduledAt);
     if (!isNaN(lastDate.getTime())) {
+      lastScheduledMs = lastDate.getTime();
       normalizedLastScheduledAt = lastDate.toISOString();
-      const minFromLastMs = lastDate.getTime() + 1 * 60 * 1000;
+      const minFromLastMs = lastScheduledMs + 1 * 60 * 1000;
       if (minFromLastMs > anchorMs) {
         anchorMs = minFromLastMs;
       }
@@ -129,10 +131,15 @@ function computeNextFreeSlot({
 
   for (let dayOffset = 0; dayOffset <= 2 && chosenMs === null; dayOffset++) {
     for (const slot of FIXED_SLOTS_IST) {
-      const slotMinutesIst = slot.hour * 60 + slot.minute + safeStagger;
+      const baseMinutesIst = slot.hour * 60 + slot.minute;
+      const slotMinutesIst = baseMinutesIst + safeStagger;
       // Convert IST wall-clock back to UTC epoch ms
-      const candidateUtcMs = Date.UTC(year, month, day + dayOffset, 0, slotMinutesIst - IST_OFFSET_MINUTES, 0, 0);
-      if (candidateUtcMs > anchorMs) {
+      const baseUtcMs = Date.UTC(year, month, day + dayOffset, 0, baseMinutesIst - IST_OFFSET_MINUTES, 0, 0);
+      const candidateUtcMs = baseUtcMs + safeStagger * 60 * 1000;
+      const afterAnchor = candidateUtcMs > anchorMs;
+      // Prevent re-using the same base slot window if an un-staggered upload already occupies it
+      const afterLastBaseSlot = lastScheduledMs === null || baseUtcMs > lastScheduledMs;
+      if (afterAnchor && afterLastBaseSlot) {
         chosenMs = candidateUtcMs;
         const totalMinWrapped = ((slotMinutesIst % 1440) + 1440) % 1440;
         const hh = String(Math.floor(totalMinWrapped / 60)).padStart(2, '0');
