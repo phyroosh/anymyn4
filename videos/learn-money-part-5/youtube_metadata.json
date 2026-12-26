@@ -1,0 +1,137 @@
+{
+  "slug": "learn-money-part-5",
+  "channelKey": "anymyn-finance",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T05:33:51.108Z",
+  "updatedAt": "2026-12-26T05:33:51.108Z",
+  "title": "Why $100 in Sales Leaves You Broke",
+  "recommendedTitle": "Why $100 in Sales Leaves You Broke",
+  "alternativeTitles": [
+    "The $100 Lemonade Stand Trap",
+    "Where Did 90% of Your Money Go?",
+    "Making $100 But Keeping $10",
+    "Why Your Business Makes Zero Profit"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Why $100 in Sales Leaves You Broke",
+      "charCount": 34,
+      "thumbnailHook": "WHERE DID THE MONEY",
+      "rationale": "Challenges the assumption that high revenue equals wealth, hooking viewers with a counterintuitive outcome."
+    },
+    {
+      "angle": "Curiosity Gap",
+      "title": "The $100 Lemonade Stand Trap",
+      "charCount": 28,
+      "thumbnailHook": "NINETY DOLLARS GONE",
+      "rationale": "Creates an immediate information gap about how a seemingly successful business day can yield almost nothing."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "Where Did 90% of Your Money Go?",
+      "charCount": 31,
+      "thumbnailHook": "ONLY TEN BUCKS LEFT",
+      "rationale": "Uses a sharp numerical drop-off to instantly trigger financial curiosity among Western viewers."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Making $100 But Keeping $10",
+      "charCount": 27,
+      "thumbnailHook": "REVENUE VS PROFIT",
+      "rationale": "Contrasts two very different financial metrics in a high-stakes scenario that forces viewers to watch."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "Why Your Business Makes Zero Profit",
+      "charCount": 35,
+      "thumbnailHook": "STOP LOSING CASH",
+      "rationale": "Leverages financial anxiety and the fear of losing money on business expenses."
+    }
+  ],
+  "thumbnailHook": "WHERE DID THE MONEY",
+  "engagementPrompt": "What is the biggest hidden expense that catches small business owners off guard?",
+  "description": "Most people think making a hundred dollars means you are rich, but ninety percent vanishes instantly into expenses. Discover why revenue is never profit.\n\nLearn the essential difference between gross revenue and net profit using simple business math and real-world net profit margin benchmarks.\n\n💬 What is the biggest hidden expense that catches small business owners off guard?\n\nSERIES: Learn Money Like a Baby — Part 7\nPrevious Episode (Part 6): Why the Government Pays You Rent (https://youtu.be/FKMJPucQ6_Y)\nUp Next: Part 8 in the Learn Money Like a Baby series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Big US Companies (S&P 500 average net margin)\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.\n\n#FinancialLiteracy #Business101 #MoneyTok #Entrepreneurship",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "revenue vs profit",
+    "business profit margins",
+    "gross vs net income",
+    "small business finance",
+    "learn money basics",
+    "financial literacy for kids",
+    "understanding business expenses",
+    "net profit margin",
+    "how business works",
+    "money management basics",
+    "selling $100 of lemonade leaves",
+    "learn money like a baby",
+    "personal finance",
+    "financial literacy"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#FinancialLiteracy",
+    "#Business101",
+    "#MoneyTok",
+    "#Entrepreneurship"
+  ],
+  "sources": [
+    "Big US Companies (S&P 500 average net margin)"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_d9c14b45546d",
+    "seriesSlug": "learn-money-like-a-baby",
+    "seriesTitle": "Learn Money Like a Baby",
+    "episodeId": "ep_90e1305cbc28",
+    "partNumber": 7,
+    "youtubePlaylistId": "PLFs56zZTGMT0"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 34,
+      "aboveFoldLength": 153,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

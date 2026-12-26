@@ -22,7 +22,7 @@
   "narrativeIdentityNotes": "Explain-Like-I-m-10 (ELI10) storytelling: toy-first analogies, zero textbook attribution, 3-number diet, kitchen-table spoken English, scripts/audit_script.py PASS",
   "educationalRoadmap": [],
   "createdAt": "2026-12-17T05:36:56.150Z",
-  "updatedAt": "2026-12-25T12:37:47.547Z",
+  "updatedAt": "2026-12-26T07:21:58.468Z",
   "episodes": [
     {
       "episodeId": "ep_55d949b6e368",
@@ -68,7 +68,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T05:36:56.157Z",
-      "updatedAt": "2026-12-25T12:37:47.541Z",
+      "updatedAt": "2026-12-26T07:21:58.462Z",
       "completedAt": "2026-12-17T06:20:58.220Z"
     },
     {
@@ -115,7 +115,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-18T11:52:50.517Z",
-      "updatedAt": "2026-12-25T12:37:47.546Z",
+      "updatedAt": "2026-12-26T07:21:58.467Z",
       "completedAt": "2026-12-18T14:11:19.216Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": false,
       "lastError": null,
       "createdAt": "2026-12-19T06:38:48.063Z",
-      "updatedAt": "2026-12-25T07:14:06.288Z",
+      "updatedAt": "2026-12-26T05:19:11.672Z",
       "completedAt": null
     }
   ]

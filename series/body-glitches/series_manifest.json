@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "sourceOfTruth": "studio/control-center/data/anymyn_studio.db",
+  "seriesId": "ser_64ee897468c5",
+  "slug": "body-glitches",
+  "channelKey": "lifethingsxd",
+  "canonicalTitle": "Body Glitches",
+  "description": "Counterintuitive biology, sleep, stress, and energy rules explained in plain English so you stop fighting your own body.",
+  "generalTopic": "Everyday Biology, Sleep, Stress & Energy Mechanics",
+  "targetAudience": "Curious US viewers (especially late-night scrollers) wanting simple explanations for sleep, caffeine, energy, and stress",
+  "language": "en",
+  "languageLocale": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "status": "active",
+  "producedCount": 0,
+  "latestCompletedPart": null,
+  "nextPartNumber": 1,
+  "youtubePlaylistId": null,
+  "visualIdentityNotes": "Unified 3-luminance ANYMYN studio (Dark #080808 / Light #EBEBEB / Sapphire #1E4E79), battery meters, thermostat dials, brain-clock SVG animations",
+  "narrativeIdentityNotes": "ELI10 ~45–60s Shorts — toy-first body analogies, grounded in NIH/CDC/PubMed science (no citations in spoken audio, include educational disclaimer in description)",
+  "educationalRoadmap": [
+    "Starter idea 1: Why waking up tired happens even after 8 hours (sleep inertia & cycles)",
+    "Starter idea 2: Why coffee right after waking up makes your 2 PM crash hit harder",
+    "Starter idea 3: Why cooling your room actually flips your brain's sleep switch"
+  ],
+  "createdAt": "2026-12-26T05:43:45.094Z",
+  "updatedAt": "2026-12-26T05:43:45.094Z",
+  "episodes": []
+}

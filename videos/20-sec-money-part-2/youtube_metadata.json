@@ -1,0 +1,136 @@
+{
+  "slug": "20-sec-money-part-2",
+  "channelKey": "anymyn-finance",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T05:34:50.909Z",
+  "updatedAt": "2026-12-26T05:34:50.909Z",
+  "title": "Why $1,000 Just Dropped To $100 Overnight",
+  "recommendedTitle": "Why $1,000 Just Dropped To $100 Overnight",
+  "alternativeTitles": [
+    "You Didn't Lose Money When This Stock Dropped",
+    "How One Share Turns Into Ten Overnight",
+    "Did You Just Lose 90% of Your Money?",
+    "How a $1,000 Stock Turns Into $100 Overnight"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why $1,000 Just Dropped To $100 Overnight",
+      "charCount": 41,
+      "thumbnailHook": "PIZZA TRICK",
+      "rationale": "Triggers immediate panic and curiosity by highlighting a massive overnight price drop before explaining the math."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "You Didn't Lose Money When This Stock Dropped",
+      "charCount": 45,
+      "thumbnailHook": "SAME VALUE",
+      "rationale": "Directly challenges the viewers' assumption of loss to keep them watching until the twist is revealed."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How One Share Turns Into Ten Overnight",
+      "charCount": 38,
+      "thumbnailHook": "THE 10X SPLIT",
+      "rationale": "Uses exact mechanics to appeal to financially curious viewers looking for clear stock market explanations."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Did You Just Lose 90% of Your Money?",
+      "charCount": 36,
+      "thumbnailHook": "DON'T PANIC",
+      "rationale": "Leverages high-stakes fear to hook the audience within the first three seconds of the vertical video."
+    },
+    {
+      "angle": "Curiosity Gap",
+      "title": "How a $1,000 Stock Turns Into $100 Overnight",
+      "charCount": 44,
+      "thumbnailHook": "HIDDEN MONEY LEAK",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    }
+  ],
+  "thumbnailHook": "PIZZA TRICK",
+  "engagementPrompt": "Would you rather own one expensive share or ten cheaper slices?",
+  "description": "Wake up to find your thousand-dollar stock suddenly trading at one hundred bucks? Discover how a 10-for-1 stock split really changes your portfolio without losing a single penny.\n\nLearn how stock splits work using simple pizza math. Understand why companies like Nvidia and Apple divide their shares and how your total market value remains completely unchanged.\n\n💬 Would you rather own one expensive share or ten cheaper slices?\n\nSERIES: 20-Sec Money — Part 2\nPrevious Episode (Part 1): How You Can Sell a Stock You Don't Own (https://youtu.be/i7Euq3iH9L0)\nUp Next: Part 3 in the 20-Sec Money series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• U.S. SEC Investor.gov — Stock Splits\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.\n\n#StockMarket #Investing #Finance101",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "stock splits explained",
+    "how stock splits work",
+    "10 for 1 stock split",
+    "nvidia stock split",
+    "stock market basics",
+    "investing for beginners",
+    "share price drop",
+    "market capitalization",
+    "retail investors",
+    "apple stock split",
+    "a $1",
+    "000 stock turns into",
+    "20-sec money",
+    "personal finance"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#StockMarket",
+    "#Investing",
+    "#Finance101"
+  ],
+  "sources": [
+    "U.S. SEC Investor.gov — Stock Splits"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_82ca5aeaf0e0",
+    "seriesSlug": "20-sec-money",
+    "seriesTitle": "20-Sec Money",
+    "episodeId": "ep_b27fab41272a",
+    "partNumber": 2,
+    "youtubePlaylistId": null
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 41,
+      "aboveFoldLength": 178,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

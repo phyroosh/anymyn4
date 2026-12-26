@@ -1,0 +1,44 @@
+{
+  "topic": "Impulse Spending & The 72-Hour Cooling-Off Rule",
+  "episode": "money-management-part-21",
+  "currency": "USD",
+  "inputs": {
+    "monthly_contribution_usd": 150.0,
+    "daily_equivalent_30d_usd": 5.0,
+    "annual_nominal_rate": 0.07,
+    "compounding_frequency": "monthly",
+    "years": 10,
+    "months": 120,
+    "cooling_off_hours": 72,
+    "cooling_off_days": 3
+  },
+  "results": {
+    "total_principal_10y_usd": 18000.0,
+    "ordinary_annuity_fv_10y_usd": 25962.72,
+    "ordinary_annuity_growth_10y_usd": 7962.72,
+    "annuity_due_fv_10y_usd": 26114.17,
+    "annuity_due_growth_10y_usd": 8114.17,
+    "rounded_headline_fv_usd": 26000,
+    "milestones_ordinary_annuity_usd": {
+      "5_years": 10738.94,
+      "10_years": 25962.72,
+      "20_years": 78139.0,
+      "30_years": 182995.65
+    }
+  },
+  "formatted": {
+    "daily_equiv": "$5.00/day",
+    "monthly_payment": "$150.00/month",
+    "principal_10y": "$18000.00",
+    "fv_ordinary_10y": "$25962.72",
+    "growth_ordinary_10y": "$7962.72",
+    "fv_due_10y": "$26114.17",
+    "growth_due_10y": "$8114.17"
+  },
+  "assumptions_and_sources": [
+    "7% annual return compounded monthly is a commonly cited long-term historical inflation-adjusted US stock market benchmark (approximate S&P 500 real return after inflation; actual returns vary year to year and are not guaranteed).",
+    "Monthly compounding uses r = 0.07 / 12 = 0.0058333333... over 120 monthly contributions.",
+    "Ordinary annuity assumes deposits at the end of each month; annuity due assumes deposits at the start of each month.",
+    "Excludes taxes, trading fees, and market volatility."
+  ]
+}

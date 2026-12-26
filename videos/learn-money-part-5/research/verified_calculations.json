@@ -1,0 +1,44 @@
+{
+  "episode_slug": "learn-money-part-5",
+  "title": "Why Selling $100 of Lemonade Leaves You Broke",
+  "currency": "USD",
+  "lemonade_stand_example": {
+    "label": "Illustrative lemonade-stand math",
+    "revenue_usd": "100.00",
+    "bill_denomination_usd": "10.00",
+    "bills_in_jar": 10,
+    "expenses_usd": {
+      "lemons": "22.00",
+      "sugar_and_ice": "15.00",
+      "cups": "13.00",
+      "sign_and_stand": "10.00",
+      "helper_pay": "30.00"
+    },
+    "total_expenses_usd": "90.00",
+    "profit_usd": "10.00",
+    "expense_share_pct": "90.0",
+    "net_profit_margin_pct": "10.0",
+    "bills_paid_out": 9,
+    "bills_kept": 1,
+    "cents_kept_per_dollar": 10
+  },
+  "us_benchmarks_illustrative": {
+    "note": "Approximate typical US net profit margin ranges used as context.",
+    "grocery_retail": {
+      "example_sales_usd": "1000.00",
+      "margin_low_pct": "2.0",
+      "margin_high_pct": "3.0",
+      "profit_low_usd": "20.00",
+      "profit_high_usd": "30.00",
+      "plain_english": "On $1,000 in grocery sales, a typical store keeps around $20 to $30."
+    },
+    "sp500_average": {
+      "example_sales_usd": "100.00",
+      "margin_low_pct": "10.0",
+      "margin_high_pct": "12.0",
+      "profit_low_usd": "10.00",
+      "profit_high_usd": "12.00",
+      "plain_english": "Big US companies average roughly $10 to $12 kept per $100 sold."
+    }
+  }
+}

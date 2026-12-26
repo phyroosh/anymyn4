@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "sourceOfTruth": "studio/control-center/data/anymyn_studio.db",
+  "seriesId": "ser_92d753529c11",
+  "slug": "quiet-power",
+  "channelKey": "lifethingsxd",
+  "canonicalTitle": "Quiet Power",
+  "description": "Practical communication, confidence, and boundary scripts you can use immediately in real conversations.",
+  "generalTopic": "Practical Communication, Confidence & Boundary Scripts",
+  "targetAudience": "Curious US viewers looking for exact, calm phrases to handle awkward or high-pressure social moments",
+  "language": "en",
+  "languageLocale": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "status": "active",
+  "producedCount": 0,
+  "latestCompletedPart": null,
+  "nextPartNumber": 1,
+  "youtubePlaylistId": null,
+  "visualIdentityNotes": "Unified 3-luminance ANYMYN studio (Dark #080808 / Light #EBEBEB / Sapphire #1E4E79), split-screen \"bad line vs smart line\" cards, crisp pulse/calm meters, zero clutter",
+  "narrativeIdentityNotes": "ELI10 ~45–55s Shorts — scenario hook first, exact usable word-for-word script second, crisp takeaway last; zero academic jargon in spoken lines",
+  "educationalRoadmap": [
+    "Starter idea 1: What to say instead of \"sorry\" when you didn't do anything wrong",
+    "Starter idea 2: The 5-word calm line that ends an awkward guilt-trip",
+    "Starter idea 3: How to ask someone to repeat a rude comment without sounding angry"
+  ],
+  "createdAt": "2026-12-26T05:43:45.078Z",
+  "updatedAt": "2026-12-26T05:43:45.078Z",
+  "episodes": []
+}

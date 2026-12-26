@@ -1,0 +1,136 @@
+{
+  "slug": "money-management-part-21",
+  "channelKey": "anymyn-finance",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T05:34:00.064Z",
+  "updatedAt": "2026-12-26T05:34:00.064Z",
+  "title": "Why You Must Wait 72 Hours Before Buying",
+  "recommendedTitle": "Why You Must Wait 72 Hours Before Buying",
+  "alternativeTitles": [
+    "The $26,000 Impulse Buying Mistake",
+    "How One Cardboard Box Saves You $26,000",
+    "Stop One-Click Shopping Before It Wipes You Out",
+    "Wait 72 Hours Before Buying (The $26,000 Trick)"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Extreme Specificity",
+      "title": "The $26,000 Impulse Buying Mistake",
+      "charCount": 34,
+      "thumbnailHook": "STOP BUYING THIS",
+      "rationale": "Leverages a striking dollar figure and universal regret to capture immediate scroll-stopping attention in US and UK feeds."
+    },
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why You Must Wait 72 Hours Before Buying",
+      "charCount": 40,
+      "thumbnailHook": "THE 3 DAY TRICK",
+      "rationale": "Creates a strong curiosity loop around a counterintuitive habit that promises easy financial relief."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "How One Cardboard Box Saves You $26,000",
+      "charCount": 39,
+      "thumbnailHook": "SECRET SPENDING HACK",
+      "rationale": "Piques viewer interest by pairing a simple everyday object with a massive long-term wealth milestone."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Stop One-Click Shopping Before It Wipes You Out",
+      "charCount": 47,
+      "thumbnailHook": "DELETE CART NOW",
+      "rationale": "Applies gentle urgency to a modern digital habit that quietly drains monthly budgets."
+    },
+    {
+      "angle": "Curiosity Gap",
+      "title": "Wait 72 Hours Before Buying (The $26,000 Trick)",
+      "charCount": 47,
+      "thumbnailHook": "HIDDEN MONEY LEAK",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    }
+  ],
+  "thumbnailHook": "THE 3 DAY TRICK",
+  "engagementPrompt": "What is the most useless thing you bought online this month?",
+  "description": "One tiny tap drains thousands from your future without you noticing. Here is how the 72 hour rule stops impulse spending and builds wealth.\n\nDiscover how the 72-hour cooling-off rule prevents online impulse buying, stops buyer's remorse, and helps you compound spare cash into serious savings.\n\n💬 What is the most useless thing you bought online this month?\n\nSERIES: Money Management Skills You Need to Know — Part 23\nPrevious Episode (Part 22): Why $1 Left on Store Cards Costs $200 Extra (https://youtu.be/SEKMs6hYOeU)\nUp Next: Part 24 in the Money Management Skills You Need to Know series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Official Economic and Financial Data Archives\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.\n\n#moneymanagement #personalfinance #savingmoney #financialtips",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "impulse spending",
+    "72 hour rule",
+    "stop shopping addiction",
+    "save money habits",
+    "personal finance tips",
+    "online shopping trap",
+    "how to save money fast",
+    "money management skills",
+    "financial literacy",
+    "build wealth habits",
+    "wait 72 hours before buying",
+    "personal finance",
+    "money management"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#moneymanagement",
+    "#personalfinance",
+    "#savingmoney",
+    "#financialtips"
+  ],
+  "sources": [
+    "Official Economic and Financial Data Archives"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_a5ed2045a057",
+    "seriesSlug": "money-management-skills-you-need-to-know",
+    "seriesTitle": "Money Management Skills You Need to Know",
+    "episodeId": "ep_c044020f90c8",
+    "partNumber": 23,
+    "youtubePlaylistId": null
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 40,
+      "aboveFoldLength": 139,
+      "tagsCount": 13,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "sourceOfTruth": "studio/control-center/data/anymyn_studio.db",
+  "seriesId": "ser_7f8615c11f2e",
+  "slug": "weird-brain-experiments",
+  "channelKey": "lifethingsxd",
+  "canonicalTitle": "History's Weirdest Brain Experiments",
+  "description": "Wild true psychology experiments that flipped how we understand human memory, conformity, pain, and willpower.",
+  "generalTopic": "Historic & Surprising Behavioral Science Experiments",
+  "targetAudience": "Curious US viewers who love fast, surprising true stories about how the human brain works",
+  "language": "en",
+  "languageLocale": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "status": "active",
+  "producedCount": 0,
+  "latestCompletedPart": null,
+  "nextPartNumber": 1,
+  "youtubePlaylistId": null,
+  "visualIdentityNotes": "Unified 3-luminance ANYMYN studio (Dark #080808 / Light #EBEBEB / Sapphire #1E4E79), timeline stamps, minimalist lab cards, dramatic score reveals",
+  "narrativeIdentityNotes": "ELI10 ~50–60s Shorts — story-first hook, zero dry textbook lectures; verify citations strictly in research_notes.md and avoid repeating topics already covered in the-hidden-rules-of-how-life-actually-works or 20-sec-life (e.g., Pratfall, Bystander, Ben Franklin, Door-in-the-Face, Zajonc, Jam Study, Zeigarnik)",
+  "educationalRoadmap": [
+    "Starter idea 1: The Asch Line Test (1951) — why smart people agree with an obviously wrong room",
+    "Starter idea 2: The Loftus Car-Crash Memory Study (1974) — how one swapped word rewrites a memory",
+    "Starter idea 3: The Visible-Cookie vs Radish Willpower Room (Baumeister 1998) — and the twist later labs found"
+  ],
+  "createdAt": "2026-12-26T05:43:45.123Z",
+  "updatedAt": "2026-12-26T05:43:45.123Z",
+  "episodes": []
+}

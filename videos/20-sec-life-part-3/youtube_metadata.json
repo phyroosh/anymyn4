@@ -1,0 +1,137 @@
+{
+  "slug": "20-sec-life-part-3",
+  "channelKey": "lifethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T05:35:47.523Z",
+  "updatedAt": "2026-12-26T05:35:47.523Z",
+  "title": "Ask for this first to get a yes 3x faster",
+  "recommendedTitle": "Ask for this first to get a yes 3x faster",
+  "alternativeTitles": [
+    "Triple your success rate with one clever rule",
+    "Why asking for too much actually works",
+    "Make people say yes by starting with a no",
+    "The Trick That Gets You a Yes 3x More"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Ask for this first to get a yes 3x faster",
+      "charCount": 41,
+      "thumbnailHook": "THE REJECTION TRICK",
+      "rationale": "Creates an immediate psychological curiosity gap by teasing a counterintuitive negotiation method."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "Triple your success rate with one clever rule",
+      "charCount": 45,
+      "thumbnailHook": "MAKE THEM COMPROMISE",
+      "rationale": "Leverages precise outcome framing to attract growth-minded viewers seeking practical psychology hacks."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Why asking for too much actually works",
+      "charCount": 38,
+      "thumbnailHook": "BIG ASK SECRET",
+      "rationale": "Challenges conventional wisdom about asking for favors, driving high click-through rates on mobile feeds."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Make people say yes by starting with a no",
+      "charCount": 41,
+      "thumbnailHook": "GUARANTEED COMPLIANCE",
+      "rationale": "Pits two opposing concepts against each other to instantly hook viewers scrolling through vertical feeds."
+    },
+    {
+      "angle": "Curiosity Gap",
+      "title": "The Trick That Gets You a Yes 3x More",
+      "charCount": 37,
+      "thumbnailHook": "BRAIN GLITCH",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    }
+  ],
+  "thumbnailHook": "THE REJECTION TRICK",
+  "engagementPrompt": "What is the biggest favor you ever successfully talked someone into doing?",
+  "description": "Want to triple your chances of hearing a yes? Master the psychological negotiation tactic that makes people want to meet you halfway.\n\nDiscover the proven behavioral psychology trick behind the door-in-the-face compliance technique to instantly boost your persuasion skills in everyday conversations.\n\n💬 What is the biggest favor you ever successfully talked someone into doing?\n\nSERIES: 20-Sec Life — Part 3\nPrevious Episode (Part 2): Want them to like you? Ask for this instead. (https://youtu.be/7B9BMp4VfFw)\nUp Next: Part 4 in the 20-Sec Life series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Cialdini, R. B., Vincent, J. E., Lewis, S. K., Catalan, J., Wheeler, D., & Darby, B. L. (1975).\n\nDISCLAIMER:\nThis video is for educational and personal development purposes only and does not replace professional psychological or medical advice.\n\n#psychology #persuasion #lifehacks #mindset",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "psychology tricks",
+    "social psychology",
+    "persuasion techniques",
+    "how to get a yes",
+    "negotiation tactics",
+    "influence psychology",
+    "behavioral psychology",
+    "communication skills",
+    "mental hacks",
+    "persuasion secrets",
+    "human behavior",
+    "social influence",
+    "trick that gets you a",
+    "20-sec life"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#psychology",
+    "#persuasion",
+    "#lifehacks",
+    "#mindset"
+  ],
+  "sources": [
+    "Cialdini, R. B., Vincent, J. E., Lewis, S. K., Catalan, J., Wheeler, D., & Darby, B. L. (1975)."
+  ],
+  "disclaimer": "This video is for educational and personal development purposes only and does not replace professional psychological or medical advice.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_cc16a5192724",
+    "seriesSlug": "20-sec-life",
+    "seriesTitle": "20-Sec Life",
+    "episodeId": "ep_418c41822f49",
+    "partNumber": 3,
+    "youtubePlaylistId": null
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 41,
+      "aboveFoldLength": 133,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

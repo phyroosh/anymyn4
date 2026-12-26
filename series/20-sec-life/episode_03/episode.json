@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_cc16a5192724",
+  "seriesSlug": "20-sec-life",
+  "seriesTitle": "20-Sec Life",
+  "episodeId": "ep_418c41822f49",
+  "partNumber": 3,
+  "projectSlug": "20-sec-life-part-3",
+  "episodeTitle": "The Trick That Gets You a Yes 3x More",
+  "centralTopic": "The Door-in-the-Face compliance technique (Cialdini et al. 1975): asking for a huge request first so a polite refusal makes a smaller real request feel like a fair compromise (17% vs 50% agreement)",
+  "uniqueAngle": "The Giant-Ask Shrink Trick: ask for a giant favor you know gets a polite no, then step down to the tiny favor you actually wanted — their brain treats the smaller ask as a favor back",
+  "hook": "Want someone to say yes to a small favor? Ask for something huge first—and watch them smile when they turn you down.",
+  "mainTakeaway": "When you step back from a big ask to a small one, people naturally meet you halfway — use it honestly, never to trap.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/20-sec-life-part-3",
+  "artifacts": {
+    "scriptPath": "videos/20-sec-life-part-3/script/script.md",
+    "storyboardPath": "videos/20-sec-life-part-3/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/20-sec-life-part-3/research/research_notes.md",
+      "videos/20-sec-life-part-3/research/verified_calculations.json",
+      "videos/20-sec-life-part-3/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/20-sec-life-part-3/research/verified_calculations.json",
+    "voiceoverPath": "videos/20-sec-life-part-3/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/20-sec-life-part-3/renders/20_sec_life_part_3_master.mp4",
+    "youtubeMetadataPath": "videos/20-sec-life-part-3/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "256F6y7U99U",
+    "url": "https://youtu.be/256F6y7U99U",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T05:23:48.028Z",
+  "updatedAt": "2026-12-26T07:21:58.825Z",
+  "completedAt": "2026-12-26T05:33:42.208Z"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_a5ed2045a057",
+  "seriesSlug": "money-management-skills-you-need-to-know",
+  "seriesTitle": "Money Management Skills You Need to Know",
+  "episodeId": "ep_c044020f90c8",
+  "partNumber": 23,
+  "projectSlug": "money-management-part-21",
+  "episodeTitle": "Wait 72 Hours Before Buying (The $26,000 Trick)",
+  "centralTopic": "Impulse spending and the 72-hour cooling-off rule: how frictionless one-click checkout hijacks short-term reward circuits and how pausing 3 days frees ~$150/month to compound to ~$26,000 in 10 years at 7%",
+  "uniqueAngle": "The 72-Hour Cardboard Waiting Box: park every non-essential want on a three-day pause shelf so the shiny-toy dopamine rush fades before your card gets charged",
+  "hook": "One tiny tap buys shoes in two seconds—and silently drains twenty-six grand from your future!",
+  "mainTakeaway": "Never fight checkout temptation at full speed—put every non-essential want in a 72-hour waiting box first.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/money-management-part-21",
+  "artifacts": {
+    "scriptPath": "videos/money-management-part-21/script/script.md",
+    "storyboardPath": "videos/money-management-part-21/storyboard/storyboard.md",
+    "retentionMapPath": "videos/money-management-part-21/retention_map.md",
+    "researchRecords": [
+      "videos/money-management-part-21/research/research_notes.md",
+      "videos/money-management-part-21/research/verified_calculations.json",
+      "videos/money-management-part-21/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/money-management-part-21/research/verified_calculations.json",
+    "voiceoverPath": "videos/money-management-part-21/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/money-management-part-21/renders/money_management_part_21_master.mp4",
+    "youtubeMetadataPath": "videos/money-management-part-21/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "gw_7VLMaEKg",
+    "url": "https://youtu.be/gw_7VLMaEKg",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T05:15:02.651Z",
+  "updatedAt": "2026-12-26T07:21:59.028Z",
+  "completedAt": "2026-12-26T05:33:41.486Z"
+}

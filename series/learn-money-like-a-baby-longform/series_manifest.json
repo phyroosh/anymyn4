@@ -17,12 +17,12 @@
   "producedCount": 4,
   "latestCompletedPart": 5,
   "nextPartNumber": 6,
-  "youtubePlaylistId": null,
+  "youtubePlaylistId": "PLL5zCmoR9fJ4",
   "visualIdentityNotes": "Unified 3-luminance studio (Dark #080808 / Light #EBEBEB / Channel Accent), tactile toy-first physical metaphors, zero clutter",
   "narrativeIdentityNotes": "Explain-Like-I-m-10 (ELI10) storytelling: toy-first analogies, zero textbook attribution, 3-number diet, kitchen-table spoken English, scripts/audit_script.py PASS",
   "educationalRoadmap": [],
   "createdAt": "2026-12-09T07:49:48.437Z",
-  "updatedAt": "2026-12-25T12:37:47.696Z",
+  "updatedAt": "2026-12-26T07:21:59.049Z",
   "episodes": [
     {
       "episodeId": "ep_259f41adb9a8",
@@ -68,7 +68,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T07:50:06.564Z",
-      "updatedAt": "2026-12-25T12:37:47.682Z",
+      "updatedAt": "2026-12-26T07:21:59.041Z",
       "completedAt": "2026-12-14T13:43:32.927Z"
     },
     {
@@ -162,7 +162,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T04:56:29.957Z",
-      "updatedAt": "2026-12-25T12:37:47.686Z",
+      "updatedAt": "2026-12-26T07:21:59.044Z",
       "completedAt": "2026-12-17T05:35:49.144Z"
     },
     {
@@ -209,7 +209,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T06:39:14.951Z",
-      "updatedAt": "2026-12-25T12:37:47.691Z",
+      "updatedAt": "2026-12-26T07:21:59.046Z",
       "completedAt": "2026-12-18T12:58:27.863Z"
     },
     {
@@ -250,7 +250,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-19T06:33:36.339Z",
-      "updatedAt": "2026-12-25T12:37:47.696Z",
+      "updatedAt": "2026-12-26T07:21:59.049Z",
       "completedAt": "2026-12-19T07:18:14.025Z"
     }
   ]

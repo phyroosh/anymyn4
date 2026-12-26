@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "sourceOfTruth": "studio/control-center/data/anymyn_studio.db",
+  "seriesId": "ser_a7c52222cebb",
+  "slug": "everyday-dark-patterns",
+  "channelKey": "lifethingsxd",
+  "canonicalTitle": "Everyday Dark Patterns",
+  "description": "How apps, menus, feeds, and everyday design quietly hijack your attention, habits, and willpower.",
+  "generalTopic": "Behavioral Design, Attention Traps & Dark Patterns (Non-Finance)",
+  "targetAudience": "Curious US viewers who want to spot how modern apps and environments nudge their behavior",
+  "language": "en",
+  "languageLocale": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "status": "active",
+  "producedCount": 0,
+  "latestCompletedPart": null,
+  "nextPartNumber": 1,
+  "youtubePlaylistId": null,
+  "visualIdentityNotes": "Unified 3-luminance ANYMYN studio (Dark #080808 / Light #EBEBEB / Sapphire #1E4E79), minimalist UI mockups, red dot alerts, friction mazes, slot-machine scroll wheels",
+  "narrativeIdentityNotes": "ELI10 ~45–55s Shorts — keep pure pricing/money math on anymyn-finance and focus strictly on design, attention, friction, and dopamine loops",
+  "educationalRoadmap": [
+    "Starter idea 1: Why notification dots are red instead of blue (urgency hijacking)",
+    "Starter idea 2: Why canceling takes 6 clicks while signing up takes 1 (roach-motel friction)",
+    "Starter idea 3: Why pull-to-refresh copies a Vegas slot machine lever"
+  ],
+  "createdAt": "2026-12-26T05:43:45.105Z",
+  "updatedAt": "2026-12-26T05:43:45.105Z",
+  "episodes": []
+}

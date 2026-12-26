@@ -1,0 +1,56 @@
+{
+  "episode": "20-sec-money-part-2",
+  "topic": "10-for-1 Stock Split",
+  "currency": "USD",
+  "toy_example": {
+    "pre_split": {
+      "shares": "1",
+      "price_per_share_usd": "1000.00",
+      "total_value_usd": "1000.00"
+    },
+    "split_ratio": "10-for-1",
+    "post_split": {
+      "shares": "10",
+      "price_per_share_usd": "100.00",
+      "total_value_usd": "1000.00"
+    },
+    "per_share_price_change_pct": "-90.00",
+    "total_value_change_usd": "0.00",
+    "total_value_change_pct": "0.00"
+  },
+  "company_level_invariance": {
+    "pre_total_shares": "1000000",
+    "post_total_shares": "10000000",
+    "pre_market_cap_usd": "1000000000.00",
+    "post_market_cap_usd": "1000000000.00",
+    "shareholder_ownership_pre_pct": "0.0001",
+    "shareholder_ownership_post_pct": "0.0001"
+  },
+  "historical_examples": [
+    {
+      "company": "Nvidia (NVDA)",
+      "ratio": "10-for-1",
+      "date": "June 2024",
+      "effective_price_factor": "0.10"
+    },
+    {
+      "company": "Chipotle (CMG)",
+      "ratio": "50-for-1",
+      "date": "June 2024",
+      "effective_price_factor": "0.02"
+    },
+    {
+      "company": "Apple (AAPL)",
+      "ratio": "4-for-1",
+      "date": "August 2020",
+      "effective_price_factor": "0.25"
+    }
+  ],
+  "sources": [
+    "U.S. SEC Investor.gov \u2014 Stock Splits (https://www.investor.gov/introduction-investing/investing-basics/glossary/stock-splits)",
+    "Nvidia Corporation 10-for-1 Forward Stock Split (effective June 7, 2024)",
+    "Chipotle Mexican Grill 50-for-1 Forward Stock Split (June 2024)",
+    "Apple Inc. 4-for-1 Forward Stock Split (August 2020)"
+  ],
+  "assertions_passed": true
+}

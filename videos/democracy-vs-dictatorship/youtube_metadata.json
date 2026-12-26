@@ -1,0 +1,121 @@
+{
+  "slug": "democracy-vs-dictatorship",
+  "channelKey": "anymyn-finance",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T05:14:02.575Z",
+  "updatedAt": "2026-12-26T05:14:02.575Z",
+  "title": "Democracy Vs Dictatorship",
+  "recommendedTitle": "Democracy Vs Dictatorship",
+  "alternativeTitles": [
+    "The Silent Trap Behind Democracy Vs Dictatorship",
+    "How Democracy Vs Dictatorship Costs You $10,000",
+    "Stop Guessing About Democracy Vs Dictatorship",
+    "Fix Democracy Vs Dictatorship in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Democracy Vs Dictatorship",
+      "charCount": 25,
+      "thumbnailHook": "HIDDEN MONEY LEAK",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind Democracy Vs Dictatorship",
+      "charCount": 48,
+      "thumbnailHook": "COSTS YOU THOUSANDS",
+      "rationale": "Triggers US/UK loss aversion—viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How Democracy Vs Dictatorship Costs You $10,000",
+      "charCount": 47,
+      "thumbnailHook": "$10,000 MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About Democracy Vs Dictatorship",
+      "charCount": 45,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix Democracy Vs Dictatorship in 60 Seconds",
+      "charCount": 43,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "HIDDEN MONEY LEAK",
+  "engagementPrompt": "Quick question: What's one money rule you wish someone explained to you before your very first paycheck?",
+  "description": "Why democracy vs dictatorship works completely differently than most people think—and what happens when you miss the hidden rule.\n\nA clear, evidence-backed breakdown of democracy vs dictatorship with one practical rule you can use today.\n\n💬 Quick question: What's one money rule you wish someone explained to you before your very first paycheck?\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Official Economic and Financial Data Archives\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.\n\n#PersonalFinance #MoneyManagement #FinancialLiteracy #ANYMYN",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "democracy vs dictatorship",
+    "personal finance",
+    "financial literacy",
+    "money management"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#PersonalFinance",
+    "#MoneyManagement",
+    "#FinancialLiteracy",
+    "#ANYMYN"
+  ],
+  "sources": [
+    "Official Economic and Financial Data Archives"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "qualityAudit": {
+    "passed": true,
+    "score": 95,
+    "issues": [],
+    "warnings": [
+      "Only 4 tags provided (recommend 8–14 clean US/UK search tags)."
+    ],
+    "metrics": {
+      "titleLength": 25,
+      "aboveFoldLength": 129,
+      "tagsCount": 4,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

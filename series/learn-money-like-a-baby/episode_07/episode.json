@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_d9c14b45546d",
+  "seriesSlug": "learn-money-like-a-baby",
+  "seriesTitle": "Learn Money Like a Baby",
+  "episodeId": "ep_90e1305cbc28",
+  "partNumber": 7,
+  "projectSlug": "learn-money-part-5",
+  "episodeTitle": "Why Selling $100 of Lemonade Leaves You Broke",
+  "centralTopic": "Revenue vs profit vs expenses: why gross sales cash in the jar is not what you keep, using US business net profit margin benchmarks (~10% S&P 500 average, ~2-5% grocery)",
+  "uniqueAngle": "The Lemonade-Stand Trick: ten ten-dollar bills pour into the jar, then lemons, sugar, ice, cups, and paying yourself grab back almost everything leaving just a sliver of real profit",
+  "hook": "Sell a hundred bucks of lemonade in one sunny day—and somehow go home with almost nothing? Where did the money go?!",
+  "mainTakeaway": "Cash coming in is never the same as cash you keep—real wealth lives in profit, not revenue.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/learn-money-part-5",
+  "artifacts": {
+    "scriptPath": "videos/learn-money-part-5/script/script.md",
+    "storyboardPath": "videos/learn-money-part-5/storyboard/storyboard.md",
+    "retentionMapPath": "videos/learn-money-part-5/retention_map.md",
+    "researchRecords": [
+      "videos/learn-money-part-5/research/research_notes.md",
+      "videos/learn-money-part-5/research/verified_calculations.json",
+      "videos/learn-money-part-5/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/learn-money-part-5/research/verified_calculations.json",
+    "voiceoverPath": "videos/learn-money-part-5/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/learn-money-part-5/renders/learn_money_part_5_master.mp4",
+    "youtubeMetadataPath": "videos/learn-money-part-5/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "K00CCBk0NOs",
+    "url": "https://youtu.be/K00CCBk0NOs",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLFs56zZTGMT0"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T05:14:48.263Z",
+  "updatedAt": "2026-12-26T07:21:59.229Z",
+  "completedAt": "2026-12-26T05:23:12.231Z"
+}

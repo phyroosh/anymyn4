@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "sourceOfTruth": "studio/control-center/data/anymyn_studio.db",
+  "seriesId": "ser_720115d0573e",
+  "slug": "two-minute-experiments",
+  "channelKey": "lifethingsxd",
+  "canonicalTitle": "2-Minute Experiments",
+  "description": "Tiny, science-backed social, focus, and mood experiments you can test today and see results right away.",
+  "generalTopic": "Actionable Daily Micro-Experiments for Focus, Mood & Social Skills",
+  "targetAudience": "Curious US viewers who like trying one practical challenge right away and sharing results in comments",
+  "language": "en",
+  "languageLocale": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "status": "active",
+  "producedCount": 0,
+  "latestCompletedPart": null,
+  "nextPartNumber": 1,
+  "youtubePlaylistId": null,
+  "visualIdentityNotes": "Unified 3-luminance ANYMYN studio (Dark #080808 / Light #EBEBEB / Sapphire #1E4E79), countdown timers, crisp checklist cards, before/after result bars",
+  "narrativeIdentityNotes": "ELI10 ~35–50s Shorts — fast setup -> exact 1-step challenge -> why it works -> comment prompt asking viewers what happened when they tried it",
+  "educationalRoadmap": [
+    "Starter idea 1: The 90-second physiological sigh test when your chest feels tight",
+    "Starter idea 2: The 2-second eye-contact hold that makes strangers open up faster",
+    "Starter idea 3: The 60-second \"write the first ugly line\" focus ignition test"
+  ],
+  "createdAt": "2026-12-26T05:43:45.113Z",
+  "updatedAt": "2026-12-26T05:43:45.113Z",
+  "episodes": []
+}

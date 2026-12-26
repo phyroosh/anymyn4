@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 18,
-  "latestCompletedPart": 20,
-  "nextPartNumber": 21,
+  "producedCount": 21,
+  "latestCompletedPart": 23,
+  "nextPartNumber": 24,
   "youtubePlaylistId": null,
   "visualIdentityNotes": "Unified Ivory Grid Studio (#F3EFE5 / #FAF7F0 / #E9DFC9), tactile physical metaphors, zero dark dashboard cards",
   "narrativeIdentityNotes": "Curious 10-Year-Old standard, spoken delivery, retention-engineered open loops",
   "educationalRoadmap": [],
   "createdAt": "2026-11-11T16:26:52.111Z",
-  "updatedAt": "2026-12-25T12:37:47.628Z",
+  "updatedAt": "2026-12-26T07:21:59.029Z",
   "episodes": [
     {
       "episodeId": "ep_816b93818ab0",
@@ -68,7 +68,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-11T16:26:52.311Z",
-      "updatedAt": "2026-12-25T12:37:47.554Z",
+      "updatedAt": "2026-12-26T07:21:58.835Z",
       "completedAt": "2026-11-11T16:32:11.270Z"
     },
     {
@@ -115,7 +115,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-12T03:34:19.794Z",
-      "updatedAt": "2026-12-25T12:37:47.558Z",
+      "updatedAt": "2026-12-26T07:21:58.839Z",
       "completedAt": "2026-11-12T04:04:16.725Z"
     },
     {
@@ -251,7 +251,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-17T09:01:44.873Z",
-      "updatedAt": "2026-12-25T12:37:47.562Z",
+      "updatedAt": "2026-12-26T07:21:58.841Z",
       "completedAt": "2026-11-17T13:34:40.269Z"
     },
     {
@@ -292,7 +292,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-19T07:13:29.429Z",
-      "updatedAt": "2026-12-25T12:37:47.566Z",
+      "updatedAt": "2026-12-26T07:21:58.845Z",
       "completedAt": "2026-11-19T08:10:24.655Z"
     },
     {
@@ -333,7 +333,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-20T15:21:19.662Z",
-      "updatedAt": "2026-12-25T12:37:47.570Z",
+      "updatedAt": "2026-12-26T07:21:58.848Z",
       "completedAt": "2026-11-20T16:29:42.897Z"
     },
     {
@@ -374,7 +374,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-22T11:07:36.648Z",
-      "updatedAt": "2026-12-25T12:37:47.575Z",
+      "updatedAt": "2026-12-26T07:21:58.853Z",
       "completedAt": "2026-11-23T17:21:39.949Z"
     },
     {
@@ -415,7 +415,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-25T04:30:13.008Z",
-      "updatedAt": "2026-12-25T12:37:47.578Z",
+      "updatedAt": "2026-12-26T07:21:58.856Z",
       "completedAt": "2026-11-25T05:28:31.105Z"
     },
     {
@@ -462,7 +462,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-29T15:31:20.011Z",
-      "updatedAt": "2026-12-25T12:37:47.582Z",
+      "updatedAt": "2026-12-26T07:21:58.859Z",
       "completedAt": "2026-11-29T16:44:40.956Z"
     },
     {
@@ -509,7 +509,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-30T19:17:12.624Z",
-      "updatedAt": "2026-12-25T12:37:47.587Z",
+      "updatedAt": "2026-12-26T07:21:58.862Z",
       "completedAt": "2026-12-02T21:12:11.133Z"
     },
     {
@@ -556,7 +556,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-03T05:32:38.644Z",
-      "updatedAt": "2026-12-25T12:37:47.593Z",
+      "updatedAt": "2026-12-26T07:21:58.865Z",
       "completedAt": "2026-12-03T05:57:41.135Z"
     },
     {
@@ -597,7 +597,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-04T14:06:28.564Z",
-      "updatedAt": "2026-12-25T12:37:47.598Z",
+      "updatedAt": "2026-12-26T07:21:58.868Z",
       "completedAt": "2026-12-04T15:33:09.483Z"
     },
     {
@@ -638,7 +638,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-07T13:22:05.382Z",
-      "updatedAt": "2026-12-25T12:37:47.602Z",
+      "updatedAt": "2026-12-26T07:21:58.871Z",
       "completedAt": "2026-12-07T13:42:13.430Z"
     },
     {
@@ -685,7 +685,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T01:15:31.337Z",
-      "updatedAt": "2026-12-25T12:37:47.607Z",
+      "updatedAt": "2026-12-26T07:21:58.873Z",
       "completedAt": "2026-12-09T01:26:01.023Z"
     },
     {
@@ -732,7 +732,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T06:45:55.157Z",
-      "updatedAt": "2026-12-25T12:37:47.611Z",
+      "updatedAt": "2026-12-26T07:21:58.876Z",
       "completedAt": "2026-12-09T07:12:23.604Z"
     },
     {
@@ -779,7 +779,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-10T06:34:32.410Z",
-      "updatedAt": "2026-12-25T12:37:47.616Z",
+      "updatedAt": "2026-12-26T07:21:58.879Z",
       "completedAt": "2026-12-10T06:50:37.466Z"
     },
     {
@@ -826,7 +826,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T04:40:53.079Z",
-      "updatedAt": "2026-12-25T12:37:47.620Z",
+      "updatedAt": "2026-12-26T07:21:58.882Z",
       "completedAt": "2026-12-17T04:54:24.795Z"
     },
     {
@@ -873,7 +873,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T06:33:07.643Z",
-      "updatedAt": "2026-12-25T12:37:47.624Z",
+      "updatedAt": "2026-12-26T07:21:58.884Z",
       "completedAt": "2026-12-18T11:53:50.028Z"
     },
     {
@@ -914,8 +914,135 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-19T06:32:16.569Z",
-      "updatedAt": "2026-12-25T12:37:47.627Z",
+      "updatedAt": "2026-12-26T07:21:58.886Z",
       "completedAt": "2026-12-19T06:46:12.002Z"
+    },
+    {
+      "episodeId": "ep_yt_blgvthg7tse",
+      "seriesId": "ser_a5ed2045a057",
+      "partNumber": 21,
+      "projectSlug": "money-management-yt-part-21",
+      "episodeTitle": "Why Medium Popcorn Exists Just to Trick You",
+      "centralTopic": "The Decoy Effect in pricing: movie theaters, coffee shops, and subscription tiers",
+      "uniqueAngle": "The fake-buddy middle popcorn option + thumb-cover test",
+      "hook": "Ever notice medium popcorn costs almost the same as the giant tub?",
+      "mainTakeaway": "Cover the decoy option with your thumb to see the real value.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": null,
+      "artifacts": {
+        "scriptPath": null,
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [],
+        "calculationsPath": null,
+        "voiceoverPath": null,
+        "voiceId": null,
+        "voiceModel": null,
+        "finalVideoPath": null,
+        "youtubeMetadataPath": null
+      },
+      "youtube": {
+        "videoId": "BLGVthG7tSE",
+        "url": "https://youtu.be/BLGVthG7tSE",
+        "publicationStatus": "published",
+        "playlistId": null
+      },
+      "status": "published",
+      "statusLabel": "Published",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-21T18:30:25Z",
+      "updatedAt": "2026-12-26T07:21:58.889Z",
+      "completedAt": "2026-12-21T18:30:25Z"
+    },
+    {
+      "episodeId": "ep_yt_sekms6hyoeu",
+      "seriesId": "ser_a5ed2045a057",
+      "partNumber": 22,
+      "projectSlug": "money-management-yt-part-22",
+      "episodeTitle": "Why $1 Left on Store Cards Costs $200 Extra",
+      "centralTopic": "Deferred interest retail store credit cards vs true 0% intro APR",
+      "uniqueAngle": "Missing  triggers massive retroactive back interest on deferred-interest promos",
+      "hook": "Ever wonder why missing just one dollar on a retail store card triggers huge back interest?",
+      "mainTakeaway": "Always check whether a promo is deferred interest vs true 0% APR.",
+      "topicsCovered": [],
+      "episodeSummary": "Published on YouTube on 2026-12-24 labeled Part 21 (duplicate number after BLGVthG7tSE); tracked canonically as Part 22.",
+      "projectDir": null,
+      "artifacts": {
+        "scriptPath": null,
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [],
+        "calculationsPath": null,
+        "voiceoverPath": null,
+        "voiceId": null,
+        "voiceModel": null,
+        "finalVideoPath": null,
+        "youtubeMetadataPath": null
+      },
+      "youtube": {
+        "videoId": "SEKMs6hYOeU",
+        "url": "https://youtu.be/SEKMs6hYOeU",
+        "publicationStatus": "published",
+        "playlistId": null
+      },
+      "status": "published",
+      "statusLabel": "Published",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-24T18:30:34Z",
+      "updatedAt": "2026-12-26T07:21:58.891Z",
+      "completedAt": "2026-12-24T18:30:34Z"
+    },
+    {
+      "episodeId": "ep_c044020f90c8",
+      "seriesId": "ser_a5ed2045a057",
+      "partNumber": 23,
+      "projectSlug": "money-management-part-21",
+      "episodeTitle": "Wait 72 Hours Before Buying (The $26,000 Trick)",
+      "centralTopic": "Impulse spending and the 72-hour cooling-off rule: how frictionless one-click checkout hijacks short-term reward circuits and how pausing 3 days frees ~$150/month to compound to ~$26,000 in 10 years at 7%",
+      "uniqueAngle": "The 72-Hour Cardboard Waiting Box: park every non-essential want on a three-day pause shelf so the shiny-toy dopamine rush fades before your card gets charged",
+      "hook": "One tiny tap buys shoes in two seconds—and silently drains twenty-six grand from your future!",
+      "mainTakeaway": "Never fight checkout temptation at full speed—put every non-essential want in a 72-hour waiting box first.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/money-management-part-21",
+      "artifacts": {
+        "scriptPath": "videos/money-management-part-21/script/script.md",
+        "storyboardPath": "videos/money-management-part-21/storyboard/storyboard.md",
+        "retentionMapPath": "videos/money-management-part-21/retention_map.md",
+        "researchRecords": [
+          "videos/money-management-part-21/research/research_notes.md",
+          "videos/money-management-part-21/research/verified_calculations.json",
+          "videos/money-management-part-21/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/money-management-part-21/research/verified_calculations.json",
+        "voiceoverPath": "videos/money-management-part-21/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/money-management-part-21/renders/money_management_part_21_master.mp4",
+        "youtubeMetadataPath": "videos/money-management-part-21/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "gw_7VLMaEKg",
+        "url": "https://youtu.be/gw_7VLMaEKg",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-26T05:15:02.651Z",
+      "updatedAt": "2026-12-26T07:21:59.028Z",
+      "completedAt": "2026-12-26T05:33:41.486Z"
     }
   ]
 }

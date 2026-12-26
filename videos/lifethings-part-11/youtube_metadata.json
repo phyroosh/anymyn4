@@ -1,0 +1,139 @@
+{
+  "slug": "lifethings-part-11",
+  "channelKey": "lifethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T05:35:40.925Z",
+  "updatedAt": "2026-12-26T05:35:40.925Z",
+  "title": "Why You Suddenly Love Songs You Hated",
+  "recommendedTitle": "Why You Suddenly Love Songs You Hated",
+  "alternativeTitles": [
+    "Your Brain Is Tricking You Into Loving This",
+    "Are You Buying Garbage Just Because It's Familiar?",
+    "Why Repetition Makes You Love Terrible Things",
+    "Why Songs You Hate Become Your Favorite"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why You Suddenly Love Songs You Hated",
+      "charCount": 37,
+      "thumbnailHook": "SECRET BRAIN TRICK",
+      "rationale": "Triggers immediate curiosity about personal behavior changes using high-volume US search intent."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Your Brain Is Tricking You Into Loving This",
+      "charCount": 43,
+      "thumbnailHook": "STOP FALLING FOR IT",
+      "rationale": "Leverages contrarian framing to make viewers question their daily consumption habits and choices."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Are You Buying Garbage Just Because It's Familiar?",
+      "charCount": 50,
+      "thumbnailHook": "FAKE PREFERENCES",
+      "rationale": "Direct challenge format that forces the viewer to pause and evaluate their purchasing decisions."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "Why Repetition Makes You Love Terrible Things",
+      "charCount": 45,
+      "thumbnailHook": "THE REPETITION TRAP",
+      "rationale": "Highlights the psychological mechanism plainly to drive high click-through rates in US feeds."
+    },
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Songs You Hate Become Your Favorite",
+      "charCount": 39,
+      "thumbnailHook": "BRAIN GLITCH",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    }
+  ],
+  "thumbnailHook": "SECRET BRAIN TRICK",
+  "engagementPrompt": "What is one song you hated at first that became your favorite after hearing it a few times?",
+  "description": "Ever wonder why a song you hated suddenly becomes your favorite? Your brain uses a sneaky mental shortcut that makes familiar things feel good.\n\nDiscover how the mere-exposure effect tricks your brain into developing preferences for repeated songs, logos, and habits without you realizing it.\n\n💬 What is one song you hated at first that became your favorite after hearing it a few times?\n\nSERIES: The Hidden Rules of How Life Actually Works — Part 12\nPrevious Episode (Part 11): Why Spilling Coffee Makes People Like You More (https://youtu.be/vghhR4z5b78)\nUp Next: Part 13 in the The Hidden Rules of How Life Actually Works series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Zajonc, R. B. (1968).\n• Bornstein, R. F. (1989).\n• two seconds\n\nDISCLAIMER:\nThis video is for educational and personal development purposes only and does not replace professional psychological or medical advice.\n\n#psychology #mentalmodels #mindset #selfimprovement",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "mere exposure effect",
+    "psychology tricks",
+    "why your brain lies to you",
+    "hidden brain hacks",
+    "mental shortcuts",
+    "cognitive biases",
+    "why you like certain songs",
+    "psychology of habits",
+    "brain manipulation",
+    "consumer psychology",
+    "behavioral psychology",
+    "songs you hate become your",
+    "self improvement",
+    "habits"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#psychology",
+    "#mentalmodels",
+    "#mindset",
+    "#selfimprovement"
+  ],
+  "sources": [
+    "Zajonc, R. B. (1968).",
+    "Bornstein, R. F. (1989).",
+    "two seconds"
+  ],
+  "disclaimer": "This video is for educational and personal development purposes only and does not replace professional psychological or medical advice.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_951b2db673fb",
+    "seriesSlug": "the-hidden-rules-of-how-life-actually-works",
+    "seriesTitle": "The Hidden Rules of How Life Actually Works",
+    "episodeId": "ep_54b27f59e27a",
+    "partNumber": 12,
+    "youtubePlaylistId": null
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 37,
+      "aboveFoldLength": 143,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

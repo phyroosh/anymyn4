@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 10,
-  "latestCompletedPart": 10,
-  "nextPartNumber": 11,
+  "producedCount": 12,
+  "latestCompletedPart": 12,
+  "nextPartNumber": 13,
   "youtubePlaylistId": null,
   "visualIdentityNotes": "Unified 3-luminance studio (Dark #080808 / Light #EBEBEB / Channel Accent), tactile physical metaphors, zero clutter",
   "narrativeIdentityNotes": "Curious 10-Year-Old standard, spoken delivery, retention-engineered open loops",
   "educationalRoadmap": [],
   "createdAt": "2026-12-03T08:22:00.896Z",
-  "updatedAt": "2026-12-25T12:37:47.673Z",
+  "updatedAt": "2026-12-26T07:21:58.664Z",
   "episodes": [
     {
       "episodeId": "ep_ad2d4ecd2c27",
@@ -67,7 +67,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-03T08:22:01.035Z",
-      "updatedAt": "2026-12-25T12:37:47.639Z",
+      "updatedAt": "2026-12-26T07:21:58.479Z",
       "completedAt": "2026-12-03T08:36:25.555Z"
     },
     {
@@ -108,7 +108,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-04T15:46:42.685Z",
-      "updatedAt": "2026-12-25T12:37:47.643Z",
+      "updatedAt": "2026-12-26T07:21:58.481Z",
       "completedAt": "2026-12-04T16:16:58.575Z"
     },
     {
@@ -149,7 +149,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-04T20:04:32.530Z",
-      "updatedAt": "2026-12-25T12:37:47.647Z",
+      "updatedAt": "2026-12-26T07:21:58.485Z",
       "completedAt": "2026-12-04T20:43:22.120Z"
     },
     {
@@ -190,7 +190,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-07T13:23:20.119Z",
-      "updatedAt": "2026-12-25T12:37:47.651Z",
+      "updatedAt": "2026-12-26T07:21:58.488Z",
       "completedAt": "2026-12-07T13:42:52.993Z"
     },
     {
@@ -231,7 +231,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-08T07:47:15.223Z",
-      "updatedAt": "2026-12-25T12:37:47.654Z",
+      "updatedAt": "2026-12-26T07:21:58.491Z",
       "completedAt": "2026-12-08T08:27:19.899Z"
     },
     {
@@ -278,7 +278,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T01:27:01.108Z",
-      "updatedAt": "2026-12-25T12:37:47.658Z",
+      "updatedAt": "2026-12-26T07:21:58.495Z",
       "completedAt": "2026-12-09T01:35:59.698Z"
     },
     {
@@ -325,7 +325,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T07:16:46.732Z",
-      "updatedAt": "2026-12-25T12:37:47.661Z",
+      "updatedAt": "2026-12-26T07:21:58.499Z",
       "completedAt": "2026-12-09T07:33:22.394Z"
     },
     {
@@ -372,7 +372,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T05:22:50.333Z",
-      "updatedAt": "2026-12-25T12:37:47.664Z",
+      "updatedAt": "2026-12-26T07:21:58.502Z",
       "completedAt": "2026-12-17T05:41:53.747Z"
     },
     {
@@ -419,7 +419,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T06:42:37.416Z",
-      "updatedAt": "2026-12-25T12:37:47.668Z",
+      "updatedAt": "2026-12-26T07:21:58.506Z",
       "completedAt": "2026-12-18T13:22:28.131Z"
     },
     {
@@ -460,8 +460,94 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-19T06:38:00.029Z",
-      "updatedAt": "2026-12-25T12:37:47.671Z",
+      "updatedAt": "2026-12-26T07:21:58.509Z",
       "completedAt": "2026-12-19T06:56:01.303Z"
+    },
+    {
+      "episodeId": "ep_yt_vghhr4z5b78",
+      "seriesId": "ser_951b2db673fb",
+      "partNumber": 11,
+      "projectSlug": "lifethings-yt-part-11",
+      "episodeTitle": "Why Spilling Coffee Makes People Like You More",
+      "centralTopic": "The Pratfall Effect (Aronson et al. 1966): competent people become more likable after a small flaw",
+      "uniqueAngle": "Spilling coffee jumps a superstar quiz player +45% in likability",
+      "hook": "Ever spill coffee in front of people and wish the floor would swallow you?",
+      "mainTakeaway": "Build real skill first, then stop hiding tiny human oops moments.",
+      "topicsCovered": [],
+      "episodeSummary": "Also re-uploaded on 2026-12-24 as Fm9JLy1tw60 (Why Spilling Coffee Makes You More Likable, 53s).",
+      "projectDir": null,
+      "artifacts": {
+        "scriptPath": null,
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [],
+        "calculationsPath": null,
+        "voiceoverPath": null,
+        "voiceId": null,
+        "voiceModel": null,
+        "finalVideoPath": null,
+        "youtubeMetadataPath": null
+      },
+      "youtube": {
+        "videoId": "vghhR4z5b78",
+        "url": "https://youtu.be/vghhR4z5b78",
+        "publicationStatus": "published",
+        "playlistId": null
+      },
+      "status": "published",
+      "statusLabel": "Published",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-21T18:30:35Z",
+      "updatedAt": "2026-12-26T07:21:58.513Z",
+      "completedAt": "2026-12-21T18:30:35Z"
+    },
+    {
+      "episodeId": "ep_54b27f59e27a",
+      "seriesId": "ser_951b2db673fb",
+      "partNumber": 12,
+      "projectSlug": "lifethings-part-11",
+      "episodeTitle": "Why Songs You Hate Become Your Favorite",
+      "centralTopic": "The Mere-Exposure Effect (Zajonc 1968): why repeated harmless exposure breeds preference across songs, logos, faces, and habits, and how to stop mistaking familiar for good",
+      "uniqueAngle": "The Familiar-Sticker Brain Shortcut: your brain slaps a glowing safe-and-good sticker on anything it sees a few times—even stuff you hated at first",
+      "hook": "Hear a weird song once and you skip it in two seconds—hear it ten times and suddenly you're singing it in the shower?!",
+      "mainTakeaway": "Your brain confuses familiar with good—pause and ask if you actually love it, or if you just saw it five times.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/lifethings-part-11",
+      "artifacts": {
+        "scriptPath": "videos/lifethings-part-11/script/script.md",
+        "storyboardPath": "videos/lifethings-part-11/storyboard/storyboard.md",
+        "retentionMapPath": "videos/lifethings-part-11/retention_map.md",
+        "researchRecords": [
+          "videos/lifethings-part-11/research/research_notes.md",
+          "videos/lifethings-part-11/research/verified_calculations.json",
+          "videos/lifethings-part-11/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/lifethings-part-11/research/verified_calculations.json",
+        "voiceoverPath": "videos/lifethings-part-11/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/lifethings-part-11/renders/lifethings_part_11_master.mp4",
+        "youtubeMetadataPath": "videos/lifethings-part-11/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "TZ8Wm2lvyv4",
+        "url": "https://youtu.be/TZ8Wm2lvyv4",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-26T05:15:02.889Z",
+      "updatedAt": "2026-12-26T07:21:58.663Z",
+      "completedAt": "2026-12-26T05:33:41.974Z"
     }
   ]
 }
