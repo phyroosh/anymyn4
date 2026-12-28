@@ -14,9 +14,9 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 0,
-  "latestCompletedPart": null,
-  "nextPartNumber": 1,
+  "producedCount": 4,
+  "latestCompletedPart": 4,
+  "nextPartNumber": 5,
   "youtubePlaylistId": null,
   "visualIdentityNotes": "Unified 3-luminance ANYMYN studio (Dark #080808 / Light #EBEBEB / Sapphire #1E4E79), split-screen \"bad line vs smart line\" cards, crisp pulse/calm meters, zero clutter",
   "narrativeIdentityNotes": "ELI10 ~45–55s Shorts — scenario hook first, exact usable word-for-word script second, crisp takeaway last; zero academic jargon in spoken lines",
@@ -26,6 +26,187 @@
     "Starter idea 3: How to ask someone to repeat a rude comment without sounding angry"
   ],
   "createdAt": "2026-12-26T05:43:45.078Z",
-  "updatedAt": "2026-12-26T05:43:45.078Z",
-  "episodes": []
+  "updatedAt": "2026-12-28T12:28:10.675Z",
+  "episodes": [
+    {
+      "episodeId": "ep_7dccd19c57cf",
+      "seriesId": "ser_92d753529c11",
+      "partNumber": 1,
+      "projectSlug": "quiet-power-part-1",
+      "episodeTitle": "The 3-Second Pause That Wins Hard Talks",
+      "centralTopic": "Conversational silence and the 3-second calm pause during high-pressure conversations, plus a ready-to-use boundary line",
+      "uniqueAngle": "Panicked rushing words vs calm 3-second silence — pressure shifts back without raising your voice",
+      "hook": "When someone tries to rush you into saying yes... count to three in silence and watch what happens to their face.",
+      "mainTakeaway": "Never rush to fill awkward silence—give yourself three calm seconds and one simple line.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/quiet-power-part-1",
+      "artifacts": {
+        "scriptPath": "videos/quiet-power-part-1/script/script.md",
+        "storyboardPath": "videos/quiet-power-part-1/storyboard/storyboard.md",
+        "retentionMapPath": "videos/quiet-power-part-1/retention_map.md",
+        "researchRecords": [
+          "videos/quiet-power-part-1/research/research_notes.md",
+          "videos/quiet-power-part-1/research/verified_calculations.json",
+          "videos/quiet-power-part-1/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/quiet-power-part-1/research/verified_calculations.json",
+        "voiceoverPath": "videos/quiet-power-part-1/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/quiet-power-part-1/renders/quiet_power_part_1_master.mp4",
+        "youtubeMetadataPath": "videos/quiet-power-part-1/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "QNoeyhdWqew",
+        "url": "https://youtu.be/QNoeyhdWqew",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-26T09:09:20.687Z",
+      "updatedAt": "2026-12-28T11:45:05.473Z",
+      "completedAt": "2026-12-26T09:21:16.134Z"
+    },
+    {
+      "episodeId": "ep_ab5510fd5a0a",
+      "seriesId": "ser_92d753529c11",
+      "partNumber": 2,
+      "projectSlug": "quiet-power-part-2",
+      "episodeTitle": "Stop Saying Sorry When It Isn't Your Fault",
+      "centralTopic": "Practical communication script: swapping reflex 'sorry' apologies for confident 'thank you' appreciation lines",
+      "uniqueAngle": "The Two-Word Swap: turn 'sorry I'm late' into 'thanks for waiting' so people feel respected instead of spotting a flaw",
+      "hook": "Every time you say 'sorry to bother you,' you accidentally tell the room you shouldn't be there.",
+      "mainTakeaway": "Swap unnecessary apologies for gratitude—it keeps your warmth while quietly raising respect.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/quiet-power-part-2",
+      "artifacts": {
+        "scriptPath": "videos/quiet-power-part-2/script/script.md",
+        "storyboardPath": "videos/quiet-power-part-2/storyboard/storyboard.md",
+        "retentionMapPath": "videos/quiet-power-part-2/retention_map.md",
+        "researchRecords": [
+          "videos/quiet-power-part-2/research/research_notes.md",
+          "videos/quiet-power-part-2/research/verified_calculations.json",
+          "videos/quiet-power-part-2/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/quiet-power-part-2/research/verified_calculations.json",
+        "voiceoverPath": "videos/quiet-power-part-2/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/quiet-power-part-2/renders/quiet_power_part_2_master.mp4",
+        "youtubeMetadataPath": "videos/quiet-power-part-2/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "ZTpT8EyK5Rg",
+        "url": "https://youtu.be/ZTpT8EyK5Rg",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-26T13:06:43.118Z",
+      "updatedAt": "2026-12-28T11:45:05.613Z",
+      "completedAt": "2026-12-26T14:20:25.620Z"
+    },
+    {
+      "episodeId": "ep_2a8ccbc9018c",
+      "seriesId": "ser_92d753529c11",
+      "partNumber": 3,
+      "projectSlug": "quiet-power-part-3",
+      "episodeTitle": "Repeat Their Last 3 Words to Get Truth",
+      "centralTopic": "Verbal keyword mirroring (echoing the last two or three words as a calm gentle question, distinct from posture mirroring) to help people feel heard and share the real story naturally",
+      "uniqueAngle": "Practical calm communication tool using three echoed words instead of pushing with interrogation questions",
+      "hook": "Want someone to tell you the whole truth? Just repeat their last three words softly.",
+      "mainTakeaway": "A calm three-word echo makes people feel heard and invites them to open up without any pressure.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/quiet-power-part-3",
+      "artifacts": {
+        "scriptPath": "videos/quiet-power-part-3/script/script.md",
+        "storyboardPath": "videos/quiet-power-part-3/storyboard/storyboard.md",
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/quiet-power-part-3/research/research_notes.md",
+          "videos/quiet-power-part-3/research/verified_calculations.json",
+          "videos/quiet-power-part-3/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/quiet-power-part-3/research/verified_calculations.json",
+        "voiceoverPath": "videos/quiet-power-part-3/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/quiet-power-part-3/renders/quiet_power_part_3_master.mp4",
+        "youtubeMetadataPath": "videos/quiet-power-part-3/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "4SnrtE5EJ0g",
+        "url": "https://youtu.be/4SnrtE5EJ0g",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-27T03:32:29.128Z",
+      "updatedAt": "2026-12-28T11:45:05.749Z",
+      "completedAt": "2026-12-27T03:47:25.792Z"
+    },
+    {
+      "episodeId": "ep_e2e82256be76",
+      "seriesId": "ser_92d753529c11",
+      "partNumber": 4,
+      "projectSlug": "quiet-power-part-4",
+      "episodeTitle": "The Calm Line That Stops Someone Interrupting You",
+      "centralTopic": "Practical communication boundary script for interruptions: holding steady volume or using a polite pause-and-return line instead of shrinking back or snapping",
+      "uniqueAngle": "",
+      "hook": "",
+      "mainTakeaway": "",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/quiet-power-part-4",
+      "artifacts": {
+        "scriptPath": "videos/quiet-power-part-4/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/quiet-power-part-4/research/research_notes.md",
+          "videos/quiet-power-part-4/research/verified_calculations.json",
+          "videos/quiet-power-part-4/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/quiet-power-part-4/research/verified_calculations.json",
+        "voiceoverPath": "videos/quiet-power-part-4/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/quiet-power-part-4/renders/quiet-power-part-4-master.mp4",
+        "youtubeMetadataPath": "videos/quiet-power-part-4/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "R1q_maWnVj4",
+        "url": "https://youtu.be/R1q_maWnVj4",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-28T11:28:20.341Z",
+      "updatedAt": "2026-12-28T12:28:10.675Z",
+      "completedAt": "2026-12-28T12:28:10.674Z"
+    }
+  ]
 }

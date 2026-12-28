@@ -1,0 +1,11 @@
+{
+  "slug": "learn-money-part-10",
+  "neighbors": 100,
+  "paycheck_usd": 1000.0,
+  "illustrative_tax_slice_pct": 20.0,
+  "per_person_contribution_usd": 200.0,
+  "shared_jar_total_usd": 20000.0,
+  "road_project_cost_usd": 20000.0,
+  "coverage_ratio": 1.0,
+  "verified": true
+}

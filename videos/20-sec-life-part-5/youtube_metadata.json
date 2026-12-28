@@ -1,0 +1,127 @@
+{
+  "slug": "20-sec-life-part-5",
+  "channelKey": "lifethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-27T03:39:01.081Z",
+  "updatedAt": "2026-12-27T03:39:01.081Z",
+  "title": "Why First Numbers Secretly Control Deals",
+  "recommendedTitle": "Why First Numbers Secretly Control Deals",
+  "alternativeTitles": [
+    "The Silent Trap Behind First Numbers Secretly Control",
+    "How First Numbers Secretly Control Costs You 5x",
+    "Stop Guessing About First Numbers Secretly Control",
+    "Fix First Numbers Secretly Control in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why First Numbers Secretly Control Deals",
+      "charCount": 40,
+      "thumbnailHook": "BRAIN GLITCH",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind First Numbers Secretly Control",
+      "charCount": 53,
+      "thumbnailHook": "QUIETLY DRAINING YOU",
+      "rationale": "Triggers US/UK loss aversion—viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How First Numbers Secretly Control Costs You 5x",
+      "charCount": 47,
+      "thumbnailHook": "5X MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About First Numbers Secretly Control",
+      "charCount": 50,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix First Numbers Secretly Control in 60 Seconds",
+      "charCount": 48,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "BRAIN GLITCH",
+  "engagementPrompt": "Quick question: Which mental trap hits you harder—overthinking an unfinished task, or getting pulled in by your phone?",
+  "description": "The very first number you hear secretly rewrites what you think is a fair price.\n\nSpot the anchor first, mentally throw it out, and decide your real number before negotiating.\n\n💬 Quick question: Which mental trap hits you harder—overthinking an unfinished task, or getting pulled in by your phone?\n\nSERIES: 20-Sec Life — Part 5\nPrevious Episode (Part 4): Why Mirroring People Works in 10 Seconds (https://youtu.be/BrCYMItiEvA)\nUp Next: Part 6 in the 20-Sec Life series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Peer-Reviewed Behavioral Science & Psychology Studies\n\nDISCLAIMER:\nThis video is for educational and personal development purposes only and does not replace professional psychological or medical advice.\n\n#SelfImprovement #Mindset #Habits",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "20-sec life",
+    "self improvement",
+    "habits",
+    "psychology",
+    "personal growth"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#SelfImprovement",
+    "#Mindset",
+    "#Habits"
+  ],
+  "sources": [
+    "Peer-Reviewed Behavioral Science & Psychology Studies"
+  ],
+  "disclaimer": "This video is for educational and personal development purposes only and does not replace professional psychological or medical advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_cc16a5192724",
+    "seriesSlug": "20-sec-life",
+    "seriesTitle": "20-Sec Life",
+    "episodeId": "ep_69969074c16f",
+    "partNumber": 5,
+    "youtubePlaylistId": null
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 40,
+      "aboveFoldLength": 80,
+      "tagsCount": 5,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

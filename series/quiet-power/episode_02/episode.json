@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_92d753529c11",
+  "seriesSlug": "quiet-power",
+  "seriesTitle": "Quiet Power",
+  "episodeId": "ep_ab5510fd5a0a",
+  "partNumber": 2,
+  "projectSlug": "quiet-power-part-2",
+  "episodeTitle": "Stop Saying Sorry When It Isn't Your Fault",
+  "centralTopic": "Practical communication script: swapping reflex 'sorry' apologies for confident 'thank you' appreciation lines",
+  "uniqueAngle": "The Two-Word Swap: turn 'sorry I'm late' into 'thanks for waiting' so people feel respected instead of spotting a flaw",
+  "hook": "Every time you say 'sorry to bother you,' you accidentally tell the room you shouldn't be there.",
+  "mainTakeaway": "Swap unnecessary apologies for gratitude—it keeps your warmth while quietly raising respect.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/quiet-power-part-2",
+  "artifacts": {
+    "scriptPath": "videos/quiet-power-part-2/script/script.md",
+    "storyboardPath": "videos/quiet-power-part-2/storyboard/storyboard.md",
+    "retentionMapPath": "videos/quiet-power-part-2/retention_map.md",
+    "researchRecords": [
+      "videos/quiet-power-part-2/research/research_notes.md",
+      "videos/quiet-power-part-2/research/verified_calculations.json",
+      "videos/quiet-power-part-2/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/quiet-power-part-2/research/verified_calculations.json",
+    "voiceoverPath": "videos/quiet-power-part-2/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/quiet-power-part-2/renders/quiet_power_part_2_master.mp4",
+    "youtubeMetadataPath": "videos/quiet-power-part-2/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "ZTpT8EyK5Rg",
+    "url": "https://youtu.be/ZTpT8EyK5Rg",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T13:06:43.118Z",
+  "updatedAt": "2026-12-28T11:45:05.613Z",
+  "completedAt": "2026-12-26T14:20:25.620Z"
+}

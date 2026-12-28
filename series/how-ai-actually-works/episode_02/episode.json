@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_64b4274f5024",
+  "seriesSlug": "how-ai-actually-works",
+  "seriesTitle": "How AI Actually Works",
+  "episodeId": "ep_b540372e10e0",
+  "partNumber": 2,
+  "projectSlug": "how-ai-actually-works-part-2",
+  "episodeTitle": "How Your Feed Knows You Before You Click",
+  "centralTopic": "How social media recommendation AI scores dwell time, pauses, and rewatches rather than just likes or follows",
+  "uniqueAngle": "The Silent Stopwatch Trick: every time your thumb pauses for half a second, an invisible scoreboard takes notes on what keeps your eyes stuck",
+  "hook": "Ever pause on a weird video without liking it—and suddenly your entire feed is full of it?",
+  "mainTakeaway": "Recommendation feeds track where your attention slows down, so even a silent pause trains your feed faster than a like.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/how-ai-actually-works-part-2",
+  "artifacts": {
+    "scriptPath": "videos/how-ai-actually-works-part-2/script/script.md",
+    "storyboardPath": "videos/how-ai-actually-works-part-2/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/how-ai-actually-works-part-2/research/research_notes.md",
+      "videos/how-ai-actually-works-part-2/research/verified_calculations.json",
+      "videos/how-ai-actually-works-part-2/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/how-ai-actually-works-part-2/research/verified_calculations.json",
+    "voiceoverPath": "videos/how-ai-actually-works-part-2/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/how-ai-actually-works-part-2/renders/how_ai_actually_works_part_2_master.mp4",
+    "youtubeMetadataPath": "videos/how-ai-actually-works-part-2/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "xXZkTfRC4-4",
+    "url": "https://youtu.be/xXZkTfRC4-4",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLAjzJm5ZtxnM"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T13:29:59.659Z",
+  "updatedAt": "2026-12-28T11:45:09.605Z",
+  "completedAt": "2026-12-26T14:42:25.704Z"
+}

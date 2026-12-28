@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_a1e46ef58693",
+  "seriesSlug": "20-sec-space",
+  "seriesTitle": "20-Sec Space",
+  "episodeId": "ep_05e3c6ba17d3",
+  "partNumber": 3,
+  "projectSlug": "20-sec-space-part-3",
+  "episodeTitle": "Why Astronauts Float (It Isn't Zero Gravity)",
+  "centralTopic": "Orbital free fall on the ISS (~250 miles high, ~90% of surface gravity, ~17,500 mph sideways speed): astronauts float because they keep falling toward Earth while Earth curves away underneath them",
+  "uniqueAngle": "Fast 28-36s sideways-throw analogy busting the zero-gravity myth using NASA orbital numbers",
+  "hook": "Astronauts are not floating in zero gravity—they are falling nonstop and missing Earth.",
+  "mainTakeaway": "Orbit is simply moving sideways so fast that the ground drops away right as fast as you fall.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/20-sec-space-part-3",
+  "artifacts": {
+    "scriptPath": "videos/20-sec-space-part-3/script/script.md",
+    "storyboardPath": "videos/20-sec-space-part-3/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/20-sec-space-part-3/research/research_notes.md",
+      "videos/20-sec-space-part-3/research/verified_calculations.json",
+      "videos/20-sec-space-part-3/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/20-sec-space-part-3/research/verified_calculations.json",
+    "voiceoverPath": "videos/20-sec-space-part-3/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/20-sec-space-part-3/renders/20_sec_space_part_3_master.mp4",
+    "youtubeMetadataPath": "videos/20-sec-space-part-3/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "CC-jCAgAK_A",
+    "url": "https://youtu.be/CC-jCAgAK_A",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLebmR30v83Qg"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-27T03:32:29.191Z",
+  "updatedAt": "2026-12-28T11:45:08.872Z",
+  "completedAt": "2026-12-28T11:23:49.042Z"
+}

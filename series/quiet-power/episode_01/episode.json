@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_92d753529c11",
+  "seriesSlug": "quiet-power",
+  "seriesTitle": "Quiet Power",
+  "episodeId": "ep_7dccd19c57cf",
+  "partNumber": 1,
+  "projectSlug": "quiet-power-part-1",
+  "episodeTitle": "The 3-Second Pause That Wins Hard Talks",
+  "centralTopic": "Conversational silence and the 3-second calm pause during high-pressure conversations, plus a ready-to-use boundary line",
+  "uniqueAngle": "Panicked rushing words vs calm 3-second silence — pressure shifts back without raising your voice",
+  "hook": "When someone tries to rush you into saying yes... count to three in silence and watch what happens to their face.",
+  "mainTakeaway": "Never rush to fill awkward silence—give yourself three calm seconds and one simple line.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/quiet-power-part-1",
+  "artifacts": {
+    "scriptPath": "videos/quiet-power-part-1/script/script.md",
+    "storyboardPath": "videos/quiet-power-part-1/storyboard/storyboard.md",
+    "retentionMapPath": "videos/quiet-power-part-1/retention_map.md",
+    "researchRecords": [
+      "videos/quiet-power-part-1/research/research_notes.md",
+      "videos/quiet-power-part-1/research/verified_calculations.json",
+      "videos/quiet-power-part-1/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/quiet-power-part-1/research/verified_calculations.json",
+    "voiceoverPath": "videos/quiet-power-part-1/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/quiet-power-part-1/renders/quiet_power_part_1_master.mp4",
+    "youtubeMetadataPath": "videos/quiet-power-part-1/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "QNoeyhdWqew",
+    "url": "https://youtu.be/QNoeyhdWqew",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T09:09:20.687Z",
+  "updatedAt": "2026-12-28T11:45:05.473Z",
+  "completedAt": "2026-12-26T09:21:16.134Z"
+}

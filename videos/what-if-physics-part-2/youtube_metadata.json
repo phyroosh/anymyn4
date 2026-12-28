@@ -1,0 +1,130 @@
+{
+  "slug": "what-if-physics-part-2",
+  "channelKey": "spacethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T15:03:06.169Z",
+  "updatedAt": "2026-12-26T15:03:06.169Z",
+  "title": "What If You Fell Straight Through Earth?",
+  "recommendedTitle": "What If You Fell Straight Through Earth?",
+  "alternativeTitles": [
+    "The Silent Trap Behind What If You Fell",
+    "How What If You Fell Costs You 5x",
+    "Stop Guessing About What If You Fell",
+    "Fix What If You Fell in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "What If You Fell Straight Through Earth?",
+      "charCount": 40,
+      "thumbnailHook": "BRAIN GLITCH",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind What If You Fell",
+      "charCount": 39,
+      "thumbnailHook": "QUIETLY DRAINING YOU",
+      "rationale": "Triggers US/UK loss aversion—viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How What If You Fell Costs You 5x",
+      "charCount": 33,
+      "thumbnailHook": "5X MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About What If You Fell",
+      "charCount": 36,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix What If You Fell in 60 Seconds",
+      "charCount": 34,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "BRAIN GLITCH",
+  "engagementPrompt": "Quick question: What surprised you most about how this works—and what should we break down next?",
+  "description": "Dig a straight tunnel all the way through Earth and jump in—do you fall forever or pop out the other side?\n\nWithout air drag, gravity turns a tunnel through Earth into a giant pendulum that brings you out the opposite side in about thirty-eight to forty-two minutes.\n\n💬 Quick question: What surprised you most about how this works—and what should we break down next?\n\nSERIES: What If Physics — Part 2\nPrevious Episode (Part 1): What Happens If Earth Stops Spinning 1 Second (https://youtu.be/ghaAq7S0bRQ)\nUp Next: Part 3 in the What If Physics series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• NASA, ESA, NIST & Peer-Reviewed Physics Literature\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#SpaceScale #Physics #ScienceShorts #SpaceThings",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "what if you fell straight",
+    "what if physics",
+    "space scale",
+    "size comparison",
+    "physics explained",
+    "science shorts",
+    "what if"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#SpaceScale",
+    "#Physics",
+    "#ScienceShorts",
+    "#SpaceThings"
+  ],
+  "sources": [
+    "NASA, ESA, NIST & Peer-Reviewed Physics Literature"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_bf3b77798c57",
+    "seriesSlug": "what-if-physics",
+    "seriesTitle": "What If Physics",
+    "episodeId": "ep_d76d48276f60",
+    "partNumber": 2,
+    "youtubePlaylistId": "PLT3ZhG1YIzws"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 40,
+      "aboveFoldLength": 106,
+      "tagsCount": 7,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "20-sec-life-part-5",
+  "topic": "The Anchoring Effect",
+  "source": "Tversky, A., & Kahneman, D. (1974). Judgment under Uncertainty: Heuristics and Biases. Science, 185(4157), 1124-1131.",
+  "wheel_experiment": {
+    "wheel_low": 10,
+    "wheel_high": 65,
+    "median_guess_low_pct": 25,
+    "median_guess_high_pct": 45,
+    "difference_percentage_points": 20,
+    "ratio_high_to_low": 1.8
+  },
+  "retail_example_usd": {
+    "anchor_tag_usd": 200,
+    "sale_price_usd": 100,
+    "fair_value_usd": 80,
+    "perceived_savings_usd": 100,
+    "perceived_discount_pct": 50.0,
+    "actual_overpay_usd": 20,
+    "actual_overpay_pct": 25.0
+  }
+}

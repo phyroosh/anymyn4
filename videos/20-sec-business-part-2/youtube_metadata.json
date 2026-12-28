@@ -1,0 +1,130 @@
+{
+  "slug": "20-sec-business-part-2",
+  "channelKey": "businessthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T14:52:04.177Z",
+  "updatedAt": "2026-12-26T14:52:04.177Z",
+  "title": "Why Ikea Makes You Walk One Giant Maze",
+  "recommendedTitle": "Why Ikea Makes You Walk One Giant Maze",
+  "alternativeTitles": [
+    "The Silent Trap Behind Ikea Makes You Walk",
+    "How Ikea Makes You Walk Costs You 5x",
+    "Stop Guessing About Ikea Makes You Walk",
+    "Fix Ikea Makes You Walk in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Ikea Makes You Walk One Giant Maze",
+      "charCount": 38,
+      "thumbnailHook": "BRAIN GLITCH",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind Ikea Makes You Walk",
+      "charCount": 42,
+      "thumbnailHook": "QUIETLY DRAINING YOU",
+      "rationale": "Triggers US/UK loss aversion—viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How Ikea Makes You Walk Costs You 5x",
+      "charCount": 36,
+      "thumbnailHook": "5X MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About Ikea Makes You Walk",
+      "charCount": 39,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix Ikea Makes You Walk in 60 Seconds",
+      "charCount": 37,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "BRAIN GLITCH",
+  "engagementPrompt": "Quick question: What surprised you most about how this works—and what should we break down next?",
+  "description": "Ever walk into Ikea for one tiny lamp—and leave an hour later with a cart full of candles?\n\nLong winding store paths slow you down and show you dozens of extras on purpose, turning quick errands into full shopping trips.\n\n💬 Quick question: What surprised you most about how this works—and what should we break down next?\n\nSERIES: 20-Sec Business — Part 2\nPrevious Episode (Part 1): Why Printers Are Cheap and Ink Costs Gold (https://youtu.be/4RGZjSpIlq0)\nUp Next: Part 3 in the 20-Sec Business series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Public Company Filings (10-K), Earnings Reports & Industry Research\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#BusinessModels #BrandSecrets #Economics #BusinessThings",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "ikea makes you walk one",
+    "20-sec business",
+    "business models",
+    "how companies make money",
+    "brand secrets",
+    "pricing tricks",
+    "business shorts"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#BusinessModels",
+    "#BrandSecrets",
+    "#Economics",
+    "#BusinessThings"
+  ],
+  "sources": [
+    "Public Company Filings (10-K), Earnings Reports & Industry Research"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_6461be570f4d",
+    "seriesSlug": "20-sec-business",
+    "seriesTitle": "20-Sec Business",
+    "episodeId": "ep_dea4938a8372",
+    "partNumber": 2,
+    "youtubePlaylistId": "PLRmGj6Y2T21A"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 38,
+      "aboveFoldLength": 90,
+      "tagsCount": 7,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "20-sec-tech-part-2",
+  "channelKey": "techthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T14:42:24.767Z",
+  "updatedAt": "2026-12-26T14:42:24.767Z",
+  "title": "Why Your Phone Battery Lies at 100%",
+  "recommendedTitle": "Why Your Phone Battery Lies at 100%",
+  "alternativeTitles": [
+    "The 100% Phone Battery Trick Explained",
+    "Why 100% Battery Lasts Way Too Long",
+    "Your Phone Battery Is Lying to You",
+    "Why Phone Battery Sticks at 100% So Long"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Your Phone Battery Lies at 100%",
+      "charCount": 35,
+      "thumbnailHook": "SECRET BUFFER",
+      "rationale": "Leverages an immediate curiosity gap about daily phone behavior that drives high CTR in US/UK feeds."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "The 100% Phone Battery Trick Explained",
+      "charCount": 38,
+      "thumbnailHook": "STOP THE LIE",
+      "rationale": "Challenges common assumptions about battery percentages to trigger instant viewer engagement on mobile."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "Why 100% Battery Lasts Way Too Long",
+      "charCount": 35,
+      "thumbnailHook": "HIDDEN TRAP",
+      "rationale": "Targets a relatable frustration with precise phrasing that resonates with Western smartphone users."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Your Phone Battery Is Lying to You",
+      "charCount": 34,
+      "thumbnailHook": "FAKE READINGS",
+      "rationale": "Uses a provocative premise to stop scrolling and maximize average view duration on vertical feeds."
+    },
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Phone Battery Sticks at 100% So Long",
+      "charCount": 40,
+      "thumbnailHook": "BRAIN GLITCH",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    }
+  ],
+  "thumbnailHook": "SECRET BUFFER",
+  "engagementPrompt": "How long does your phone stay on 100% after you unplug it?",
+  "description": "Ever wonder why your phone battery hangs onto 100% forever before finally dropping? Discover the secret lithium battery protection buffer and voltage estimation tricks keeping your smartphone healthy.\n\nLearn how smartphone battery management systems use top-end safety cushions and voltage curves to estimate your actual charge without damaging lithium-ion cells.\n\n💬 How long does your phone stay on 100% after you unplug it?\n\nSERIES: 20-Sec Tech — Part 2\nPrevious Episode (Part 1): Why Airplane Mode Charges Your Phone Faster (https://youtu.be/KHshmLjyFsE)\nUp Next: Part 3 in the 20-Sec Tech series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Published Security Research, Platform Documentation & Technical Standards\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only and does not constitute professional security or legal advice.\n\n#tech #batteries #smartphones #gadgets",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "phone battery percentage",
+    "lithium ion battery",
+    "battery life myth",
+    "smartphone battery health",
+    "battery management system",
+    "phone battery drains fast",
+    "tech facts",
+    "battery voltage curve",
+    "how phone batteries work",
+    "charging habits",
+    "phone battery sticks at 100%",
+    "20-sec tech",
+    "tech explained",
+    "digital privacy"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#tech",
+    "#batteries",
+    "#smartphones",
+    "#gadgets"
+  ],
+  "sources": [
+    "Published Security Research, Platform Documentation & Technical Standards"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only and does not constitute professional security or legal advice.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_5360d7ff77e2",
+    "seriesSlug": "20-sec-tech",
+    "seriesTitle": "20-Sec Tech",
+    "episodeId": "ep_07c828b4f118",
+    "partNumber": 2,
+    "youtubePlaylistId": "PLYysugSX-eQ0"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 35,
+      "aboveFoldLength": 200,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

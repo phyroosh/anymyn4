@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_8e9b221da50b",
+  "seriesSlug": "brand-pricing-tricks",
+  "seriesTitle": "Brand Pricing Tricks",
+  "episodeId": "ep_2eeb0ea4598f",
+  "partNumber": 2,
+  "projectSlug": "brand-pricing-tricks-part-2",
+  "episodeTitle": "Why Movie Popcorn Costs 10x More Than Corn",
+  "centralTopic": "Movie theater unit economics: studios take a big chunk of ticket sales so theaters survive by pricing popcorn and soda at huge markups",
+  "uniqueAngle": "The Two-Register Split: your ticket pays Hollywood far away, while the buttered popcorn bucket pays the rent, seats, and lights inside",
+  "hook": "Why does a giant bucket of movie popcorn cost more than the ticket you just bought to watch the movie?",
+  "mainTakeaway": "Movie theaters aren't snack shops pretending to show films—tickets pull you through the door so high-margin popcorn keeps the lights on.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/brand-pricing-tricks-part-2",
+  "artifacts": {
+    "scriptPath": "videos/brand-pricing-tricks-part-2/script/script.md",
+    "storyboardPath": "videos/brand-pricing-tricks-part-2/storyboard/storyboard.md",
+    "retentionMapPath": "videos/brand-pricing-tricks-part-2/retention_map.md",
+    "researchRecords": [
+      "videos/brand-pricing-tricks-part-2/research/research_notes.md",
+      "videos/brand-pricing-tricks-part-2/research/verified_calculations.json",
+      "videos/brand-pricing-tricks-part-2/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/brand-pricing-tricks-part-2/research/verified_calculations.json",
+    "voiceoverPath": "videos/brand-pricing-tricks-part-2/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/brand-pricing-tricks-part-2/renders/brand_pricing_tricks_part_2_master.mp4",
+    "youtubeMetadataPath": "videos/brand-pricing-tricks-part-2/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "4Ch63simqPk",
+    "url": "https://youtu.be/4Ch63simqPk",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLNYd5nOqhEvw"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T13:35:41.765Z",
+  "updatedAt": "2026-12-28T11:45:06.532Z",
+  "completedAt": "2026-12-26T14:53:48.622Z"
+}

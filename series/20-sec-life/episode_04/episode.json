@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_cc16a5192724",
+  "seriesSlug": "20-sec-life",
+  "seriesTitle": "20-Sec Life",
+  "episodeId": "ep_d58ebf7df216",
+  "partNumber": 4,
+  "projectSlug": "20-sec-life-part-4",
+  "episodeTitle": "Why Mirroring People Works in 10 Seconds",
+  "centralTopic": "Fast everyday psychology: the Chameleon Effect—how subtle matching of posture and pace creates instant rapport",
+  "uniqueAngle": "The Invisible Twin Trick: match someone's energy by thirty percent, never a robotic copy, and their brain quietly feels safe",
+  "hook": "Notice how best friends always lean back at the exact same second—without even trying?",
+  "mainTakeaway": "Subtle mirroring builds quick trust because brains like familiar rhythm—just keep it gentle so it stays natural.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/20-sec-life-part-4",
+  "artifacts": {
+    "scriptPath": "videos/20-sec-life-part-4/script/script.md",
+    "storyboardPath": "videos/20-sec-life-part-4/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/20-sec-life-part-4/research/research_notes.md",
+      "videos/20-sec-life-part-4/research/verified_calculations.json",
+      "videos/20-sec-life-part-4/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/20-sec-life-part-4/research/verified_calculations.json",
+    "voiceoverPath": "videos/20-sec-life-part-4/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/20-sec-life-part-4/renders/20_sec_life_part_4_master.mp4",
+    "youtubeMetadataPath": "videos/20-sec-life-part-4/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "BrCYMItiEvA",
+    "url": "https://youtu.be/BrCYMItiEvA",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T13:06:43.228Z",
+  "updatedAt": "2026-12-28T11:45:05.175Z",
+  "completedAt": "2026-12-26T14:25:58.897Z"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "20-sec-business-part-4",
+  "trip_comparison": {
+    "planned_item": "1 gallon milk",
+    "milk_price_usd": 4.0,
+    "impulse_item": "1 impulse snack",
+    "impulse_snack_price_usd": 5.0,
+    "total_receipt_usd": 9.0,
+    "spend_multiplier": 2.25
+  },
+  "margin_example": {
+    "milk_margin_pct_illustrative": 8.0,
+    "milk_gross_profit_usd": 0.32,
+    "snack_margin_pct_illustrative": 40.0,
+    "snack_gross_profit_usd": 2.0,
+    "total_gross_profit_usd": 2.32,
+    "profit_multiplier_vs_milk_only": 7.25
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_92d753529c11",
+  "seriesSlug": "quiet-power",
+  "seriesTitle": "Quiet Power",
+  "episodeId": "ep_e2e82256be76",
+  "partNumber": 4,
+  "projectSlug": "quiet-power-part-4",
+  "episodeTitle": "The Calm Line That Stops Someone Interrupting You",
+  "centralTopic": "Practical communication boundary script for interruptions: holding steady volume or using a polite pause-and-return line instead of shrinking back or snapping",
+  "uniqueAngle": "",
+  "hook": "",
+  "mainTakeaway": "",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/quiet-power-part-4",
+  "artifacts": {
+    "scriptPath": "videos/quiet-power-part-4/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/quiet-power-part-4/research/research_notes.md",
+      "videos/quiet-power-part-4/research/verified_calculations.json",
+      "videos/quiet-power-part-4/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/quiet-power-part-4/research/verified_calculations.json",
+    "voiceoverPath": "videos/quiet-power-part-4/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/quiet-power-part-4/renders/quiet-power-part-4-master.mp4",
+    "youtubeMetadataPath": "videos/quiet-power-part-4/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "R1q_maWnVj4",
+    "url": "https://youtu.be/R1q_maWnVj4",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-28T11:28:20.341Z",
+  "updatedAt": "2026-12-28T12:28:10.675Z",
+  "completedAt": "2026-12-28T12:28:10.674Z"
+}

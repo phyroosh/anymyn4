@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_fb54b9bb1941",
+  "seriesSlug": "mind-blowing-scale",
+  "seriesTitle": "Mind-Blowing Scale",
+  "episodeId": "ep_b7def387b2b9",
+  "partNumber": 4,
+  "projectSlug": "mind-blowing-scale-part-4",
+  "episodeTitle": "How Empty an Atom Really Is (99.9999999% Nothing)",
+  "centralTopic": "Atomic empty space scale: if a nucleus were a marble on the 50-yard line of a football stadium, the electrons would buzz around the upper outer bleachers",
+  "uniqueAngle": "",
+  "hook": "",
+  "mainTakeaway": "",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/mind-blowing-scale-part-4",
+  "artifacts": {
+    "scriptPath": "videos/mind-blowing-scale-part-4/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/mind-blowing-scale-part-4/research/research_notes.md",
+      "videos/mind-blowing-scale-part-4/research/verified_calculations.json",
+      "videos/mind-blowing-scale-part-4/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/mind-blowing-scale-part-4/research/verified_calculations.json",
+    "voiceoverPath": "videos/mind-blowing-scale-part-4/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/mind-blowing-scale-part-4/renders/mind-blowing-scale-part-4-master.mp4",
+    "youtubeMetadataPath": "videos/mind-blowing-scale-part-4/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "pKeN0ZorUUA",
+    "url": "https://youtu.be/pKeN0ZorUUA",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLXe9orqdh8qs"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-28T11:28:21.318Z",
+  "updatedAt": "2026-12-28T12:28:14.568Z",
+  "completedAt": "2026-12-28T12:28:14.568Z"
+}

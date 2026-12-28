@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_5360d7ff77e2",
+  "seriesSlug": "20-sec-tech",
+  "seriesTitle": "20-Sec Tech",
+  "episodeId": "ep_db40c31113ed",
+  "partNumber": 1,
+  "projectSlug": "20-sec-tech-part-1",
+  "episodeTitle": "Why Airplane Mode Charges Your Phone Faster",
+  "centralTopic": "Why enabling Airplane Mode reduces cellular and radio power draw during charging, especially in weak-signal areas",
+  "uniqueAngle": "Stop the Invisible Tower Hunt: calm the radio yelling at distant cell towers so more charger power fills the battery",
+  "hook": "Need twenty percent battery before you walk out the door? Flip this one tiny switch while it's plugged in.",
+  "mainTakeaway": "Airplane Mode stops your phone from hunting cell signals so more wall power reaches the battery.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/20-sec-tech-part-1",
+  "artifacts": {
+    "scriptPath": "videos/20-sec-tech-part-1/script/script.md",
+    "storyboardPath": "videos/20-sec-tech-part-1/storyboard/storyboard.md",
+    "retentionMapPath": "videos/20-sec-tech-part-1/retention_map.md",
+    "researchRecords": [
+      "videos/20-sec-tech-part-1/research/research_notes.md",
+      "videos/20-sec-tech-part-1/research/verified_calculations.json",
+      "videos/20-sec-tech-part-1/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/20-sec-tech-part-1/research/verified_calculations.json",
+    "voiceoverPath": "videos/20-sec-tech-part-1/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/20-sec-tech-part-1/renders/20_sec_tech_part_1_master.mp4",
+    "youtubeMetadataPath": "videos/20-sec-tech-part-1/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "KHshmLjyFsE",
+    "url": "https://youtu.be/KHshmLjyFsE",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLYysugSX-eQ0"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T09:09:21.703Z",
+  "updatedAt": "2026-12-28T11:45:09.904Z",
+  "completedAt": "2026-12-26T09:18:51.807Z"
+}

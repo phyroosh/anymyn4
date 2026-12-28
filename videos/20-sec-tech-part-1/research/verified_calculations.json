@@ -1,0 +1,22 @@
+{
+  "battery_capacity_wh": "15.0",
+  "twenty_percent_energy_wh": "3.00",
+  "assumptions": {
+    "charger_5w_net_watts": "4.2",
+    "charger_20w_net_watts": "15.0",
+    "good_signal_radio_watts": "0.35",
+    "weak_signal_hunt_watts": "1.50",
+    "airplane_mode_idle_watts": "0.10"
+  },
+  "scenarios": {
+    "5w_charger_good_signal_pct_faster": "6.5",
+    "5w_charger_weak_signal_pct_faster": "51.9",
+    "20w_charger_good_signal_pct_faster": "1.7",
+    "20w_charger_weak_signal_pct_faster": "10.4",
+    "mins_for_20pct_5w_weak_signal": "66.7",
+    "mins_for_20pct_5w_airplane": "43.9",
+    "mins_for_20pct_20w_weak_signal": "13.3",
+    "mins_for_20pct_20w_airplane": "12.1"
+  },
+  "honest_caveat": "Real-world speedups on modern fast chargers are modest (typically a few minutes). The biggest difference occurs on slower chargers or in weak-signal areas where the cellular modem ramps transmit power to search for distant towers."
+}

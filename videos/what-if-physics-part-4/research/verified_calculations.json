@@ -1,0 +1,12 @@
+{
+  "au_miles": 92955807.0,
+  "au_km": 149597870.7,
+  "speed_of_light_mi_per_sec": 186282.397,
+  "light_and_gravity_travel_sec": 499.0,
+  "light_and_gravity_travel_display": "8m 19.0s",
+  "rounded_display": "8 minutes 20 seconds",
+  "earth_orbital_speed_mph": 66616.0,
+  "earth_orbital_speed_mi_per_sec": 18.5,
+  "gravity_speed_equals_c": true,
+  "math_checked": true
+}

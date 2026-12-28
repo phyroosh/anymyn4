@@ -1,0 +1,16 @@
+{
+  "slug": "lifethings-part-14",
+  "topic": "Hedonic adaptation (happiness thermostat)",
+  "source": "Brickman, P., Coates, D., & Janoff-Bulman, R. (1978). Lottery winners and accident victims: Is happiness relative? JPSP, 36(8), 917-927.",
+  "empirical_reference": {
+    "scale_max": 5.0,
+    "lottery_winners_mean": 4.0,
+    "controls_mean": 3.82,
+    "gap_points": 0.18,
+    "gap_pct_of_scale": 3.6
+  },
+  "usa_analogy": {
+    "home_thermostat_baseline_f": 70,
+    "thrill_peak_minutes_title_hook": 20
+  }
+}

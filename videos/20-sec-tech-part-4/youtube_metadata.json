@@ -1,0 +1,115 @@
+{
+  "slug": "20-sec-tech-part-4",
+  "channelKey": "techthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-28T11:40:00.000Z",
+  "updatedAt": "2026-12-28T11:40:00.000Z",
+  "title": "Why Force-Closing Apps Actually Drains Battery",
+  "recommendedTitle": "Why Force-Closing Apps Actually Drains Battery",
+  "alternativeTitles": [
+    "Stop Swiping Apps Closed on Your Phone",
+    "The Battery Myth Almost Everyone Believes",
+    "Why Closing Apps Actually Hurts Your Battery",
+    "Only Force-Close Apps When This Happens"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Force-Closing Apps Actually Drains Battery",
+      "charCount": 46,
+      "thumbnailHook": "STOP SWIPING",
+      "rationale": "Direct counter-intuitive myth-bust under 50 characters."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "Stop Swiping Apps Closed on Your Phone",
+      "charCount": 38,
+      "thumbnailHook": "DRAINS BATTERY",
+      "rationale": "Targets an ultra-common daily phone habit."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "The Battery Myth Almost Everyone Believes",
+      "charCount": 41,
+      "thumbnailHook": "FROZEN IN RAM",
+      "rationale": "Broad relatability for iPhone and Android users."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Why Closing Apps Actually Hurts Your Battery",
+      "charCount": 44,
+      "thumbnailHook": "RELOAD COST",
+      "rationale": "Crisp contrarian framing."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Only Force-Close Apps When This Happens",
+      "charCount": 39,
+      "thumbnailHook": "1 EXCEPTION",
+      "rationale": "Clear actionable rule payoff."
+    }
+  ],
+  "thumbnailHook": "STOP SWIPING",
+  "engagementPrompt": "Quick question: Are you a habitual app-closer or do you leave everything open?",
+  "description": "Swiping your apps closed to save battery actually drains it faster—because idle apps sit frozen using almost zero power.\n\nOnly force-close an app when it freezes or glitches. Otherwise, leave it alone.\n\n💬 Quick question: Are you a habitual app-closer or do you leave everything open?\n\nSERIES: 20-Sec Tech — Part 4\nPrevious Episode (Part 3): Why 5 Bars of Wi-Fi Still Loads Nothing\nUp Next: Part 5 in the 20-Sec Tech series\n\nTIMESTAMPS:\n00:00 The Hook\n00:04 Frozen Apps\n00:11 The Reload Cost\n00:21 When To Force-Close\n\nRESEARCH & DATA SOURCES:\n• Apple Support: Closing Apps on iPhone Documentation\n• Android Developers: Application Lifecycle & Memory Management\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only and does not constitute professional technical advice.\n\n#Shorts #20SecTech #PhoneTips #BatteryLife #TechThings",
+  "chapters": [
+    { "time": "00:00", "title": "The Hook", "sec": 0 },
+    { "time": "00:04", "title": "Frozen Apps", "sec": 4 },
+    { "time": "00:11", "title": "The Reload Cost", "sec": 11 },
+    { "time": "00:21", "title": "When To Force-Close", "sec": 21 }
+  ],
+  "tags": [
+    "force closing apps",
+    "phone battery myth",
+    "20-sec tech",
+    "iphone battery tips",
+    "android battery tips",
+    "tech explained",
+    "shorts"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#Shorts",
+    "#20SecTech",
+    "#PhoneTips",
+    "#BatteryLife",
+    "#TechThings"
+  ],
+  "sources": [
+    "Apple Support: Closing Apps on iPhone Documentation",
+    "Android Developers: Application Lifecycle & Memory Management"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only and does not constitute professional technical advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_5360d7ff77e2",
+    "seriesSlug": "20-sec-tech",
+    "seriesTitle": "20-Sec Tech",
+    "partNumber": 4,
+    "youtubePlaylistId": "PLYysugSX-eQ0"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 46,
+      "aboveFoldLength": 122,
+      "tagsCount": 7,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

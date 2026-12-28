@@ -1,0 +1,110 @@
+{
+  "slug": "secret-business-models-part-4",
+  "channelKey": "businessthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-28T11:46:00.000Z",
+  "updatedAt": "2026-12-28T11:46:00.000Z",
+  "title": "Who Actually Pays for Your Free Card Rewards",
+  "recommendedTitle": "Who Actually Pays for Your Free Card Rewards",
+  "alternativeTitles": [
+    "Your Free Cash Back Isn't Actually Free",
+    "The Hidden 3% Fee Behind Every Card Swipe",
+    "How Cash Shoppers Fund Credit Card Points",
+    "Where Credit Card Rewards Really Come From"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Who Actually Pays for Your Free Card Rewards",
+      "charCount": 43,
+      "thumbnailHook": "NOT FREE",
+      "rationale": "Front-loads the hidden payer mystery inside the first 45 characters for mobile feed CTR."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "Your Free Cash Back Isn't Actually Free",
+      "charCount": 39,
+      "thumbnailHook": "WHO PAYS?",
+      "rationale": "Triggers US consumer skepticism around 'free' bank perks."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "The Hidden 3% Fee Behind Every Card Swipe",
+      "charCount": 41,
+      "thumbnailHook": "1.5%–3% FEE",
+      "rationale": "Ties the invisible interchange mechanism to a concrete per-swipe percentage."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "How Cash Shoppers Fund Credit Card Points",
+      "charCount": 41,
+      "thumbnailHook": "CASH PAYS",
+      "rationale": "Pattern-interrupts conventional wisdom by highlighting the hidden cross-subsidy."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Where Credit Card Rewards Really Come From",
+      "charCount": 42,
+      "thumbnailHook": "FOLLOW THE $",
+      "rationale": "Invites viewers to trace the money flow behind points and airline miles."
+    }
+  ],
+  "thumbnailHook": "NOT FREE",
+  "engagementPrompt": "Quick question: Do you pay with a rewards card or debit/cash most days—and did you know about the swipe fee?",
+  "description": "Your bank isn't giving you free cash back out of kindness—somebody else is picking up the tab.\n\nSwipe fees (~1.5% to 3%) baked into shelf prices plus steep interest on carried balances quietly fund credit card rewards and airline points.\n\n💬 Quick question: Do you pay with a rewards card or debit/cash most days—and did you know about the swipe fee?\n\nSERIES: Secret Business Models — Part 4\nPrevious Episode (Part 3): How Gyms Make Money From People Who Quit\nUp Next: Part 5 in the Secret Business Models series\n\nTIMESTAMPS:\n00:00 Not Free Cash Back\n00:08 The $100 Swipe Split\n00:16 Cash Shoppers Help Pay\n00:24 The Interest Piggy Bank\n\nRESEARCH & DATA SOURCES:\n• Federal Reserve System — Interchange Fee & Consumer Payment Economics.\n• Consumer Financial Protection Bureau (CFPB) — Consumer Credit Card Market Report.\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#BusinessModels #BrandSecrets #Economics #BusinessThings #Shorts",
+  "chapters": [
+    { "time": "00:00", "title": "Not Free Cash Back", "sec": 0 },
+    { "time": "00:08", "title": "The $100 Swipe Split", "sec": 8 },
+    { "time": "00:16", "title": "Cash Shoppers Help Pay", "sec": 16 },
+    { "time": "00:24", "title": "The Interest Piggy Bank", "sec": 24 }
+  ],
+  "tags": [
+    "who pays for credit card rewards",
+    "interchange fees explained",
+    "how credit card companies make money",
+    "cashback rewards truth",
+    "secret business models",
+    "credit card swipe fees",
+    "personal finance usa",
+    "how banks make money",
+    "business shorts"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#BusinessModels",
+    "#BrandSecrets",
+    "#Economics",
+    "#BusinessThings",
+    "#Shorts"
+  ],
+  "sources": [
+    "Federal Reserve System — Interchange Fee & Consumer Payment Economics.",
+    "Consumer Financial Protection Bureau (CFPB) — Consumer Credit Card Market Report."
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_cabb8821f0f9",
+    "seriesSlug": "secret-business-models",
+    "seriesTitle": "Secret Business Models",
+    "partNumber": 4,
+    "youtubePlaylistId": "PLSkHg6ozhAnE"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": []
+  }
+}

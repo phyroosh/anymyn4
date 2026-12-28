@@ -1,0 +1,97 @@
+{
+  "slug": "lifethings-part-15",
+  "channelKey": "lifethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "title": "Why You Suddenly See New Words Everywhere",
+  "recommendedTitle": "Why You Suddenly See New Words Everywhere",
+  "alternativeTitles": [
+    "Your Brain's Magic Highlighter Trick",
+    "Why Red Cars Suddenly Appear Everywhere",
+    "The Filter Glitch Behind New Words",
+    "The World Didn't Change. Your Filter Did."
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why You Suddenly See New Words Everywhere",
+      "charCount": 41,
+      "thumbnailHook": "BRAIN FILTER",
+      "rationale": "Front-loads the everyday paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Visual Metaphor",
+      "title": "Your Brain's Magic Highlighter Trick",
+      "charCount": 36,
+      "thumbnailHook": "MAGIC HIGHLIGHTER",
+      "rationale": "Pairs a vivid everyday visual with immediate curiosity."
+    },
+    {
+      "angle": "Everyday Proof",
+      "title": "Why Red Cars Suddenly Appear Everywhere",
+      "charCount": 39,
+      "thumbnailHook": "RED JEEP EFFECT",
+      "rationale": "Anchors the psychology concept to a universally recognizable US driving experience."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "The Filter Glitch Behind New Words",
+      "charCount": 34,
+      "thumbnailHook": "FILTER GLITCH",
+      "rationale": "Pattern-interrupts the feeling that something suddenly multiplied overnight."
+    },
+    {
+      "angle": "Punchy Takeaway",
+      "title": "The World Didn't Change. Your Filter Did.",
+      "charCount": 41,
+      "thumbnailHook": "YOUR FILTER",
+      "rationale": "Delivers the crisp core rule upfront."
+    }
+  ],
+  "thumbnailHook": "BRAIN FILTER",
+  "engagementPrompt": "Quick question: What's the weirdest word or car you suddenly started seeing everywhere this week?",
+  "description": "Ever learn a brand-new word and then hear it everywhere the next day?\n\nThe world didn't change overnight—your brain just turned on its spotlight filter (the Frequency Illusion / Baader-Meinhof Phenomenon).\n\n💬 Quick question: What's the weirdest word or car you suddenly started seeing everywhere this week?\n\nSERIES: The Hidden Rules of How Life Actually Works — Part 15\nPrevious Episode (Part 14): Why Winning Feels Boring After 20 Minutes\nUp Next: Part 16 in The Hidden Rules of How Life Actually Works\n\nTIMESTAMPS:\n00:00 The Hook\n00:10 The Red Jeep Trick\n00:25 Why Your Brain Filters\n00:40 What Changed\n\nRESEARCH & DATA SOURCES:\n• Arnold Zwicky (2005), Language Log — Frequency Illusion (selective attention + confirmation bias)\n• Terry Mullen (1994), St. Paul Pioneer Press — Baader-Meinhof Phenomenon\n\nDISCLAIMER:\nThis video is for educational and personal development purposes only and does not replace professional psychological or medical advice.\n\n#Psychology #Mindset #Shorts #SelfImprovement",
+  "chapters": [
+    { "time": "00:00", "title": "The Hook", "sec": 0 },
+    { "time": "00:10", "title": "The Red Jeep Trick", "sec": 10 },
+    { "time": "00:25", "title": "Why Your Brain Filters", "sec": 25 },
+    { "time": "00:40", "title": "What Changed", "sec": 40 }
+  ],
+  "tags": [
+    "frequency illusion",
+    "baader meinhof phenomenon",
+    "why you see new words everywhere",
+    "psychology",
+    "self improvement",
+    "mindset"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#Psychology",
+    "#Mindset",
+    "#Shorts",
+    "#SelfImprovement"
+  ],
+  "sources": [
+    "Arnold Zwicky (2005), Language Log — Frequency Illusion",
+    "Terry Mullen (1994), St. Paul Pioneer Press — Baader-Meinhof Phenomenon"
+  ],
+  "disclaimer": "This video is for educational and personal development purposes only and does not replace professional psychological or medical advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesSlug": "the-hidden-rules-of-how-life-actually-works",
+    "seriesTitle": "The Hidden Rules of How Life Actually Works",
+    "partNumber": 15,
+    "youtubePlaylistId": null
+  }
+}

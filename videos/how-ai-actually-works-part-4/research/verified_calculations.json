@@ -1,0 +1,14 @@
+{
+  "slug": "how-ai-actually-works-part-4",
+  "metrics": {
+    "reference_audio_seconds": 3,
+    "voice_fingerprint_traits": [
+      "pitch",
+      "rhythm",
+      "tone"
+    ],
+    "estimated_script_words": 119,
+    "estimated_duration_sec_at_150wpm": 47.6
+  },
+  "verified": true
+}

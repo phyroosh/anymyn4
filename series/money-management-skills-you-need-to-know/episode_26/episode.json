@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_a5ed2045a057",
+  "seriesSlug": "money-management-skills-you-need-to-know",
+  "seriesTitle": "Money Management Skills You Need to Know",
+  "episodeId": "ep_318b40e2287a",
+  "partNumber": 26,
+  "projectSlug": "money-management-part-26",
+  "episodeTitle": "Why Extended Warranties Are Almost Always a Bad Deal",
+  "centralTopic": "Extended warranty retail economics (50%+ store margins), manufacturer warranty overlap, and why self-insuring repairs in a small cash buffer beats buying store warranties",
+  "uniqueAngle": "",
+  "hook": "",
+  "mainTakeaway": "",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/money-management-part-26",
+  "artifacts": {
+    "scriptPath": "videos/money-management-part-26/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/money-management-part-26/research/research_notes.md",
+      "videos/money-management-part-26/research/verified_calculations.json",
+      "videos/money-management-part-26/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/money-management-part-26/research/verified_calculations.json",
+    "voiceoverPath": "videos/money-management-part-26/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/money-management-part-26/renders/money-management-part-26-master.mp4",
+    "youtubeMetadataPath": "videos/money-management-part-26/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "kUU2rZZl6HA",
+    "url": "https://youtu.be/kUU2rZZl6HA",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-28T11:28:19.863Z",
+  "updatedAt": "2026-12-28T12:28:08.751Z",
+  "completedAt": "2026-12-28T12:28:08.751Z"
+}

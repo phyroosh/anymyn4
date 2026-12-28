@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_951b2db673fb",
+  "seriesSlug": "the-hidden-rules-of-how-life-actually-works",
+  "seriesTitle": "The Hidden Rules of How Life Actually Works",
+  "episodeId": "ep_59b1107daa07",
+  "partNumber": 14,
+  "projectSlug": "lifethings-part-14",
+  "episodeTitle": "Why Winning Feels Boring After 20 Minutes",
+  "centralTopic": "Hedonic adaptation (Brickman, Coates & Janoff-Bulman 1978): why the brain quickly resets its happiness baseline after big wins or shiny buys, and how savoring experiences slows the reset",
+  "uniqueAngle": "Toy-first ELI10 story about the brain thermostat resetting happiness back to neutral",
+  "hook": "Your brain has a secret thermostat that steals the thrill out of winning surprisingly fast.",
+  "mainTakeaway": "Shiny stuff resets your joy meter fast—tiny varied experiences and sharing them keep joy alive longer.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/lifethings-part-14",
+  "artifacts": {
+    "scriptPath": "videos/lifethings-part-14/script/script.md",
+    "storyboardPath": "videos/lifethings-part-14/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/lifethings-part-14/research/research_notes.md",
+      "videos/lifethings-part-14/research/verified_calculations.json",
+      "videos/lifethings-part-14/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/lifethings-part-14/research/verified_calculations.json",
+    "voiceoverPath": "videos/lifethings-part-14/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/lifethings-part-14/renders/lifethings_part_14_master.mp4",
+    "youtubeMetadataPath": "videos/lifethings-part-14/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "5sWMfY4z9Ak",
+    "url": "https://youtu.be/5sWMfY4z9Ak",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-27T03:32:29.136Z",
+  "updatedAt": "2026-12-28T11:45:06.217Z",
+  "completedAt": "2026-12-27T03:47:26.125Z"
+}

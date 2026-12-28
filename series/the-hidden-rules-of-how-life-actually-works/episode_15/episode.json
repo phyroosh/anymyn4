@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_951b2db673fb",
+  "seriesSlug": "the-hidden-rules-of-how-life-actually-works",
+  "seriesTitle": "The Hidden Rules of How Life Actually Works",
+  "episodeId": "ep_4421d3e79100",
+  "partNumber": 15,
+  "projectSlug": "lifethings-part-15",
+  "episodeTitle": "Why You Suddenly See New Words Everywhere",
+  "centralTopic": "The Frequency Illusion (Baader-Meinhof Phenomenon): selective attention plus confirmation bias makes newly noticed cars, phrases, or names seem to multiply overnight when only your filter changed",
+  "uniqueAngle": "",
+  "hook": "",
+  "mainTakeaway": "",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/lifethings-part-15",
+  "artifacts": {
+    "scriptPath": "videos/lifethings-part-15/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/lifethings-part-15/research/research_notes.md",
+      "videos/lifethings-part-15/research/verified_calculations.json",
+      "videos/lifethings-part-15/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/lifethings-part-15/research/verified_calculations.json",
+    "voiceoverPath": "videos/lifethings-part-15/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/lifethings-part-15/renders/lifethings-part-15-master.mp4",
+    "youtubeMetadataPath": "videos/lifethings-part-15/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "krSKE6ZLz-I",
+    "url": "https://youtu.be/krSKE6ZLz-I",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-28T11:28:20.224Z",
+  "updatedAt": "2026-12-28T12:28:10.196Z",
+  "completedAt": "2026-12-28T12:28:10.196Z"
+}

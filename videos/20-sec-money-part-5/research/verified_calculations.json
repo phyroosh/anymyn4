@@ -1,0 +1,12 @@
+{
+  "slug": "20-sec-money-part-5",
+  "start_usd": 100.0,
+  "loss_pct": 50,
+  "after_50_loss_usd": 50.0,
+  "after_50_gain_usd": 75.0,
+  "still_down_usd": 25.0,
+  "required_recovery_gain_pct": 100.0,
+  "after_full_recovery_usd": 100.0,
+  "formula": "G = L / (1 - L)",
+  "verified": true
+}

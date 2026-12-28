@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_a5ed2045a057",
+  "seriesSlug": "money-management-skills-you-need-to-know",
+  "seriesTitle": "Money Management Skills You Need to Know",
+  "episodeId": "ep_7a33ed23271e",
+  "partNumber": 25,
+  "projectSlug": "money-management-part-25",
+  "episodeTitle": "Why Bigger Boxes Often Cost More Per Ounce",
+  "centralTopic": "Grocery unit-price shelf labels and the family-size bulk trap: checking price per ounce reveals when two small boxes beat one big box and exposes sneaky box shrinkage",
+  "uniqueAngle": "Practical kitchen-table grocery trick comparing price per ounce instead of sticker price",
+  "hook": "Grabbing the giant family-size box can secretly charge you more for less food.",
+  "mainTakeaway": "Always scan the tiny unit-price corner sticker on the shelf—price per ounce exposes fake bulk deals.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/money-management-part-25",
+  "artifacts": {
+    "scriptPath": "videos/money-management-part-25/script/script.md",
+    "storyboardPath": "videos/money-management-part-25/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/money-management-part-25/research/research_notes.md",
+      "videos/money-management-part-25/research/verified_calculations.json",
+      "videos/money-management-part-25/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/money-management-part-25/research/verified_calculations.json",
+    "voiceoverPath": "videos/money-management-part-25/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/money-management-part-25/renders/money_management_part_25_master.mp4",
+    "youtubeMetadataPath": "videos/money-management-part-25/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "IU-wBuDjRjQ",
+    "url": "https://youtu.be/IU-wBuDjRjQ",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-27T03:32:29.108Z",
+  "updatedAt": "2026-12-28T11:45:10.699Z",
+  "completedAt": "2026-12-27T03:49:47.985Z"
+}

@@ -1,0 +1,59 @@
+{
+  "episode_slug": "brand-pricing-tricks-part-2",
+  "sources": [
+    {
+      "name": "AMC Entertainment Holdings, Inc. FY2025 Form 10-K",
+      "url": "https://investor.amctheatres.com/",
+      "metrics": {
+        "fy2025_admissions_revenue_m": "2652.8",
+        "fy2025_film_exhibition_cost_m": "1275.2",
+        "fy2025_film_exhibition_cost_pct": "48.1",
+        "fy2025_admissions_gross_margin_pct": "51.9",
+        "fy2025_fb_revenue_m": "1671.3",
+        "fy2025_fb_cost_m": "327.0",
+        "fy2025_fb_cost_pct": "19.6",
+        "fy2025_fb_gross_margin_pct": "80.4",
+        "fy2024_film_exhibition_cost_pct": "48.4",
+        "fy2024_fb_cost_pct": "18.8",
+        "fy2024_fb_gross_margin_pct": "81.2"
+      }
+    },
+    {
+      "name": "Cinemark Holdings, Inc. FY2025 Form 10-K",
+      "url": "https://ir.cinemark.com/",
+      "metrics": {
+        "us_fy2024_film_rentals_adv_pct": "57.9",
+        "us_fy2025_film_rentals_adv_pct": "58.0",
+        "us_fy2024_concession_cost_pct": "18.0",
+        "us_fy2024_concession_gross_margin_pct": "82.0",
+        "us_fy2025_concession_cost_pct": "18.9",
+        "us_fy2025_concession_gross_margin_pct": "81.1"
+      }
+    }
+  ],
+  "two_register_comparison": {
+    "amc_fy2025_admissions_share_of_rev_pct": "61.3",
+    "amc_fy2025_fb_share_of_rev_pct": "38.7",
+    "amc_fy2025_admissions_gross_profit_m": "1377.6",
+    "amc_fy2025_fb_gross_profit_m": "1344.3",
+    "amc_fy2025_admissions_share_of_gp_pct": "50.6",
+    "amc_fy2025_fb_share_of_gp_pct": "49.4",
+    "cents_kept_per_dollar_ticket_amc": "52",
+    "cents_kept_per_dollar_ticket_cinemark": "42",
+    "cents_kept_per_dollar_snacks_amc": "80",
+    "cents_kept_per_dollar_snacks_cinemark": "81"
+  },
+  "popcorn_bucket_illustration": {
+    "direct_cost_usd": "0.90",
+    "retail_price_usd": "9.00",
+    "price_multiple_x": "10.0",
+    "markup_pct": "900.0",
+    "gross_margin_pct": "90.0"
+  },
+  "spoken_safe_claims": [
+    "Raw corn inside a giant bucket costs less than a buck.",
+    "Theaters sell it for around ten times that cost.",
+    "Almost half of every ticket dollar goes straight back to Hollywood studios (48.1% AMC, 58.0% Cinemark).",
+    "About eighty cents of every snack dollar stays inside the theater (80.4% AMC, 81.1% Cinemark gross margin)."
+  ]
+}

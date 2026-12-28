@@ -1,0 +1,127 @@
+{
+  "slug": "lifethings-part-14",
+  "channelKey": "lifethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-27T03:46:09.495Z",
+  "updatedAt": "2026-12-27T03:46:09.495Z",
+  "title": "Why Winning Feels Boring After 20 Minutes",
+  "recommendedTitle": "Why Winning Feels Boring After 20 Minutes",
+  "alternativeTitles": [
+    "The Silent Trap Behind Winning Feels Boring After",
+    "How Winning Feels Boring After Costs You 5x",
+    "Stop Guessing About Winning Feels Boring After",
+    "Fix Winning Feels Boring After in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Winning Feels Boring After 20 Minutes",
+      "charCount": 41,
+      "thumbnailHook": "BRAIN GLITCH",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind Winning Feels Boring After",
+      "charCount": 49,
+      "thumbnailHook": "QUIETLY DRAINING YOU",
+      "rationale": "Triggers US/UK loss aversion—viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How Winning Feels Boring After Costs You 5x",
+      "charCount": 43,
+      "thumbnailHook": "5X MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About Winning Feels Boring After",
+      "charCount": 46,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix Winning Feels Boring After in 60 Seconds",
+      "charCount": 44,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "BRAIN GLITCH",
+  "engagementPrompt": "Quick question: Which mental trap hits you harder—overthinking an unfinished task, or getting pulled in by your phone?",
+  "description": "Your brain has a secret thermostat that steals the thrill out of winning surprisingly fast.\n\nShiny stuff resets your joy meter fast—tiny varied experiences and sharing them keep joy alive longer.\n\n💬 Quick question: Which mental trap hits you harder—overthinking an unfinished task, or getting pulled in by your phone?\n\nSERIES: The Hidden Rules of How Life Actually Works — Part 14\nPrevious Episode (Part 13): Why Being Almost First Hurts Most (https://youtu.be/5mBqB_xGHdA)\nUp Next: Part 15 in the The Hidden Rules of How Life Actually Works series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Peer-Reviewed Behavioral Science & Psychology Studies\n\nDISCLAIMER:\nThis video is for educational and personal development purposes only and does not replace professional psychological or medical advice.\n\n#SelfImprovement #Mindset #Habits",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "winning feels boring after 20",
+    "self improvement",
+    "habits",
+    "psychology",
+    "personal growth"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#SelfImprovement",
+    "#Mindset",
+    "#Habits"
+  ],
+  "sources": [
+    "Peer-Reviewed Behavioral Science & Psychology Studies"
+  ],
+  "disclaimer": "This video is for educational and personal development purposes only and does not replace professional psychological or medical advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_951b2db673fb",
+    "seriesSlug": "the-hidden-rules-of-how-life-actually-works",
+    "seriesTitle": "The Hidden Rules of How Life Actually Works",
+    "episodeId": "ep_59b1107daa07",
+    "partNumber": 14,
+    "youtubePlaylistId": null
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 41,
+      "aboveFoldLength": 91,
+      "tagsCount": 5,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

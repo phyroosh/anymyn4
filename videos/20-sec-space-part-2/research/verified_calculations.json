@@ -1,0 +1,14 @@
+{
+  "episode": "20-sec-space-part-2",
+  "constants": {
+    "one_au_km": 149597870.7,
+    "one_au_miles": 92955807.3,
+    "speed_of_light_km_s": 299792.458
+  },
+  "light_travel_time": {
+    "seconds": 499.005,
+    "minutes_decimal": 8.3167,
+    "formatted": "8m 19.0s",
+    "spoken_approx": "8 minutes 19 seconds"
+  }
+}

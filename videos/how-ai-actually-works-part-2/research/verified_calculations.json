@@ -1,0 +1,70 @@
+{
+  "slug": "how-ai-actually-works-part-2",
+  "series": "how-ai-actually-works",
+  "part": 2,
+  "exact_proprietary_weights_claimed": false,
+  "signal_sources": [
+    {
+      "platform": "TikTok",
+      "source": "TikTok Newsroom \u2014 How TikTok recommends videos #ForYou (June 2020)",
+      "url": "https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you",
+      "published_signals": [
+        "completion_rate_longer_video_finish",
+        "likes_shares_comments_follows",
+        "video_info_captions_sounds_hashtags",
+        "device_account_settings_lower_weight"
+      ],
+      "exact_weights_public": false
+    },
+    {
+      "platform": "YouTube",
+      "source": "Covington, Adams & Sargin (2016), ACM RecSys \u2014 Deep Neural Networks for YouTube Recommendations; Zhao et al. (2019), ACM RecSys \u2014 Multitask Ranking System",
+      "url": "https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/",
+      "published_signals": [
+        "expected_watch_time",
+        "two_stage_candidate_generation_and_ranking",
+        "multi_objective_engagement_prediction"
+      ],
+      "exact_weights_public": false
+    },
+    {
+      "platform": "Meta (Instagram / Facebook)",
+      "source": "Meta Transparency Center \u2014 Feed, Reels & Explore System Cards (2023\u20132025)",
+      "url": "https://transparency.meta.com/features/explaining-ranking/",
+      "published_signals": [
+        "dwell_time_viewing_duration",
+        "watch_to_completion_and_rewatch",
+        "explicit_likes_comments_shares_saves",
+        "negative_feedback_scroll_past_not_interested"
+      ],
+      "exact_weights_public": false
+    }
+  ],
+  "spoken_numbers_diet": [
+    {
+      "spoken": "half a second",
+      "value": "0.5s",
+      "role": "pause trigger (illustrative everyday beat)"
+    },
+    {
+      "spoken": "twice",
+      "value": "2x",
+      "role": "loop / rewatch cue"
+    },
+    {
+      "spoken": "three seconds",
+      "value": "3s",
+      "role": "attention freeze contrast (illustrative everyday beat)"
+    }
+  ],
+  "spoken_word_count_target": 141,
+  "estimated_duration_seconds": {
+    "low": "47.80",
+    "high": "57.55",
+    "target_range": "48-58s"
+  },
+  "distinct_from_part_1": {
+    "part_1_topic": "Large language model next-word prediction game",
+    "part_2_topic": "Social media recommendation ranking via dwell time, pauses, completions, and rewatches"
+  }
+}

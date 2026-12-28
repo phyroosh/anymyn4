@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_cabb8821f0f9",
+  "seriesSlug": "secret-business-models",
+  "seriesTitle": "Secret Business Models",
+  "episodeId": "ep_4281aad1e4c0",
+  "partNumber": 1,
+  "projectSlug": "secret-business-models-part-1",
+  "episodeTitle": "Airlines Aren't Travel Companies—They're Banks",
+  "centralTopic": "Airline loyalty programs selling frequent-flyer miles to credit card banks as their real high-margin profit engine",
+  "uniqueAngle": "The Flying Points Bank: flights barely break even after fuel while miles sold to card companies fund huge profits",
+  "hook": "Think airlines make their real money flying planes? Nope—they're giant points banks with wings attached.",
+  "mainTakeaway": "Always look past the front-door product—the biggest profits often hide in the membership or points engine.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/secret-business-models-part-1",
+  "artifacts": {
+    "scriptPath": "videos/secret-business-models-part-1/script/script.md",
+    "storyboardPath": "videos/secret-business-models-part-1/storyboard/storyboard.md",
+    "retentionMapPath": "videos/secret-business-models-part-1/retention_map.md",
+    "researchRecords": [
+      "videos/secret-business-models-part-1/research/research_notes.md",
+      "videos/secret-business-models-part-1/research/verified_calculations.json",
+      "videos/secret-business-models-part-1/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/secret-business-models-part-1/research/verified_calculations.json",
+    "voiceoverPath": "videos/secret-business-models-part-1/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/secret-business-models-part-1/renders/secret_business_models_part_1_master.mp4",
+    "youtubeMetadataPath": "videos/secret-business-models-part-1/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "5GEQejH_J-U",
+    "url": "https://youtu.be/5GEQejH_J-U",
+    "publicationStatus": "published",
+    "playlistId": "PLSkHg6ozhAnE"
+  },
+  "status": "published",
+  "statusLabel": "Published",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T09:09:22.055Z",
+  "updatedAt": "2026-12-28T11:45:06.824Z",
+  "completedAt": "2026-12-26T09:41:46.111Z"
+}

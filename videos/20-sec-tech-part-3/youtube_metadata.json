@@ -1,0 +1,130 @@
+{
+  "slug": "20-sec-tech-part-3",
+  "channelKey": "techthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-27T03:53:12.555Z",
+  "updatedAt": "2026-12-27T03:53:12.555Z",
+  "title": "Why 5 Bars of Wi-Fi Still Loads Nothing",
+  "recommendedTitle": "Why 5 Bars of Wi-Fi Still Loads Nothing",
+  "alternativeTitles": [
+    "The Silent Trap Behind 5 Bars of Wi-Fi",
+    "How 5 Bars of Wi-Fi Costs You 5x",
+    "Stop Guessing About 5 Bars of Wi-Fi",
+    "Fix 5 Bars of Wi-Fi in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why 5 Bars of Wi-Fi Still Loads Nothing",
+      "charCount": 39,
+      "thumbnailHook": "BRAIN GLITCH",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind 5 Bars of Wi-Fi",
+      "charCount": 38,
+      "thumbnailHook": "QUIETLY DRAINING YOU",
+      "rationale": "Triggers US/UK loss aversion—viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How 5 Bars of Wi-Fi Costs You 5x",
+      "charCount": 32,
+      "thumbnailHook": "5X MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About 5 Bars of Wi-Fi",
+      "charCount": 35,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix 5 Bars of Wi-Fi in 60 Seconds",
+      "charCount": 33,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "BRAIN GLITCH",
+  "engagementPrompt": "Quick question: What surprised you most about how this works—and what should we break down next?",
+  "description": "Full Wi-Fi bars do not mean fast internet—they only mean your phone hears the router.\n\nBars show local radio loudness, not road traffic; too many devices or slow upstream lines still freeze pages.\n\n💬 Quick question: What surprised you most about how this works—and what should we break down next?\n\nSERIES: 20-Sec Tech — Part 3\nPrevious Episode (Part 2): Why Phone Battery Sticks at 100% So Long (https://youtu.be/4lC9WxEeiMs)\nUp Next: Part 4 in the 20-Sec Tech series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Published Security Research, Platform Documentation & Technical Standards\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only and does not constitute professional security or legal advice.\n\n#TechExplained #DigitalPrivacy #AI #TechThings",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "5 bars of wi-fi still",
+    "20-sec tech",
+    "tech explained",
+    "digital privacy",
+    "ai tools",
+    "cybersecurity",
+    "phone privacy"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#TechExplained",
+    "#DigitalPrivacy",
+    "#AI",
+    "#TechThings"
+  ],
+  "sources": [
+    "Published Security Research, Platform Documentation & Technical Standards"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only and does not constitute professional security or legal advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_5360d7ff77e2",
+    "seriesSlug": "20-sec-tech",
+    "seriesTitle": "20-Sec Tech",
+    "episodeId": "ep_6a8b320452b7",
+    "partNumber": 3,
+    "youtubePlaylistId": "PLYysugSX-eQ0"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 39,
+      "aboveFoldLength": 85,
+      "tagsCount": 7,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

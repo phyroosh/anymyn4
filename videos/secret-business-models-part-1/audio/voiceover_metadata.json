@@ -1,0 +1,30 @@
+{
+  "projectSlug": "secret-business-models-part-1",
+  "channelKey": "businessthingsxd",
+  "voicePreset": "koda_finance",
+  "provider": "gemini-tts",
+  "modelId": "gemini-3.8-flash-tts",
+  "voiceId": "en-us-koda",
+  "voiceName": "Koda \u2014 Direct and helpful, Medium-low pitch",
+  "style": "Speak in a warm, sharp, and conversational creator tone\u2014like unveiling an insider business secret directly to the viewer. Keep a brisk, tight, continuous pace with minimal pauses.",
+  "temperature": null,
+  "languageCode": "en-US",
+  "mimeType": "audio/wav",
+  "chunkCount": 1,
+  "scriptSource": "videos/secret-business-models-part-1/voiceover/elevenlabs_script.txt",
+  "scriptFingerprint": "e8be48355176945a2299a5e0aa77b1232cb4f47e13aa956386352229511953dd",
+  "characterCount": 1060,
+  "wordCount": 183,
+  "duration": 63.61,
+  "durationSec": 63.61,
+  "audioFormat": "mp3_44100_192",
+  "qc": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 63.61,
+    "sizeBytes": 1528520
+  },
+  "status": "ready",
+  "generatedAt": "2026-12-26T09:26:07.400018+00:00"
+}

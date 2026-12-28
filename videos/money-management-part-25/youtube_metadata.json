@@ -1,0 +1,134 @@
+{
+  "slug": "money-management-part-25",
+  "channelKey": "anymyn-finance",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-27T03:41:53.570Z",
+  "updatedAt": "2026-12-27T03:41:53.570Z",
+  "title": "Why Bigger Boxes Often Cost More Per Ounce",
+  "recommendedTitle": "Why Bigger Boxes Often Cost More Per Ounce",
+  "alternativeTitles": [
+    "The Silent Trap Behind Bigger Boxes Often Cost",
+    "How Bigger Boxes Often Cost Costs You $10,000",
+    "Stop Guessing About Bigger Boxes Often Cost",
+    "Fix Bigger Boxes Often Cost in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Bigger Boxes Often Cost More Per Ounce",
+      "charCount": 42,
+      "thumbnailHook": "HIDDEN MONEY LEAK",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind Bigger Boxes Often Cost",
+      "charCount": 46,
+      "thumbnailHook": "COSTS YOU THOUSANDS",
+      "rationale": "Triggers US/UK loss aversion—viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How Bigger Boxes Often Cost Costs You $10,000",
+      "charCount": 45,
+      "thumbnailHook": "$10,000 MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About Bigger Boxes Often Cost",
+      "charCount": 43,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix Bigger Boxes Often Cost in 60 Seconds",
+      "charCount": 41,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "HIDDEN MONEY LEAK",
+  "engagementPrompt": "Quick question: What's one money rule you wish someone explained to you before your very first paycheck?",
+  "description": "Grabbing the giant family-size box can secretly charge you more for less food.\n\nAlways scan the tiny unit-price corner sticker on the shelf—price per ounce exposes fake bulk deals.\n\n💬 Quick question: Have you ever caught a fake bulk deal at the grocery store?\n\nSERIES: Money Management Skills You Need to Know — Part 25\nPrevious Episode (Part 24): The Two-Account Trick That Stops Overspending (https://youtu.be/1NsuUwvSjOA)\nUp Next: Part 26 in the Money Management Skills You Need to Know series\n\nTIMESTAMPS:\n00:00 The Bulk Box Trap\n00:11 2 Small Boxes vs 1 Giant Box\n00:21 The Tiny Corner Sticker\n00:32 Catching Shrinkflation\n\nRESEARCH & DATA SOURCES:\n• U.S. grocery unit pricing regulations and shelf-label standards\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.\n\n#PersonalFinance #MoneyManagement #GroceryTips #ANYMYN",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Bulk Box Trap",
+      "sec": 0
+    },
+    {
+      "time": "00:11",
+      "title": "2 Small Boxes vs 1 Giant Box",
+      "sec": 11
+    },
+    {
+      "time": "00:21",
+      "title": "The Tiny Corner Sticker",
+      "sec": 21
+    },
+    {
+      "time": "00:32",
+      "title": "Catching Shrinkflation",
+      "sec": 32
+    }
+  ],
+  "tags": [
+    "unit price grocery trick",
+    "price per ounce",
+    "grocery shopping tips",
+    "family size bulk trap",
+    "shrinkflation grocery store",
+    "save money on groceries",
+    "personal finance",
+    "financial literacy",
+    "money management"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#PersonalFinance",
+    "#MoneyManagement",
+    "#FinancialLiteracy",
+    "#ANYMYN"
+  ],
+  "sources": [
+    "Official Economic and Financial Data Archives"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_a5ed2045a057",
+    "seriesSlug": "money-management-skills-you-need-to-know",
+    "seriesTitle": "Money Management Skills You Need to Know",
+    "episodeId": "ep_7a33ed23271e",
+    "partNumber": 25,
+    "youtubePlaylistId": null
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 95,
+    "issues": [],
+    "warnings": [
+      "Only 4 tags provided (recommend 8–14 clean US/UK search tags)."
+    ],
+    "metrics": {
+      "titleLength": 42,
+      "aboveFoldLength": 78,
+      "tagsCount": 4,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

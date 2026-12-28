@@ -1,0 +1,128 @@
+{
+  "slug": "quiet-power-part-3",
+  "channelKey": "lifethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-27T03:43:37.026Z",
+  "updatedAt": "2026-12-27T03:43:37.026Z",
+  "title": "Repeat Their Last 3 Words to Get Truth",
+  "recommendedTitle": "Repeat Their Last 3 Words to Get Truth",
+  "alternativeTitles": [
+    "The Silent Trap Behind Repeat Their Last 3",
+    "How Repeat Their Last 3 Costs You 5x",
+    "Stop Guessing About Repeat Their Last 3",
+    "Fix Repeat Their Last 3 in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Repeat Their Last 3 Words to Get Truth",
+      "charCount": 38,
+      "thumbnailHook": "BRAIN GLITCH",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind Repeat Their Last 3",
+      "charCount": 42,
+      "thumbnailHook": "QUIETLY DRAINING YOU",
+      "rationale": "Triggers US/UK loss aversion—viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How Repeat Their Last 3 Costs You 5x",
+      "charCount": 36,
+      "thumbnailHook": "5X MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About Repeat Their Last 3",
+      "charCount": 39,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix Repeat Their Last 3 in 60 Seconds",
+      "charCount": 37,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "BRAIN GLITCH",
+  "engagementPrompt": "Quick question: Which mental trap hits you harder—overthinking an unfinished task, or getting pulled in by your phone?",
+  "description": "Want someone to tell you the whole truth? Just repeat their last three words softly.\n\nA calm three-word echo makes people feel heard and invites them to open up without any pressure.\n\n💬 Quick question: Which mental trap hits you harder—overthinking an unfinished task, or getting pulled in by your phone?\n\nSERIES: Quiet Power — Part 3\nPrevious Episode (Part 2): Stop Saying Sorry When It Isn't Your Fault (https://youtu.be/ZTpT8EyK5Rg)\nUp Next: Part 4 in the Quiet Power series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Peer-Reviewed Behavioral Science & Psychology Studies\n\nDISCLAIMER:\nThis video is for educational and personal development purposes only and does not replace professional psychological or medical advice.\n\n#SelfImprovement #Mindset #Habits",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "repeat their last 3 words",
+    "quiet power",
+    "self improvement",
+    "habits",
+    "psychology",
+    "personal growth"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#SelfImprovement",
+    "#Mindset",
+    "#Habits"
+  ],
+  "sources": [
+    "Peer-Reviewed Behavioral Science & Psychology Studies"
+  ],
+  "disclaimer": "This video is for educational and personal development purposes only and does not replace professional psychological or medical advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_92d753529c11",
+    "seriesSlug": "quiet-power",
+    "seriesTitle": "Quiet Power",
+    "episodeId": "ep_2a8ccbc9018c",
+    "partNumber": 3,
+    "youtubePlaylistId": null
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 38,
+      "aboveFoldLength": 84,
+      "tagsCount": 6,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "learn-money-part-8",
+  "channelKey": "anymyn-finance",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T12:54:09.037Z",
+  "updatedAt": "2026-12-26T12:54:09.037Z",
+  "title": "Your Dollar Secretly Lost Half Its Power",
+  "recommendedTitle": "Your Dollar Secretly Lost Half Its Power",
+  "alternativeTitles": [
+    "Hide $1 for 25 Years and This Happens",
+    "Why a 2000 Dollar Is Only Worth 53 Cents",
+    "Keeping Cash Safe Actually Makes You Poorer",
+    "Can Your Savings Beat This 47% Dollar Drop?"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Negativity Bias",
+      "title": "Your Dollar Secretly Lost Half Its Power",
+      "charCount": 40,
+      "thumbnailHook": "SILENT WEALTH KILLER",
+      "rationale": "Appeals directly to loss aversion by revealing an invisible erosion of wealth viewers already own."
+    },
+    {
+      "angle": "Curiosity Gap",
+      "title": "Hide $1 for 25 Years and This Happens",
+      "charCount": 37,
+      "thumbnailHook": "NOBODY TOUCHED IT",
+      "rationale": "Frames the shoebox thought experiment as an unsolved mystery that demands a reveal."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "Why a 2000 Dollar Is Only Worth 53 Cents",
+      "charCount": 40,
+      "thumbnailHook": "VANISHING BUYING POWER",
+      "rationale": "Precise historical numbers anchor credibility and trigger immediate cognitive curiosity."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Keeping Cash Safe Actually Makes You Poorer",
+      "charCount": 43,
+      "thumbnailHook": "THE INVISIBLE DRAIN",
+      "rationale": "Directly contradicts standard conventional advice about cash being completely risk-free."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Can Your Savings Beat This 47% Dollar Drop?",
+      "charCount": 43,
+      "thumbnailHook": "LOSING GROUND DAILY",
+      "rationale": "Challenges the viewer to question whether their personal emergency fund is falling behind."
+    }
+  ],
+  "thumbnailHook": "SILENT WEALTH KILLER",
+  "engagementPrompt": "What everyday snack do you remember buying for a dollar that costs double now?",
+  "description": "If you left a crisp dollar bill untouched for 25 years, it secretly lost half its purchasing power to inflation. Here is the math.\n\nUsing official Bureau of Labor Statistics CPI data, we uncover why idle cash depreciates and how compounding price increases eat your savings over time.\n\n💬 What everyday snack do you remember buying for a dollar that costs double now?\n\nSERIES: Learn Money Like a Baby — Part 8\nPrevious Episode (Part 7): Why Selling $100 of Lemonade Leaves You Broke (https://youtu.be/K00CCBk0NOs)\nUp Next: Part 9 in the Learn Money Like a Baby series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Official Economic and Financial Data Archives\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.\n\n#Inflation #PersonalFinance #MoneyTips #FinancialLiteracy",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "purchasing power explained",
+    "how inflation works",
+    "inflation rate 2025",
+    "cpi inflation explained",
+    "value of a dollar over time",
+    "personal finance basics",
+    "money management tips",
+    "why cash loses value",
+    "us inflation history",
+    "financial literacy",
+    "wealth building basics",
+    "saving vs investing",
+    "$1 buys half as much",
+    "learn money like a baby"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#Inflation",
+    "#PersonalFinance",
+    "#MoneyTips",
+    "#FinancialLiteracy"
+  ],
+  "sources": [
+    "Official Economic and Financial Data Archives"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_8_flash_v2",
+  "series": {
+    "seriesId": "ser_d9c14b45546d",
+    "seriesSlug": "learn-money-like-a-baby",
+    "seriesTitle": "Learn Money Like a Baby",
+    "episodeId": "ep_064d8a9ac4ae",
+    "partNumber": 8,
+    "youtubePlaylistId": "PLFs56zZTGMT0"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 40,
+      "aboveFoldLength": 130,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

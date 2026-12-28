@@ -1,0 +1,132 @@
+{
+  "slug": "20-sec-business-part-3",
+  "channelKey": "businessthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-27T03:58:00.701Z",
+  "updatedAt": "2026-12-27T03:58:00.701Z",
+  "title": "Why Free Shipping Has a $35 Minimum",
+  "recommendedTitle": "Why Free Shipping Has a $35 Minimum",
+  "alternativeTitles": [
+    "The Silent Trap Behind Free Shipping Has a",
+    "How Free Shipping Has a Costs You 5x",
+    "Stop Guessing About Free Shipping Has a",
+    "Fix Free Shipping Has a in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Free Shipping Has a $35 Minimum",
+      "charCount": 35,
+      "thumbnailHook": "$35 TRAP",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind Free Shipping Has a",
+      "charCount": 42,
+      "thumbnailHook": "QUIETLY DRAINING YOU",
+      "rationale": "Triggers US/UK loss aversion\u2014viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How Free Shipping Has a Costs You 5x",
+      "charCount": 36,
+      "thumbnailHook": "5X MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About Free Shipping Has a",
+      "charCount": 39,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix Free Shipping Has a in 60 Seconds",
+      "charCount": 37,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "$35 TRAP",
+  "engagementPrompt": "Quick question: What surprised you most about how this works\u2014and what should we break down next?",
+  "description": "You just spent fifteen extra dollars to avoid paying a six-dollar shipping fee.\n\nFree shipping minimums are smart cart-boosters\u2014compare total cash spent, not the crossed-out fee.\n\n\ud83d\udcac Quick question: What surprised you most about how this works\u2014and what should we break down next?\n\nSERIES: 20-Sec Business \u2014 Part 3\nPrevious Episode (Part 2): Why Ikea Makes You Walk One Giant Maze (https://youtu.be/sEqzsPksIwM)\nUp Next: Part 4 in the 20-Sec Business series\n\nTIMESTAMPS:\n00:00 The $15 Checkout Trap\n00:09 Why Stores Set $35\n00:18 The Real Total Math\n00:24 Free Shipping Rule\n\nRESEARCH & DATA SOURCES:\n\u2022 US E-Commerce Fulfillment & Free-Shipping Threshold Economics (AOV Analysis)\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#BusinessModels #BrandSecrets #Economics #BusinessThings",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The $15 Checkout Trap",
+      "sec": 0
+    },
+    {
+      "time": "00:09",
+      "title": "Why Stores Set $35",
+      "sec": 9
+    },
+    {
+      "time": "00:18",
+      "title": "The Real Total Math",
+      "sec": 18
+    },
+    {
+      "time": "00:24",
+      "title": "Free Shipping Rule",
+      "sec": 24
+    }
+  ],
+  "tags": [
+    "free shipping minimum",
+    "why free shipping is $35",
+    "online shopping tricks",
+    "checkout psychology",
+    "retail pricing strategy",
+    "how stores make money",
+    "smart shopping usa",
+    "20-sec business",
+    "business shorts"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#BusinessModels",
+    "#BrandSecrets",
+    "#Economics",
+    "#BusinessThings"
+  ],
+  "sources": [
+    "US E-Commerce Fulfillment & Free-Shipping Threshold Economics (AOV Analysis)"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_6461be570f4d",
+    "seriesSlug": "20-sec-business",
+    "seriesTitle": "20-Sec Business",
+    "episodeId": "ep_b990251705d8",
+    "partNumber": 3,
+    "youtubePlaylistId": "PLRmGj6Y2T21A"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 35,
+      "aboveFoldLength": 79,
+      "tagsCount": 7,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

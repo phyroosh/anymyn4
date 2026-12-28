@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_8454e312fc2e",
+  "seriesSlug": "hidden-privacy-traps",
+  "seriesTitle": "Hidden Privacy Traps",
+  "episodeId": "ep_97265636ab93",
+  "partNumber": 1,
+  "projectSlug": "hidden-privacy-traps-part-1",
+  "episodeTitle": "Why Free VPN Apps Cost More Than Paid Ones",
+  "centralTopic": "How free mobile VPN apps monetize users through tracker libraries, data logging, and bandwidth resale vs safer alternatives",
+  "uniqueAngle": "The Free Taxi Trick: if you don't pay at the front door, your trip history gets sold out the back window",
+  "hook": "Download a free VPN to hide your phone... and accidentally hand your browsing history to a stranger?",
+  "mainTakeaway": "If a privacy tool is completely free, check how it pays its bills before tapping install.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/hidden-privacy-traps-part-1",
+  "artifacts": {
+    "scriptPath": "videos/hidden-privacy-traps-part-1/script/script.md",
+    "storyboardPath": "videos/hidden-privacy-traps-part-1/storyboard/storyboard.md",
+    "retentionMapPath": "videos/hidden-privacy-traps-part-1/retention_map.md",
+    "researchRecords": [
+      "videos/hidden-privacy-traps-part-1/research/research_notes.md",
+      "videos/hidden-privacy-traps-part-1/research/verified_calculations.json",
+      "videos/hidden-privacy-traps-part-1/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/hidden-privacy-traps-part-1/research/verified_calculations.json",
+    "voiceoverPath": "videos/hidden-privacy-traps-part-1/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/hidden-privacy-traps-part-1/renders/hidden_privacy_traps_part_1_master.mp4",
+    "youtubeMetadataPath": "videos/hidden-privacy-traps-part-1/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "MupnWaoB9IA",
+    "url": "https://youtu.be/MupnWaoB9IA",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLJY8w6ajZ_TI"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T09:09:21.027Z",
+  "updatedAt": "2026-12-28T11:45:09.022Z",
+  "completedAt": "2026-12-26T09:22:40.827Z"
+}

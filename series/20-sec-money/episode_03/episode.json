@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_82ca5aeaf0e0",
+  "seriesSlug": "20-sec-money",
+  "seriesTitle": "20-Sec Money",
+  "episodeId": "ep_a18511e60995",
+  "partNumber": 3,
+  "projectSlug": "20-sec-money-part-3",
+  "episodeTitle": "Why a Stock Split Won't Make You Richer",
+  "centralTopic": "Fast market mechanic: how stock splits (like 10-for-1) change share count and price without changing total company or portfolio value",
+  "uniqueAngle": "The Same-Pizza Trick: slicing a one-hundred-dollar pizza into ten slices gives you more pieces, never more cheese",
+  "hook": "You wake up with ten times more shares in a famous company—did you just get ten times richer overnight?",
+  "mainTakeaway": "A stock split divides the price and multiplies the shares equally, so total value stays exactly the same.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/20-sec-money-part-3",
+  "artifacts": {
+    "scriptPath": "videos/20-sec-money-part-3/script/script.md",
+    "storyboardPath": "videos/20-sec-money-part-3/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/20-sec-money-part-3/research/research_notes.md",
+      "videos/20-sec-money-part-3/research/verified_calculations.json",
+      "videos/20-sec-money-part-3/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/20-sec-money-part-3/research/verified_calculations.json",
+    "voiceoverPath": "videos/20-sec-money-part-3/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/20-sec-money-part-3/renders/20_sec_money_part_3_master.mp4",
+    "youtubeMetadataPath": "videos/20-sec-money-part-3/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "9iizRFqgDAg",
+    "url": "https://youtu.be/9iizRFqgDAg",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T12:33:38.268Z",
+  "updatedAt": "2026-12-28T11:45:11.440Z",
+  "completedAt": "2026-12-26T13:25:35.915Z"
+}

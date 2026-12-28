@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 7,
-  "latestCompletedPart": 7,
-  "nextPartNumber": 8,
+  "producedCount": 10,
+  "latestCompletedPart": 10,
+  "nextPartNumber": 11,
   "youtubePlaylistId": "PLFs56zZTGMT0",
   "visualIdentityNotes": "Unified 3-luminance studio (Dark #080808 / Light #EBEBEB / Channel Accent), tactile toy-first physical metaphors, zero clutter",
   "narrativeIdentityNotes": "Explain-Like-I-m-10 (ELI10) storytelling: toy-first analogies, zero textbook attribution, 3-number diet, kitchen-table spoken English, scripts/audit_script.py PASS",
   "educationalRoadmap": [],
   "createdAt": "2026-12-05T10:40:28.875Z",
-  "updatedAt": "2026-12-26T07:21:59.235Z",
+  "updatedAt": "2026-12-28T12:28:09.249Z",
   "episodes": [
     {
       "episodeId": "ep_8a52fcb6fa89",
@@ -68,7 +68,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-05T10:40:29.151Z",
-      "updatedAt": "2026-12-26T07:21:59.057Z",
+      "updatedAt": "2026-12-28T11:45:10.716Z",
       "completedAt": "2026-12-05T11:59:15.810Z"
     },
     {
@@ -115,7 +115,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-07T11:30:17.440Z",
-      "updatedAt": "2026-12-26T07:21:59.060Z",
+      "updatedAt": "2026-12-28T11:45:10.718Z",
       "completedAt": "2026-12-07T12:19:00.966Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-08T07:00:17.755Z",
-      "updatedAt": "2026-12-26T07:21:59.063Z",
+      "updatedAt": "2026-12-28T11:45:10.721Z",
       "completedAt": "2026-12-08T07:30:04.379Z"
     },
     {
@@ -197,7 +197,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T05:40:59.834Z",
-      "updatedAt": "2026-12-26T07:21:59.067Z",
+      "updatedAt": "2026-12-28T11:45:10.723Z",
       "completedAt": "2026-12-09T07:05:09.211Z"
     },
     {
@@ -238,7 +238,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-22T18:30:22Z",
-      "updatedAt": "2026-12-26T07:21:59.069Z",
+      "updatedAt": "2026-12-28T11:45:10.726Z",
       "completedAt": "2026-12-22T18:30:22Z"
     },
     {
@@ -279,7 +279,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-25T18:30:01Z",
-      "updatedAt": "2026-12-26T07:21:59.072Z",
+      "updatedAt": "2026-12-28T11:45:10.729Z",
       "completedAt": "2026-12-25T18:30:01Z"
     },
     {
@@ -324,8 +324,143 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T05:14:48.263Z",
-      "updatedAt": "2026-12-26T07:21:59.229Z",
+      "updatedAt": "2026-12-28T11:45:10.872Z",
       "completedAt": "2026-12-26T05:23:12.231Z"
+    },
+    {
+      "episodeId": "ep_064d8a9ac4ae",
+      "seriesId": "ser_d9c14b45546d",
+      "partNumber": 8,
+      "projectSlug": "learn-money-part-8",
+      "episodeTitle": "Why $1 Buys Half as Much Today",
+      "centralTopic": "Inflation and purchasing power using real US BLS CPI data: why prices rise slowly every year and a single dollar buys far less over 25 years",
+      "uniqueAngle": "The Shrinking Movie-Snack Basket: the exact same dollar bill stays crisp and green in your pocket, while the snacks it buys quietly shrink over decades",
+      "hook": "Keep a crisp dollar bill in a shoebox for twenty-five years and nobody steals a penny—yet half its power vanishes!",
+      "mainTakeaway": "Inflation quietly shrinks what cash buys each year, so money you park idle loses real power even if the number stays the same.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/learn-money-part-8",
+      "artifacts": {
+        "scriptPath": "videos/learn-money-part-8/script/script.md",
+        "storyboardPath": "videos/learn-money-part-8/storyboard/storyboard.md",
+        "retentionMapPath": "videos/learn-money-part-8/retention_map.md",
+        "researchRecords": [
+          "videos/learn-money-part-8/research/research_notes.md",
+          "videos/learn-money-part-8/research/verified_calculations.json",
+          "videos/learn-money-part-8/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/learn-money-part-8/research/verified_calculations.json",
+        "voiceoverPath": "videos/learn-money-part-8/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/learn-money-part-8/renders/learn_money_part_8_master.mp4",
+        "youtubeMetadataPath": "videos/learn-money-part-8/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "oAGaaVBE83g",
+        "url": "https://youtu.be/oAGaaVBE83g",
+        "publicationStatus": "scheduled",
+        "playlistId": "PLFs56zZTGMT0"
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-26T12:33:24.662Z",
+      "updatedAt": "2026-12-28T11:45:11.008Z",
+      "completedAt": "2026-12-26T12:54:09.497Z"
+    },
+    {
+      "episodeId": "ep_fd374e28aff8",
+      "seriesId": "ser_d9c14b45546d",
+      "partNumber": 9,
+      "projectSlug": "learn-money-part-9",
+      "episodeTitle": "Why $1 Buys More Tickets in Some Countries",
+      "centralTopic": "Currency exchange rates explained via carnival ticket booth analogy: how floating demand shifts swap rates between countries and why a bigger foreign number does not mean richer or cheaper",
+      "uniqueAngle": "Toy-first ELI10 explanation of currency exchange rates with zero econ jargon",
+      "hook": "One US dollar can buy a hundred tickets in one country and zero point eight in another—here is why.",
+      "mainTakeaway": "Exchange rates are just ticket-swap prices driven by demand, not a scoreboard for who is richer.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/learn-money-part-9",
+      "artifacts": {
+        "scriptPath": "videos/learn-money-part-9/script/script.md",
+        "storyboardPath": "videos/learn-money-part-9/storyboard/storyboard.md",
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/learn-money-part-9/research/research_notes.md",
+          "videos/learn-money-part-9/research/verified_calculations.json",
+          "videos/learn-money-part-9/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/learn-money-part-9/research/verified_calculations.json",
+        "voiceoverPath": "videos/learn-money-part-9/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/learn-money-part-9/renders/learn_money_part_9_master.mp4",
+        "youtubeMetadataPath": "videos/learn-money-part-9/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "sDGjaeUV_5Q",
+        "url": "https://youtu.be/sDGjaeUV_5Q",
+        "publicationStatus": "scheduled",
+        "playlistId": "PLFs56zZTGMT0"
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-27T03:32:29.098Z",
+      "updatedAt": "2026-12-28T11:45:11.146Z",
+      "completedAt": "2026-12-27T03:49:47.732Z"
+    },
+    {
+      "episodeId": "ep_930362a073cb",
+      "seriesId": "ser_d9c14b45546d",
+      "partNumber": 10,
+      "projectSlug": "learn-money-part-10",
+      "episodeTitle": "How Taxes Actually Work (The Neighborhood Road Jar Trick)",
+      "centralTopic": "How taxes work from zero: pooling a small slice of every paycheck into a shared neighborhood jar to fund roads, schools, and fire trucks instead of everyone paving their own street",
+      "uniqueAngle": "",
+      "hook": "",
+      "mainTakeaway": "",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/learn-money-part-10",
+      "artifacts": {
+        "scriptPath": "videos/learn-money-part-10/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/learn-money-part-10/research/research_notes.md",
+          "videos/learn-money-part-10/research/verified_calculations.json",
+          "videos/learn-money-part-10/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/learn-money-part-10/research/verified_calculations.json",
+        "voiceoverPath": "videos/learn-money-part-10/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/learn-money-part-10/renders/learn-money-part-10-master.mp4",
+        "youtubeMetadataPath": "videos/learn-money-part-10/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "FkpPYrTVfsQ",
+        "url": "https://youtu.be/FkpPYrTVfsQ",
+        "publicationStatus": "scheduled",
+        "playlistId": "PLFs56zZTGMT0"
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-28T11:28:19.990Z",
+      "updatedAt": "2026-12-28T12:28:09.248Z",
+      "completedAt": "2026-12-28T12:28:09.248Z"
     }
   ]
 }

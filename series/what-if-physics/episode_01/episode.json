@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_bf3b77798c57",
+  "seriesSlug": "what-if-physics",
+  "seriesTitle": "What If Physics",
+  "episodeId": "ep_6fecd45fd252",
+  "partNumber": 1,
+  "projectSlug": "what-if-physics-part-1",
+  "episodeTitle": "What Happens If Earth Stops Spinning 1 Second",
+  "centralTopic": "Rotational inertia at Earth's equator (~1,037 mph) if solid Earth abruptly paused for one second",
+  "uniqueAngle": "The Giant Bus Slam: Earth feels completely still until the brakes slam and the air keeps flying east",
+  "hook": "You feel totally still right now—yet if Earth hit pause for one single second, you'd fly east at a thousand miles an hour.",
+  "mainTakeaway": "Moving with the planet hides incredible speed—inertia never stops just because the ground does.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/what-if-physics-part-1",
+  "artifacts": {
+    "scriptPath": "videos/what-if-physics-part-1/script/script.md",
+    "storyboardPath": "videos/what-if-physics-part-1/storyboard/storyboard.md",
+    "retentionMapPath": "videos/what-if-physics-part-1/retention_map.md",
+    "researchRecords": [
+      "videos/what-if-physics-part-1/research/research_notes.md",
+      "videos/what-if-physics-part-1/research/verified_calculations.json",
+      "videos/what-if-physics-part-1/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/what-if-physics-part-1/research/verified_calculations.json",
+    "voiceoverPath": "videos/what-if-physics-part-1/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/what-if-physics-part-1/renders/what_if_physics_part_1_master.mp4",
+    "youtubeMetadataPath": "videos/what-if-physics-part-1/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "ghaAq7S0bRQ",
+    "url": "https://youtu.be/ghaAq7S0bRQ",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLT3ZhG1YIzws"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T09:09:23.424Z",
+  "updatedAt": "2026-12-28T11:45:08.155Z",
+  "completedAt": "2026-12-26T10:03:24.717Z"
+}

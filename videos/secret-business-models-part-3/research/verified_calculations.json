@@ -1,0 +1,23 @@
+{
+  "slug": "secret-business-models-part-3",
+  "capacity_model": {
+    "treadmills": 50,
+    "memberships_sold": 5000,
+    "members_per_treadmill": 100.0,
+    "monthly_fee_usd": 10.0,
+    "gross_monthly_revenue_usd": 50000.0,
+    "gross_annual_revenue_usd": 600000.0
+  },
+  "breakage_model_illustrative": {
+    "assumed_regular_active_rate": 0.2,
+    "active_members": 1000,
+    "inactive_members": 4000,
+    "monthly_revenue_from_inactive_usd": 40000.0,
+    "note": "Illustrative model reflecting low-cost gym overbooking and subscription inertia (DellaVigna & Malmendier 2006)."
+  },
+  "member_cost_per_visit": {
+    "one_visit_usd": 10.0,
+    "two_visits_usd": 5.0,
+    "eight_visits_usd": 1.25
+  }
+}

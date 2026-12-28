@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_a1e46ef58693",
+  "seriesSlug": "20-sec-space",
+  "seriesTitle": "20-Sec Space",
+  "episodeId": "ep_6485d22aafbe",
+  "partNumber": 1,
+  "projectSlug": "20-sec-space-part-1",
+  "episodeTitle": "1 Day on Venus Is Longer Than Its Whole Year",
+  "centralTopic": "Venus sidereal rotation (243 Earth days) vs orbital period around the Sun (225 Earth days)",
+  "uniqueAngle": "Two Clocks, One Planet: Venus finishes a full trip around the Sun before completing one spin on its axis",
+  "hook": "On Venus, your birthday comes around... before a single spin of the planet even finishes.",
+  "mainTakeaway": "Venus spins so slowly backwards that one day lasts 243 Earth days—18 days longer than its entire year.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/20-sec-space-part-1",
+  "artifacts": {
+    "scriptPath": "videos/20-sec-space-part-1/script/script.md",
+    "storyboardPath": "videos/20-sec-space-part-1/storyboard/storyboard.md",
+    "retentionMapPath": "videos/20-sec-space-part-1/retention_map.md",
+    "researchRecords": [
+      "videos/20-sec-space-part-1/research/research_notes.md",
+      "videos/20-sec-space-part-1/research/verified_calculations.json",
+      "videos/20-sec-space-part-1/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/20-sec-space-part-1/research/verified_calculations.json",
+    "voiceoverPath": "videos/20-sec-space-part-1/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/20-sec-space-part-1/renders/20_sec_space_part_1_master.mp4",
+    "youtubeMetadataPath": "videos/20-sec-space-part-1/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "9aDB2J4LaiM",
+    "url": "https://youtu.be/9aDB2J4LaiM",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLebmR30v83Qg"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T09:09:23.766Z",
+  "updatedAt": "2026-12-28T11:45:08.593Z",
+  "completedAt": "2026-12-26T10:03:24.978Z"
+}

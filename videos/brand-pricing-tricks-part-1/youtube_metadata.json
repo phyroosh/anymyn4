@@ -1,0 +1,137 @@
+{
+  "slug": "brand-pricing-tricks-part-1",
+  "channelKey": "businessthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T10:06:19.679Z",
+  "updatedAt": "2026-12-26T10:06:19.679Z",
+  "title": "How Costco Makes Billions on a $1.50 Hot Dog Combo",
+  "recommendedTitle": "How Costco Makes Billions on a $1.50 Hot Dog Combo",
+  "alternativeTitles": [
+    "Why Costco Refuses to Raise Its $1.50 Hot Dog Price",
+    "The Brutal Retail Trap Behind Costco's Cheap Hot Dog",
+    "The Hidden Cost of Costco's Famous $1.50 Hot Dog Deal",
+    "Why This $1.50 Fast Food Item Never Changes Price"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Costco Refuses to Raise Its $1.50 Hot Dog Price",
+      "charCount": 51,
+      "thumbnailHook": "THE HIDDEN TRAP",
+      "rationale": "Leverages a famous consumer anomaly to trigger immediate curiosity from US and UK shoppers."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How Costco Makes Billions on a $1.50 Hot Dog Combo",
+      "charCount": 50,
+      "thumbnailHook": "BILLION DOLLAR SECRET",
+      "rationale": "Combines a familiar cheap item with massive corporate scale to spark high-retention interest."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "The Brutal Retail Trap Behind Costco's Cheap Hot Dog",
+      "charCount": 52,
+      "thumbnailHook": "LOSS LEADER GENIUS",
+      "rationale": "Piques viewer interest by reframing a beloved food item as a calculated psychological business weapon."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Hidden Cost of Costco's Famous $1.50 Hot Dog Deal",
+      "charCount": 53,
+      "thumbnailHook": "YOU ARE PAYING MORE",
+      "rationale": "Exploits loss aversion to make viewers question their own spending habits inside the warehouse."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Why This $1.50 Fast Food Item Never Changes Price",
+      "charCount": 49,
+      "thumbnailHook": "DEFYING INFLATION",
+      "rationale": "Highlights an apparent violation of economic rules to hook viewers into watching the full explanation."
+    }
+  ],
+  "thumbnailHook": "BILLION DOLLAR SECRET",
+  "engagementPrompt": "What is the most expensive item you always end up buying on impulse after walking in for cheap groceries?",
+  "description": "Discover why Costco keeps its famous food court combo frozen at a buck fifty while inflation destroys every other cheap lunch option. Master retail loss leader economics and see how warehouse memberships drive actual corporate profits.\n\nExamine the retail psychology and business strategy behind Costco's loss leader economics, membership fee revenue models, and how iconic food court pricing builds unbreakable consumer trust.\n\n💬 What is the most expensive item you always end up buying on impulse after walking in for cheap groceries?\n\nSERIES: Brand Pricing Tricks — Part 1\nUp Next: Part 2 in the Brand Pricing Tricks series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• U.S. Bureau of Labor Statistics (BLS) — CPI-U Annual Averages\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#business #economics #retail #costco",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "costco hot dog price",
+    "retail loss leader",
+    "costco business model",
+    "membership economics",
+    "warehouse club profits",
+    "retail pricing tricks",
+    "costco food court",
+    "business strategy",
+    "retail psychology",
+    "consumer spending habits",
+    "costco s $1 50 hot dog never",
+    "brand pricing tricks",
+    "business models",
+    "how companies make money"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#business",
+    "#economics",
+    "#retail",
+    "#costco"
+  ],
+  "sources": [
+    "U.S. Bureau of Labor Statistics (BLS) — CPI-U Annual Averages"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_8e9b221da50b",
+    "seriesSlug": "brand-pricing-tricks",
+    "seriesTitle": "Brand Pricing Tricks",
+    "episodeId": "ep_c0103d968bd8",
+    "partNumber": 1,
+    "youtubePlaylistId": "PLNYd5nOqhEvw"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 50,
+      "aboveFoldLength": 235,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

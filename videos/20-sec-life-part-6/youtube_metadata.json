@@ -1,0 +1,96 @@
+{
+  "slug": "20-sec-life-part-6",
+  "channelKey": "lifethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "title": "Why Expecting Less Makes People Do Worse",
+  "recommendedTitle": "Why Expecting Less Makes People Do Worse",
+  "alternativeTitles": [
+    "The Hidden Mirror Behind High Expectations",
+    "How Belief Quietly Changes Real Results",
+    "The Pygmalion Effect in 25 Seconds",
+    "Bet Big on Someone Today"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Expecting Less Makes People Do Worse",
+      "charCount": 40,
+      "thumbnailHook": "TINY MIRROR",
+      "rationale": "Direct, high-contrast cause-and-effect hook inside 40 characters."
+    },
+    {
+      "angle": "Visual Metaphor",
+      "title": "The Hidden Mirror Behind High Expectations",
+      "charCount": 42,
+      "thumbnailHook": "MIRROR EFFECT",
+      "rationale": "Signals the visual mirror metaphor immediately."
+    },
+    {
+      "angle": "Science Hook",
+      "title": "How Belief Quietly Changes Real Results",
+      "charCount": 39,
+      "thumbnailHook": "RISING STARS",
+      "rationale": "Frames the classroom discovery in plain US English."
+    },
+    {
+      "angle": "Named Concept",
+      "title": "The Pygmalion Effect in 25 Seconds",
+      "charCount": 34,
+      "thumbnailHook": "25 SEC RULE",
+      "rationale": "Strong search appeal for viewers who know the classic psychology effect."
+    },
+    {
+      "angle": "Call to Action",
+      "title": "Bet Big on Someone Today",
+      "charCount": 24,
+      "thumbnailHook": "BET BIG",
+      "rationale": "Uplifting, shareable payoff angle."
+    }
+  ],
+  "thumbnailHook": "TINY MIRROR",
+  "engagementPrompt": "Quick question: Who's one person who believed in you before you believed in yourself?",
+  "description": "Treat someone like a slow player, and watch them slow right down. Expect them to shine, and something wild happens.\n\nThat's the Pygmalion Effect: higher expectations quietly shift warmth, hints, and patience—lifting real performance like a self-fulfilling mirror.\n\n💬 Quick question: Who's one person who believed in you before you believed in yourself?\n\nSERIES: 20-Sec Life — Part 6\nPrevious Episode (Part 5): Why First Numbers Secretly Control Deals\nUp Next: Part 7 in 20-Sec Life\n\nTIMESTAMPS:\n00:00 The Hook\n00:06 Classroom Game\n00:14 Warmth & Hints\n00:22 The Mirror Rule\n\nRESEARCH & DATA SOURCES:\n• Rosenthal, R., & Jacobson, L. (1968). Pygmalion in the Classroom. Holt, Rinehart & Winston.\n\nDISCLAIMER:\nThis video is for educational and personal development purposes only and does not replace professional psychological or medical advice.\n\n#Psychology #20SecLife #Shorts #Mindset",
+  "chapters": [
+    { "time": "00:00", "title": "The Hook", "sec": 0 },
+    { "time": "00:06", "title": "Classroom Game", "sec": 6 },
+    { "time": "00:14", "title": "Warmth & Hints", "sec": 14 },
+    { "time": "00:22", "title": "The Mirror Rule", "sec": 22 }
+  ],
+  "tags": [
+    "pygmalion effect",
+    "20-sec life",
+    "psychology",
+    "self fulfilling prophecy",
+    "leadership",
+    "mindset"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#Psychology",
+    "#20SecLife",
+    "#Shorts",
+    "#Mindset"
+  ],
+  "sources": [
+    "Rosenthal, R., & Jacobson, L. (1968). Pygmalion in the Classroom. Holt, Rinehart & Winston."
+  ],
+  "disclaimer": "This video is for educational and personal development purposes only and does not replace professional psychological or medical advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesSlug": "20-sec-life",
+    "seriesTitle": "20-Sec Life",
+    "partNumber": 6,
+    "youtubePlaylistId": null
+  }
+}

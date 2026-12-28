@@ -1,0 +1,137 @@
+{
+  "slug": "mind-blowing-scale-part-1",
+  "channelKey": "spacethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T10:07:57.372Z",
+  "updatedAt": "2026-12-26T10:07:57.372Z",
+  "title": "Fold Paper 42 Times to Reach the Moon?",
+  "recommendedTitle": "Fold Paper 42 Times to Reach the Moon?",
+  "alternativeTitles": [
+    "Why 42 Folds of Paper Beats the Moon",
+    "The Hidden Math of 42 Paper Folds",
+    "Can 42 Folds Reach Outer Space?",
+    "Why Real Paper Fails at 7 Folds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Fold Paper 42 Times to Reach the Moon?",
+      "charCount": 38,
+      "thumbnailHook": "MIND BLOWING MATH",
+      "rationale": "Leverages an impossible-sounding physical feat to instantly hook science enthusiasts scrolling through Shorts."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "Why 42 Folds of Paper Beats the Moon",
+      "charCount": 36,
+      "thumbnailHook": "PAST THE MOON",
+      "rationale": "Uses exact numbers and scale comparison to drive high click-through rates from curious adult learners."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "The Hidden Math of 42 Paper Folds",
+      "charCount": 33,
+      "thumbnailHook": "EXPONENTIAL TRAP",
+      "rationale": "Appeals to viewers who love counter-intuitive facts about exponential growth and cosmic scale."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Can 42 Folds Reach Outer Space?",
+      "charCount": 31,
+      "thumbnailHook": "FORTY TWO",
+      "rationale": "Poses a direct mental challenge that forces retention to see the final calculated result."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "Why Real Paper Fails at 7 Folds",
+      "charCount": 31,
+      "thumbnailHook": "THE REAL LIMIT",
+      "rationale": "Teases a common misconception or physical limitation to immediately capture attention."
+    }
+  ],
+  "thumbnailHook": "MIND BLOWING MATH",
+  "engagementPrompt": "What everyday object would you fold if you had infinite paper?",
+  "description": "What happens if you double a thin sheet of paper forty-two times? Discover the mind-bending scale of exponential growth that reaches all the way past the Moon using pure math.\n\nExplore the incredible exponential math behind folding a standard sheet of paper forty-two times. Discover how rapid doubling scales past skyscrapers, outer space, and all the way to the Moon.\n\n💬 What everyday object would you fold if you had infinite paper?\n\nSERIES: Mind-Blowing Scale — Part 1\nUp Next: Part 2 in the Mind-Blowing Scale series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• NASA, ESA, NIST & Peer-Reviewed Physics Literature\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#science #math #space #curiosity",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "exponential growth",
+    "paper folding math",
+    "science shorts",
+    "scale of the universe",
+    "mind blowing facts",
+    "space distance",
+    "math paradox",
+    "doubling numbers",
+    "astronomy facts",
+    "visualizing scale",
+    "cool science tricks",
+    "fold paper 42 times and",
+    "mind-blowing scale",
+    "space scale"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#science",
+    "#math",
+    "#space",
+    "#curiosity"
+  ],
+  "sources": [
+    "NASA, ESA, NIST & Peer-Reviewed Physics Literature"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_fb54b9bb1941",
+    "seriesSlug": "mind-blowing-scale",
+    "seriesTitle": "Mind-Blowing Scale",
+    "episodeId": "ep_06adb325da48",
+    "partNumber": 1,
+    "youtubePlaylistId": "PLXe9orqdh8qs"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 38,
+      "aboveFoldLength": 175,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

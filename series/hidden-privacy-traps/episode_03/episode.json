@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_8454e312fc2e",
+  "seriesSlug": "hidden-privacy-traps",
+  "seriesTitle": "Hidden Privacy Traps",
+  "episodeId": "ep_def8358d5446",
+  "partNumber": 3,
+  "projectSlug": "hidden-privacy-traps-part-3",
+  "episodeTitle": "Why Free Public Wi-Fi Isn't Safe to Use",
+  "centralTopic": "Copycat evil-twin public Wi-Fi hotspots and metadata visibility at cafes and airports: why lookalike open network names trick phones into connecting and why mobile data or HTTPS padlock matters",
+  "uniqueAngle": "Practical real-world safety explainer using a fake-mailbox analogy for open cafe Wi-Fi",
+  "hook": "That free cafe Wi-Fi name could be a copycat box built just to watch your phone.",
+  "mainTakeaway": "Skip random open networks for logins or banking—turn off auto-join and switch to cellular data instead.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/hidden-privacy-traps-part-3",
+  "artifacts": {
+    "scriptPath": "videos/hidden-privacy-traps-part-3/script/script.md",
+    "storyboardPath": "videos/hidden-privacy-traps-part-3/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/hidden-privacy-traps-part-3/research/research_notes.md",
+      "videos/hidden-privacy-traps-part-3/research/verified_calculations.json",
+      "videos/hidden-privacy-traps-part-3/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/hidden-privacy-traps-part-3/research/verified_calculations.json",
+    "voiceoverPath": "videos/hidden-privacy-traps-part-3/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/hidden-privacy-traps-part-3/renders/hidden_privacy_traps_part_3_master.mp4",
+    "youtubeMetadataPath": "videos/hidden-privacy-traps-part-3/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "pj3VhAMhSUI",
+    "url": "https://youtu.be/pj3VhAMhSUI",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLJY8w6ajZ_TI"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-27T03:32:29.160Z",
+  "updatedAt": "2026-12-28T11:45:09.307Z",
+  "completedAt": "2026-12-27T04:08:10.478Z"
+}

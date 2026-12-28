@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_bf3b77798c57",
+  "seriesSlug": "what-if-physics",
+  "seriesTitle": "What If Physics",
+  "episodeId": "ep_49357bb9e569",
+  "partNumber": 4,
+  "projectSlug": "what-if-physics-part-4",
+  "episodeTitle": "What If the Sun Disappeared Right This Second?",
+  "centralTopic": "Light and gravity speed limit (~8 minutes 20 seconds): Earth would keep glowing and orbiting normally for over eight minutes before sudden darkness and flying off in a straight line",
+  "uniqueAngle": "",
+  "hook": "",
+  "mainTakeaway": "",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/what-if-physics-part-4",
+  "artifacts": {
+    "scriptPath": "videos/what-if-physics-part-4/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/what-if-physics-part-4/research/research_notes.md",
+      "videos/what-if-physics-part-4/research/verified_calculations.json",
+      "videos/what-if-physics-part-4/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/what-if-physics-part-4/research/verified_calculations.json",
+    "voiceoverPath": "videos/what-if-physics-part-4/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/what-if-physics-part-4/renders/what-if-physics-part-4-master.mp4",
+    "youtubeMetadataPath": "videos/what-if-physics-part-4/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "mN_a3CzKarg",
+    "url": "https://youtu.be/mN_a3CzKarg",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLT3ZhG1YIzws"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-28T11:28:21.440Z",
+  "updatedAt": "2026-12-28T12:28:15.051Z",
+  "completedAt": "2026-12-28T12:28:15.050Z"
+}

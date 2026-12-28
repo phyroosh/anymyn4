@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_82ca5aeaf0e0",
+  "seriesSlug": "20-sec-money",
+  "seriesTitle": "20-Sec Money",
+  "episodeId": "ep_c616ca381999",
+  "partNumber": 5,
+  "projectSlug": "20-sec-money-part-5",
+  "episodeTitle": "Why a 50% Loss Needs a 100% Gain to Break Even",
+  "centralTopic": "Asymmetric loss recovery math: dropping 50% turns $100 into $50, so gaining 50% only gets you to $75—you need a full 100% gain just to get back to zero",
+  "uniqueAngle": "",
+  "hook": "",
+  "mainTakeaway": "",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/20-sec-money-part-5",
+  "artifacts": {
+    "scriptPath": "videos/20-sec-money-part-5/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/20-sec-money-part-5/research/research_notes.md",
+      "videos/20-sec-money-part-5/research/verified_calculations.json",
+      "videos/20-sec-money-part-5/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/20-sec-money-part-5/research/verified_calculations.json",
+    "voiceoverPath": "videos/20-sec-money-part-5/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/20-sec-money-part-5/renders/20-sec-money-part-5-master.mp4",
+    "youtubeMetadataPath": "videos/20-sec-money-part-5/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "FH3Wy87IVts",
+    "url": "https://youtu.be/FH3Wy87IVts",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-28T11:28:20.103Z",
+  "updatedAt": "2026-12-28T12:28:09.718Z",
+  "completedAt": "2026-12-28T12:28:09.717Z"
+}

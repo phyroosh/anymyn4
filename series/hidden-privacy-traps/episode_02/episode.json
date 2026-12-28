@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_8454e312fc2e",
+  "seriesSlug": "hidden-privacy-traps",
+  "seriesTitle": "Hidden Privacy Traps",
+  "episodeId": "ep_b35c938b9b18",
+  "partNumber": 2,
+  "projectSlug": "hidden-privacy-traps-part-2",
+  "episodeTitle": "Incognito Mode Doesn't Hide You at All",
+  "centralTopic": "What private/incognito browsing actually deletes locally vs what your Wi-Fi owner, ISP, and websites still see",
+  "uniqueAngle": "The Tinted-Window Trick: incognito erases footprints inside your own room, while the curtains facing the street stay wide open",
+  "hook": "Think opening a private browser window makes you invisible online? It only hides you from one person—you!",
+  "mainTakeaway": "Incognito clears local history on your device only; websites, school or office Wi-Fi, and your internet provider still see your visits.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/hidden-privacy-traps-part-2",
+  "artifacts": {
+    "scriptPath": "videos/hidden-privacy-traps-part-2/script/script.md",
+    "storyboardPath": "videos/hidden-privacy-traps-part-2/storyboard/storyboard.md",
+    "retentionMapPath": "videos/hidden-privacy-traps-part-2/retention_map.md",
+    "researchRecords": [
+      "videos/hidden-privacy-traps-part-2/research/research_notes.md",
+      "videos/hidden-privacy-traps-part-2/research/verified_calculations.json",
+      "videos/hidden-privacy-traps-part-2/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/hidden-privacy-traps-part-2/research/verified_calculations.json",
+    "voiceoverPath": "videos/hidden-privacy-traps-part-2/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/hidden-privacy-traps-part-2/renders/hidden_privacy_traps_part_2_master.mp4",
+    "youtubeMetadataPath": "videos/hidden-privacy-traps-part-2/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "kGCclDE-_s8",
+    "url": "https://youtu.be/kGCclDE-_s8",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLJY8w6ajZ_TI"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T13:29:59.519Z",
+  "updatedAt": "2026-12-28T11:45:09.165Z",
+  "completedAt": "2026-12-26T14:34:03.085Z"
+}

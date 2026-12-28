@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_6461be570f4d",
+  "seriesSlug": "20-sec-business",
+  "seriesTitle": "20-Sec Business",
+  "episodeId": "ep_b990251705d8",
+  "partNumber": 3,
+  "projectSlug": "20-sec-business-part-3",
+  "episodeTitle": "Why Free Shipping Has a $35 Minimum",
+  "centralTopic": "Free-shipping threshold unit economics: shipping is never free—stores bake delivery cost into bigger cart minimums to turn a small low-margin order into a profitable bundle",
+  "uniqueAngle": "Fast 28-36s checkout-math explainer showing why people add a $15 extra item just to skip a $6 fee",
+  "hook": "You just spent fifteen extra dollars to avoid paying a six-dollar shipping fee.",
+  "mainTakeaway": "Free shipping minimums are smart cart-boosters—compare total cash spent, not the crossed-out fee.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/20-sec-business-part-3",
+  "artifacts": {
+    "scriptPath": "videos/20-sec-business-part-3/script/script.md",
+    "storyboardPath": "videos/20-sec-business-part-3/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/20-sec-business-part-3/research/research_notes.md",
+      "videos/20-sec-business-part-3/research/verified_calculations.json",
+      "videos/20-sec-business-part-3/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/20-sec-business-part-3/research/verified_calculations.json",
+    "voiceoverPath": "videos/20-sec-business-part-3/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/20-sec-business-part-3/renders/20_sec_business_part_3_master.mp4",
+    "youtubeMetadataPath": "videos/20-sec-business-part-3/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "oxDuRO-D8uE",
+    "url": "https://youtu.be/oxDuRO-D8uE",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLRmGj6Y2T21A"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-27T03:32:29.167Z",
+  "updatedAt": "2026-12-28T11:45:07.575Z",
+  "completedAt": "2026-12-27T04:06:03.698Z"
+}

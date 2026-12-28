@@ -1,0 +1,138 @@
+{
+  "slug": "mind-blowing-scale-part-3",
+  "channelKey": "spacethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-28T11:16:48.768Z",
+  "updatedAt": "2026-12-28T11:16:48.768Z",
+  "title": "How Many Earths Fit Inside the Sun?",
+  "recommendedTitle": "How Many Earths Fit Inside the Sun?",
+  "alternativeTitles": [
+    "The Silent Trap Behind Many Earths Fit Inside",
+    "How Many Earths Fit Inside Costs You 5x",
+    "Stop Guessing About Many Earths Fit Inside",
+    "Fix Many Earths Fit Inside in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "How Many Earths Fit Inside the Sun?",
+      "charCount": 35,
+      "thumbnailHook": "BRAIN GLITCH",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind Many Earths Fit Inside",
+      "charCount": 45,
+      "thumbnailHook": "QUIETLY DRAINING YOU",
+      "rationale": "Triggers US/UK loss aversion—viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How Many Earths Fit Inside Costs You 5x",
+      "charCount": 39,
+      "thumbnailHook": "5X MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About Many Earths Fit Inside",
+      "charCount": 42,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix Many Earths Fit Inside in 60 Seconds",
+      "charCount": 40,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "BRAIN GLITCH",
+  "engagementPrompt": "Quick question: What surprised you most about how this works—and what should we break down next?",
+  "description": "The Sun is about one hundred nine Earths wide—yet over one million Earths fit inside it.\n\nWhen size grows across width, height, and depth together, volume explodes by the cube—not a straight line.\n\n💬 Quick question: Did you guess over a million Earths before watching—and what scale puzzle should we test next?\n\nSERIES: Mind-Blowing Scale — Part 3\nPrevious Episode (Part 2): A Million vs A Billion Seconds Will Break You (https://youtu.be/Hy_ixWqCkPw)\nUp Next: Part 4 in the Mind-Blowing Scale series\n\nTIMESTAMPS:\n00:00 109 Wide vs 1M+ Inside\n00:12 Box of Marbles Proof\n00:25 10×10×10 = 1,000\n00:35 Width, Depth & Height\n00:39 1.3 Million Earths\n\nRESEARCH & DATA SOURCES:\n• NASA Planetary Fact Sheet — Sun & Earth Mean Diameters\n• Cubic Volume Ratio: (864,000 / 7,917.5)³ ≈ 1.3 million Earths\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#SpaceScale #Physics #ScienceShorts #SpaceThings",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "109 Wide vs 1M+ Inside",
+      "sec": 0
+    },
+    {
+      "time": "00:12",
+      "title": "Box of Marbles Proof",
+      "sec": 12
+    },
+    {
+      "time": "00:25",
+      "title": "10×10×10 = 1,000",
+      "sec": 25
+    },
+    {
+      "time": "00:35",
+      "title": "Width, Depth & Height",
+      "sec": 35
+    },
+    {
+      "time": "00:39",
+      "title": "1.3 Million Earths",
+      "sec": 39
+    }
+  ],
+  "tags": [
+    "earths inside the sun",
+    "how big is the sun",
+    "sun vs earth size",
+    "1.3 million earths",
+    "cubic volume scaling",
+    "space scale comparison",
+    "mind-blowing scale",
+    "science shorts",
+    "nasa facts"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#SpaceScale",
+    "#Physics",
+    "#ScienceShorts",
+    "#SpaceThings"
+  ],
+  "sources": [
+    "NASA Planetary Fact Sheet — Sun & Earth Mean Diameters",
+    "Cubic Volume Ratio: (864,000 / 7,917.5)³ ≈ 1.3 million Earths"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_fb54b9bb1941",
+    "seriesSlug": "mind-blowing-scale",
+    "seriesTitle": "Mind-Blowing Scale",
+    "episodeId": "ep_9d597dc71286",
+    "partNumber": 3,
+    "youtubePlaylistId": "PLXe9orqdh8qs"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 35,
+      "aboveFoldLength": 88,
+      "tagsCount": 7,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "topic": "10-for-1 Stock Split (Forward Split)",
+  "split_ratio": "10-for-1",
+  "pizza_example": {
+    "shares_before": "1",
+    "price_per_share_before": "$100.00",
+    "total_value_before": "$100.00",
+    "shares_after": "10",
+    "price_per_share_after": "$10.00",
+    "total_value_after": "$100.00",
+    "value_change": "$0.00",
+    "slice_fraction_before": "1/1",
+    "slice_fraction_after": "1/10"
+  },
+  "thousand_dollar_example": {
+    "shares_before": "1",
+    "price_per_share_before": "$1,000.00",
+    "total_value_before": "$1,000.00",
+    "shares_after": "10",
+    "price_per_share_after": "$100.00",
+    "total_value_after": "$1,000.00",
+    "value_change": "$0.00"
+  },
+  "company_invariance_example": {
+    "shares_before": "1000000",
+    "shares_after": "10000000",
+    "market_cap_before": "$100,000,000.00",
+    "market_cap_after": "$100,000,000.00",
+    "investor_ownership_pct_before": "0.000100",
+    "investor_ownership_pct_after": "0.000100"
+  },
+  "all_assertions_passed": true
+}

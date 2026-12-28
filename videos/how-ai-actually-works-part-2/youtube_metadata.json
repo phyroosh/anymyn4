@@ -1,0 +1,138 @@
+{
+  "slug": "how-ai-actually-works-part-2",
+  "channelKey": "techthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T14:42:25.244Z",
+  "updatedAt": "2026-12-26T14:42:25.244Z",
+  "title": "Why your feed knows you before you click",
+  "recommendedTitle": "Why your feed knows you before you click",
+  "alternativeTitles": [
+    "Likes don't train your feed. This does.",
+    "The 3-second trick your feed uses on you",
+    "Your phone is watching where your thumb pauses",
+    "Stop scrolling. Your feed is taking notes."
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why your feed knows you before you click",
+      "charCount": 40,
+      "thumbnailHook": "SILENT STOPWATCH",
+      "rationale": "Leverages pure curiosity by exposing a hidden tracking mechanism that creates an immediate psychological itch for US viewers."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Likes don't train your feed. This does.",
+      "charCount": 39,
+      "thumbnailHook": "FREEZE YOUR THUMB",
+      "rationale": "Challenging conventional beliefs about likes and follows forces viewers to stop scrolling to find out what actually controls their feed."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "The 3-second trick your feed uses on you",
+      "charCount": 40,
+      "thumbnailHook": "SECRET SCOREBOARD",
+      "rationale": "Using a precise temporal anchor (3 seconds) creates instant high-stakes relevance for casual Western scrollers."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "Your phone is watching where your thumb pauses",
+      "charCount": 46,
+      "thumbnailHook": "STUCK EYES",
+      "rationale": "Taps into slight surveillance unease, compelling users to instantly verify if their own viewing habits match the claim."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Stop scrolling. Your feed is taking notes.",
+      "charCount": 42,
+      "thumbnailHook": "HIDDEN TIMER",
+      "rationale": "Commands immediate attention by breaking the scrolling trance with an urgent behavioral revelation."
+    }
+  ],
+  "thumbnailHook": "SILENT STOPWATCH",
+  "engagementPrompt": "What was the last weird video your feed suddenly flooded you with after a tiny pause?",
+  "description": "Ever pause on a weird video without liking it—and suddenly your whole feed is full of it? Discover how recommendation AI tracks dwell time and loops.\n\nExplore how recommendation AI engines use dwell time, pause detection, and video loops rather than simple likes to curate your social media feed.\n\n💬 What was the last weird video your feed suddenly flooded you with after a tiny pause?\n\nSERIES: How AI Actually Works — Part 2\nPrevious Episode (Part 1): AI Doesn't Think—It Plays This Word Game (https://youtu.be/M3H8YiEdAvg)\nUp Next: Part 3 in the How AI Actually Works series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• half a second\n• three seconds\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only and does not constitute professional security or legal advice.\n\n#Tech #Algorithm #ArtificialIntelligence #Psychology",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "how recommendation ai works",
+    "social media algorithm secrets",
+    "why your feed knows you",
+    "dwell time tracking",
+    "tiktok algorithm explained",
+    "youtube recommendation system",
+    "how feeds track attention",
+    "hidden algorithm signals",
+    "stopwatch feed trick",
+    "social media psychology",
+    "your feed knows you before",
+    "how ai actually works",
+    "tech explained",
+    "digital privacy"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#Tech",
+    "#Algorithm",
+    "#ArtificialIntelligence",
+    "#Psychology"
+  ],
+  "sources": [
+    "half a second",
+    "three seconds"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only and does not constitute professional security or legal advice.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_64b4274f5024",
+    "seriesSlug": "how-ai-actually-works",
+    "seriesTitle": "How AI Actually Works",
+    "episodeId": "ep_b540372e10e0",
+    "partNumber": 2,
+    "youtubePlaylistId": "PLAjzJm5ZtxnM"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 40,
+      "aboveFoldLength": 149,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

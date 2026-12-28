@@ -1,0 +1,31 @@
+{
+  "projectSlug": "money-management-part-25",
+  "channelKey": "anymyn-finance",
+  "voicePreset": "koda_finance",
+  "provider": "gemini-tts",
+  "modelId": "gemini-3.8-flash-tts",
+  "apiKeySlot": "GEMINI_API_KEY_3",
+  "voiceId": "en-us-koda",
+  "voiceName": "Koda \u2014 Direct and helpful, Medium-low pitch",
+  "style": "Speak in a warm, grounded, and conversational style\u2014like a sharp creator talking directly to the viewer, not a slow TV commercial. Keep a brisk, tight, continuous pace with almost zero pause between sentences. Roll straight through periods and commas to keep the energy high and snappy for a short-form video.",
+  "temperature": null,
+  "languageCode": "en-US",
+  "mimeType": "audio/wav",
+  "chunkCount": 1,
+  "scriptSource": "videos/money-management-part-25/voiceover/elevenlabs_script.txt",
+  "scriptFingerprint": "97944a91218dd8d13a26a45b48b70fcf9d81ba332cb479e49b0ad32df14bf422",
+  "characterCount": 771,
+  "wordCount": 146,
+  "duration": 42.66,
+  "durationSec": 42.66,
+  "audioFormat": "mp3_44100_192",
+  "qc": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 42.66,
+    "sizeBytes": 1025715
+  },
+  "status": "ready",
+  "generatedAt": "2026-12-27T03:37:50.641354+00:00"
+}

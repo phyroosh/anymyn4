@@ -1,0 +1,139 @@
+{
+  "slug": "quiet-power-part-2",
+  "channelKey": "lifethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T14:20:18.143Z",
+  "updatedAt": "2026-12-26T14:20:18.143Z",
+  "title": "The Two-Word Swap That Changes Respect",
+  "recommendedTitle": "The Two-Word Swap That Changes Respect",
+  "alternativeTitles": [
+    "Stop Saying Sorry Immediately",
+    "Why You Must Stop Saying Sorry Today",
+    "Swap 'Sorry' For This One Word",
+    "You Are Destroying Trust With One Word"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Saying Sorry Immediately",
+      "charCount": 29,
+      "thumbnailHook": "TRADE GUILT NOW",
+      "rationale": "Leverages a direct behavioral command to immediately disrupt habitual over-apologizing in professional environments."
+    },
+    {
+      "angle": "Curiosity Gap",
+      "title": "The Two-Word Swap That Changes Respect",
+      "charCount": 38,
+      "thumbnailHook": "STOP SAYING SORRY",
+      "rationale": "Creates an irresistible curiosity gap about a simple linguistic hack that replaces guilt with confidence."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Why You Must Stop Saying Sorry Today",
+      "charCount": 36,
+      "thumbnailHook": "FIX YOUR HABIT",
+      "rationale": "Creates urgency by framing conversational over-apologizing as a hidden threat to personal authority."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "Swap 'Sorry' For This One Word",
+      "charCount": 30,
+      "thumbnailHook": "INSTANT RESPECT TRICK",
+      "rationale": "Appeals to the Western desire for actionable micro-habits that yield immediate social improvements."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "You Are Destroying Trust With One Word",
+      "charCount": 38,
+      "thumbnailHook": "THE SORRY TRAP",
+      "rationale": "Capitalizes on loss aversion by highlighting how innocent apologies unintentionally project weakness."
+    }
+  ],
+  "thumbnailHook": "STOP SAYING SORRY",
+  "engagementPrompt": "What is the hardest reflex apology for you to break during your workday?",
+  "description": "Stop letting a tiny reflex undermine your authority in every conversation. Swap guilt for gratitude and command instant respect effortlessly.\n\nMaster quiet power communication tactics by replacing automatic apologies with confident phrasing to build instant social worth.\n\n💬 What is the hardest reflex apology for you to break during your workday?\n\nSERIES: Quiet Power — Part 2\nPrevious Episode (Part 1): The 3-Second Pause That Wins Hard Talks (https://youtu.be/QNoeyhdWqew)\nUp Next: Part 3 in the Quiet Power series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Schumann, K., & Ross, M. (2010).\n• Brooks, A. W., Dai, H., & Schweitzer, M. E. (2014).\n• Grant, A. M., & Gino, F. (2010).\n\nDISCLAIMER:\nThis video is for educational and personal development purposes only and does not replace professional psychological or medical advice.\n\n#CommunicationSkills #SelfImprovement #QuietPower #Confidence",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "stop saying sorry",
+    "confident communication",
+    "social skills tips",
+    "quiet power",
+    "body language hacks",
+    "personal growth",
+    "overcoming people pleasing",
+    "assertive communication",
+    "psychology tricks",
+    "improve social skills",
+    "mindset shift",
+    "self improvement",
+    "stop saying sorry when it",
+    "habits"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#CommunicationSkills",
+    "#SelfImprovement",
+    "#QuietPower",
+    "#Confidence"
+  ],
+  "sources": [
+    "Schumann, K., & Ross, M. (2010).",
+    "Brooks, A. W., Dai, H., & Schweitzer, M. E. (2014).",
+    "Grant, A. M., & Gino, F. (2010)."
+  ],
+  "disclaimer": "This video is for educational and personal development purposes only and does not replace professional psychological or medical advice.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_92d753529c11",
+    "seriesSlug": "quiet-power",
+    "seriesTitle": "Quiet Power",
+    "episodeId": "ep_ab5510fd5a0a",
+    "partNumber": 2,
+    "youtubePlaylistId": null
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 38,
+      "aboveFoldLength": 141,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

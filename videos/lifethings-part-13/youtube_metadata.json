@@ -1,0 +1,136 @@
+{
+  "slug": "lifethings-part-13",
+  "channelKey": "lifethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T13:30:50.173Z",
+  "updatedAt": "2026-12-26T13:30:50.173Z",
+  "title": "Why Second Place Hurts Way More Than Third",
+  "recommendedTitle": "Why Second Place Hurts Way More Than Third",
+  "alternativeTitles": [
+    "The Brutal Brain Trap Ruining Your Wins",
+    "Why Winning Silver Always Feels Like Losing",
+    "Why Being Almost First Hurts Most",
+    "The Silent Trap Behind Being Almost First Hurts"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Why Second Place Hurts Way More Than Third",
+      "charCount": 42,
+      "thumbnailHook": "SILVER FEELS WORSE",
+      "rationale": "Leverages a surprising counterintuitive truth that immediately grabs attention in the feed."
+    },
+    {
+      "angle": "Curiosity Gap",
+      "title": "The Brutal Brain Trap Ruining Your Wins",
+      "charCount": 39,
+      "thumbnailHook": "THE PODIUM TRAP",
+      "rationale": "Creates a strong information gap that compels the user to watch to understand the trap."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "Why Winning Silver Always Feels Like Losing",
+      "charCount": 43,
+      "thumbnailHook": "ALMOST FIRST",
+      "rationale": "Appeals directly to the human tendency to focus on what was narrowly missed."
+    },
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Being Almost First Hurts Most",
+      "charCount": 33,
+      "thumbnailHook": "BRAIN GLITCH",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind Being Almost First Hurts",
+      "charCount": 47,
+      "thumbnailHook": "QUIETLY DRAINING YOU",
+      "rationale": "Triggers US/UK loss aversion—viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    }
+  ],
+  "thumbnailHook": "SILVER FEELS WORSE",
+  "engagementPrompt": "What is something you missed out on by just a single point?",
+  "description": "Discover the hidden psychological trap that makes finishing second feel much worse than finishing third, and how your brain tricks your happiness.\n\nExplore the science of counterfactual thinking and why upward comparisons ruin your satisfaction while downward comparisons unlock gratitude.\n\n💬 What is something you missed out on by just a single point?\n\nSERIES: The Hidden Rules of How Life Actually Works — Part 13\nPrevious Episode (Part 12): Why Songs You Hate Become Your Favorite (https://youtu.be/TZ8Wm2lvyv4)\nUp Next: Part 14 in the The Hidden Rules of How Life Actually Works series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Medvec, V. H., Madey, S. F., & Gilovich, T. (1995).\n\nDISCLAIMER:\nThis video is for educational and personal development purposes only and does not replace professional psychological or medical advice.\n\n#psychology #mindset #selfimprovement",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "counterfactual thinking",
+    "silver vs bronze effect",
+    "psychology of happiness",
+    "why second place hurts",
+    "mindset shift techniques",
+    "cognitive biases explained",
+    "overcoming negativity bias",
+    "mental toughness habits",
+    "psychology tricks",
+    "how your brain works",
+    "being almost first hurts most",
+    "self improvement",
+    "habits",
+    "psychology"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#psychology",
+    "#mindset",
+    "#selfimprovement"
+  ],
+  "sources": [
+    "Medvec, V. H., Madey, S. F., & Gilovich, T. (1995)."
+  ],
+  "disclaimer": "This video is for educational and personal development purposes only and does not replace professional psychological or medical advice.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_951b2db673fb",
+    "seriesSlug": "the-hidden-rules-of-how-life-actually-works",
+    "seriesTitle": "The Hidden Rules of How Life Actually Works",
+    "episodeId": "ep_4753af696583",
+    "partNumber": 13,
+    "youtubePlaylistId": null
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 42,
+      "aboveFoldLength": 146,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

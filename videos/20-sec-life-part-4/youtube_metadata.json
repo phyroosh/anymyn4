@@ -1,0 +1,137 @@
+{
+  "slug": "20-sec-life-part-4",
+  "channelKey": "lifethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T14:25:49.562Z",
+  "updatedAt": "2026-12-26T14:25:49.562Z",
+  "title": "Make anyone trust you in 10 seconds",
+  "recommendedTitle": "Make anyone trust you in 10 seconds",
+  "alternativeTitles": [
+    "Why you look creepy when trying to fit in",
+    "The 30% rule to read and match anyone",
+    "Use this invisible trick to build instant calm",
+    "Avoid this body language mistake today"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Make anyone trust you in 10 seconds",
+      "charCount": 35,
+      "thumbnailHook": "THE INVISIBLE TWIN",
+      "rationale": "Leverages a rapid behavioral psychological hook that appeals directly to western social anxiety and charisma improvement trends."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Why you look creepy when trying to fit in",
+      "charCount": 41,
+      "thumbnailHook": "STOP COPYING PEOPLE",
+      "rationale": "Uses a strong contrarian warning to shatter common advice, driving high curiosity and instant viewer retention."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "The 30% rule to read and match anyone",
+      "charCount": 37,
+      "thumbnailHook": "INSTANT RAPPORT HACK",
+      "rationale": "Provides a specific tactical percentage heuristic that sparks high click-through rates among self-improvement audiences."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Use this invisible trick to build instant calm",
+      "charCount": 46,
+      "thumbnailHook": "STEALTH BODY LANGUAGE",
+      "rationale": "Frames everyday nonverbal communication as a powerful, hidden skill upgrade for social situations."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "Avoid this body language mistake today",
+      "charCount": 38,
+      "thumbnailHook": "CREEPY OR CHARISMATIC",
+      "rationale": "Taps into fear of social awkwardness by warning against overt mimicry while promising the correct subtle alternative."
+    }
+  ],
+  "thumbnailHook": "THE INVISIBLE TWIN",
+  "engagementPrompt": "What is the hardest social situation for you to read people in?",
+  "description": "Discover the hidden body language psychology of the chameleon effect and learn how subtle posture mirroring builds instant trust without looking creepy.\n\nMaster everyday social psychology and nonverbal communication hacks to build effortless rapport, improve conversation flow, and project confidence.\n\n💬 What is the hardest social situation for you to read people in?\n\nSERIES: 20-Sec Life — Part 4\nPrevious Episode (Part 3): The Trick That Gets You a Yes 3x More (https://youtu.be/256F6y7U99U)\nUp Next: Part 5 in the 20-Sec Life series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Journal\n\nDISCLAIMER:\nThis video is for educational and personal development purposes only and does not replace professional psychological or medical advice.\n\n#Psychology #BodyLanguage #SocialSkills #SelfImprovement",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "body language hacks",
+    "social psychology tricks",
+    "how to build rapport",
+    "improve social skills",
+    "chameleon effect",
+    "nonverbal communication",
+    "subtle mirroring",
+    "read people instantly",
+    "charisma tips",
+    "conversation confidence",
+    "psychology of trust",
+    "mirroring people works in 10",
+    "20-sec life",
+    "self improvement"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#Psychology",
+    "#BodyLanguage",
+    "#SocialSkills",
+    "#SelfImprovement"
+  ],
+  "sources": [
+    "Journal"
+  ],
+  "disclaimer": "This video is for educational and personal development purposes only and does not replace professional psychological or medical advice.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_cc16a5192724",
+    "seriesSlug": "20-sec-life",
+    "seriesTitle": "20-Sec Life",
+    "episodeId": "ep_d58ebf7df216",
+    "partNumber": 4,
+    "youtubePlaylistId": null
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 35,
+      "aboveFoldLength": 152,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

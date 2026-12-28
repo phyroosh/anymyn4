@@ -1,0 +1,131 @@
+{
+  "slug": "learn-money-part-9",
+  "channelKey": "anymyn-finance",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-27T03:41:53.022Z",
+  "updatedAt": "2026-12-27T03:41:53.022Z",
+  "title": "Why $1 Buys More Tickets in Some Countries",
+  "recommendedTitle": "Why $1 Buys More Tickets in Some Countries",
+  "alternativeTitles": [
+    "The Silent Trap Behind $1 Buys More Tickets",
+    "How $1 Buys More Tickets Costs You $10,000",
+    "Stop Guessing About $1 Buys More Tickets",
+    "Fix $1 Buys More Tickets in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why $1 Buys More Tickets in Some Countries",
+      "charCount": 42,
+      "thumbnailHook": "HIDDEN MONEY LEAK",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind $1 Buys More Tickets",
+      "charCount": 43,
+      "thumbnailHook": "COSTS YOU THOUSANDS",
+      "rationale": "Triggers US/UK loss aversion\u2014viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How $1 Buys More Tickets Costs You $10,000",
+      "charCount": 42,
+      "thumbnailHook": "$10,000 MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About $1 Buys More Tickets",
+      "charCount": 40,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix $1 Buys More Tickets in 60 Seconds",
+      "charCount": 38,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "HIDDEN MONEY LEAK",
+  "engagementPrompt": "Quick question: What's one money rule you wish someone explained to you before your very first paycheck?",
+  "description": "One US dollar can buy a hundred tickets in one country and zero point eight in another\u2014here is why.\n\nExchange rates are just ticket-swap prices driven by demand, not a scoreboard for who is richer.\n\n\ud83d\udcac Quick question: What's one money rule you wish someone explained to you before your very first paycheck?\n\nSERIES: Learn Money Like a Baby \u2014 Part 9\nPrevious Episode (Part 8): Why $1 Buys Half as Much Today (https://youtu.be/oAGaaVBE83g)\nUp Next: Part 10 in the Learn Money Like a Baby series\n\nTIMESTAMPS:\n00:00 100 Tickets vs 0.8 Coin\n00:10 The Carnival Ticket Booth\n00:20 The Same Soda Test\n00:31 Why Swap Prices Move Daily\n\nRESEARCH & DATA SOURCES:\n\u2022 Official Economic and Financial Data Archives\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.\n\n#PersonalFinance #MoneyManagement #FinancialLiteracy #ANYMYN",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "100 Tickets vs 0.8 Coin",
+      "sec": 0
+    },
+    {
+      "time": "00:10",
+      "title": "The Carnival Ticket Booth",
+      "sec": 10
+    },
+    {
+      "time": "00:20",
+      "title": "The Same Soda Test",
+      "sec": 20
+    },
+    {
+      "time": "00:31",
+      "title": "Why Swap Prices Move Daily",
+      "sec": 31
+    }
+  ],
+  "tags": [
+    "currency exchange rates",
+    "exchange rates explained",
+    "why currency values differ",
+    "forex basics",
+    "eli10 finance",
+    "personal finance",
+    "financial literacy",
+    "money management"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#PersonalFinance",
+    "#MoneyManagement",
+    "#FinancialLiteracy",
+    "#ANYMYN"
+  ],
+  "sources": [
+    "Official Economic and Financial Data Archives"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_d9c14b45546d",
+    "seriesSlug": "learn-money-like-a-baby",
+    "seriesTitle": "Learn Money Like a Baby",
+    "episodeId": "ep_fd374e28aff8",
+    "partNumber": 9,
+    "youtubePlaylistId": "PLFs56zZTGMT0"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 42,
+      "aboveFoldLength": 99,
+      "tagsCount": 5,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "brand-pricing-tricks-part-3",
+  "channelKey": "businessthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-27T03:58:12.749Z",
+  "updatedAt": "2026-12-27T03:58:12.749Z",
+  "title": "Why $9.99 Always Looks Cheaper Than $10",
+  "recommendedTitle": "Why $9.99 Always Looks Cheaper Than $10",
+  "alternativeTitles": [
+    "The Silent Trap Behind $9.99 Always Looks Cheaper",
+    "How $9.99 Always Looks Cheaper Costs You 5x",
+    "Stop Guessing About $9.99 Always Looks Cheaper",
+    "Fix $9.99 Always Looks Cheaper in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why $9.99 Always Looks Cheaper Than $10",
+      "charCount": 39,
+      "thumbnailHook": "1\u00a2 ILLUSION",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind $9.99 Always Looks Cheaper",
+      "charCount": 49,
+      "thumbnailHook": "QUIETLY DRAINING YOU",
+      "rationale": "Triggers US/UK loss aversion\u2014viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How $9.99 Always Looks Cheaper Costs You 5x",
+      "charCount": 43,
+      "thumbnailHook": "5X MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About $9.99 Always Looks Cheaper",
+      "charCount": 46,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix $9.99 Always Looks Cheaper in 60 Seconds",
+      "charCount": 44,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "1\u00a2 ILLUSION",
+  "engagementPrompt": "Quick question: What surprised you most about how this works\u2014and what should we break down next?",
+  "description": "Shaving off a single penny can make your brain think a price dropped a whole dollar.\n\nRound every ninety-nine-cent tag up to the next dollar before deciding if it is actually worth buying.\n\n\ud83d\udcac Quick question: What surprised you most about how this works\u2014and what should we break down next?\n\nSERIES: Brand Pricing Tricks \u2014 Part 3\nPrevious Episode (Part 2): Why Movie Popcorn Costs 10x More Than Corn (https://youtu.be/4Ch63simqPk)\nUp Next: Part 4 in the Brand Pricing Tricks series\n\nTIMESTAMPS:\n00:00 The One-Penny Trick\n00:10 Why Eyes Read Left to Right\n00:25 The Candy Bar Test\n00:39 Round Up Every Tag\n\nRESEARCH & DATA SOURCES:\n\u2022 Thomas, M., & Morwitz, V. (2005). Penny Wise and Pound Foolish: The Left-Digit Effect in Price Cognition. Journal of Consumer Research.\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#BusinessModels #BrandSecrets #Economics #BusinessThings",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The One-Penny Trick",
+      "sec": 0
+    },
+    {
+      "time": "00:10",
+      "title": "Why Eyes Read Left to Right",
+      "sec": 10
+    },
+    {
+      "time": "00:25",
+      "title": "The Candy Bar Test",
+      "sec": 25
+    },
+    {
+      "time": "00:39",
+      "title": "Round Up Every Tag",
+      "sec": 39
+    }
+  ],
+  "tags": [
+    "why prices end in 99",
+    "charm pricing",
+    "left digit effect",
+    "brand pricing tricks",
+    "retail psychology",
+    "consumer psychology usa",
+    "how stores trick you",
+    "pricing strategy",
+    "business shorts"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#BusinessModels",
+    "#BrandSecrets",
+    "#Economics",
+    "#BusinessThings"
+  ],
+  "sources": [
+    "Thomas, M., & Morwitz, V. (2005). Penny Wise and Pound Foolish: The Left-Digit Effect in Price Cognition. Journal of Consumer Research."
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_8e9b221da50b",
+    "seriesSlug": "brand-pricing-tricks",
+    "seriesTitle": "Brand Pricing Tricks",
+    "episodeId": "ep_c9331a931498",
+    "partNumber": 3,
+    "youtubePlaylistId": "PLNYd5nOqhEvw"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 39,
+      "aboveFoldLength": 84,
+      "tagsCount": 7,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

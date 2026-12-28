@@ -1,0 +1,24 @@
+{
+  "episode": "20-sec-tech-part-3",
+  "title": "Why 5 Bars of Wi-Fi Still Loads Nothing",
+  "rssi_comparison": {
+    "full_bars_dbm": -42,
+    "weak_bars_dbm": -78,
+    "power_ratio_x": 3981,
+    "note": "Wi-Fi bars only measure radio signal loudness between your phone and the router."
+  },
+  "congestion_model": {
+    "local_wifi_link_mbps": 1200.0,
+    "shared_isp_uplink_mbps": 50.0,
+    "devices_sharing": 25,
+    "per_device_mbps": 2.0,
+    "page_size_mb": 2.5,
+    "page_size_megabits": 20.0,
+    "load_time_alone_sec": 0.4,
+    "load_time_shared_sec": 10.0,
+    "slowdown_factor": 25.0,
+    "stalled_uplink_mbps": 0.5,
+    "load_time_stalled_sec": 40.0
+  },
+  "key_fact": "A router with its internet cable unplugged still shows full Wi-Fi bars."
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "what-if-physics-part-3",
+  "channelKey": "spacethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-28T11:16:48.631Z",
+  "updatedAt": "2026-12-28T11:16:48.631Z",
+  "title": "Why Space Is Silent Even in Giant Explosions",
+  "recommendedTitle": "Why Space Is Silent Even in Giant Explosions",
+  "alternativeTitles": [
+    "The Silent Trap Behind Space Is Silent Even",
+    "How Space Is Silent Even Costs You 5x",
+    "Stop Guessing About Space Is Silent Even",
+    "Fix Space Is Silent Even in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Space Is Silent Even in Giant Explosions",
+      "charCount": 44,
+      "thumbnailHook": "BRAIN GLITCH",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind Space Is Silent Even",
+      "charCount": 43,
+      "thumbnailHook": "QUIETLY DRAINING YOU",
+      "rationale": "Triggers US/UK loss aversion—viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How Space Is Silent Even Costs You 5x",
+      "charCount": 37,
+      "thumbnailHook": "5X MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About Space Is Silent Even",
+      "charCount": 40,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix Space Is Silent Even in 60 Seconds",
+      "charCount": 38,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "BRAIN GLITCH",
+  "engagementPrompt": "Quick question: What surprised you most about how this works—and what should we break down next?",
+  "description": "Even a giant star exploding right beside you in space would sound like total silence.\n\nNo air means no sound dominoes—space movies add booms only because total silence feels eerie.\n\n💬 Quick question: Which sci-fi movie boom fooled you the hardest—and what physics myth should we bust next?\n\nSERIES: What If Physics — Part 3\nPrevious Episode (Part 2): What If You Fell Straight Through Earth? (https://youtu.be/IcpaLT4c1tk)\nUp Next: Part 4 in the What If Physics series\n\nTIMESTAMPS:\n00:00 Silent Star Explosion\n00:06 Movie Booms vs Reality\n00:18 The Domino Analogy\n00:28 767 MPH in Earth Air\n00:35 Why Space Has Zero Sound\n\nRESEARCH & DATA SOURCES:\n• NASA — Acoustics & Interplanetary Medium Density\n• NIST — Speed of Sound in Sea-Level Air (~767 mph)\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#SpaceScale #Physics #ScienceShorts #SpaceThings",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "Silent Star Explosion",
+      "sec": 0
+    },
+    {
+      "time": "00:06",
+      "title": "Movie Booms vs Reality",
+      "sec": 6
+    },
+    {
+      "time": "00:18",
+      "title": "The Domino Analogy",
+      "sec": 18
+    },
+    {
+      "time": "00:28",
+      "title": "767 MPH in Earth Air",
+      "sec": 28
+    },
+    {
+      "time": "00:35",
+      "title": "Why Space Has Zero Sound",
+      "sec": 35
+    }
+  ],
+  "tags": [
+    "why space is silent",
+    "sound in space",
+    "no sound in vacuum",
+    "space explosions sound",
+    "speed of sound mph",
+    "physics explained",
+    "what if physics",
+    "science shorts",
+    "space facts"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#SpaceScale",
+    "#Physics",
+    "#ScienceShorts",
+    "#SpaceThings"
+  ],
+  "sources": [
+    "NASA — Acoustics & Interplanetary Medium Density",
+    "NIST — Speed of Sound in Sea-Level Air (~767 mph)"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_bf3b77798c57",
+    "seriesSlug": "what-if-physics",
+    "seriesTitle": "What If Physics",
+    "episodeId": "ep_7d20acf1f7d9",
+    "partNumber": 3,
+    "youtubePlaylistId": "PLT3ZhG1YIzws"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 44,
+      "aboveFoldLength": 85,
+      "tagsCount": 7,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

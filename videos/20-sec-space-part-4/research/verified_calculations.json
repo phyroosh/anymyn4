@@ -1,0 +1,12 @@
+{
+  "neutron_star_mass_solar": 1.4,
+  "neutron_star_mass_kg": 2.783858e+30,
+  "teaspoon_ml": 4.92892,
+  "teaspoon_us_tons_at_10km_radius": 3.61,
+  "teaspoon_us_tons_at_12km_radius": 2.09,
+  "teaspoon_us_tons_at_14km_radius": 1.32,
+  "unit": "billion US tons",
+  "cars_equivalent_at_2_tons_per_car": 500000000,
+  "display_claim": "roughly a billion tons (1.2B\u20133.6B tons depending on radius)",
+  "math_checked": true
+}

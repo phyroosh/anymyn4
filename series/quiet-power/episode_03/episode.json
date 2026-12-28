@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_92d753529c11",
+  "seriesSlug": "quiet-power",
+  "seriesTitle": "Quiet Power",
+  "episodeId": "ep_2a8ccbc9018c",
+  "partNumber": 3,
+  "projectSlug": "quiet-power-part-3",
+  "episodeTitle": "Repeat Their Last 3 Words to Get Truth",
+  "centralTopic": "Verbal keyword mirroring (echoing the last two or three words as a calm gentle question, distinct from posture mirroring) to help people feel heard and share the real story naturally",
+  "uniqueAngle": "Practical calm communication tool using three echoed words instead of pushing with interrogation questions",
+  "hook": "Want someone to tell you the whole truth? Just repeat their last three words softly.",
+  "mainTakeaway": "A calm three-word echo makes people feel heard and invites them to open up without any pressure.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/quiet-power-part-3",
+  "artifacts": {
+    "scriptPath": "videos/quiet-power-part-3/script/script.md",
+    "storyboardPath": "videos/quiet-power-part-3/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/quiet-power-part-3/research/research_notes.md",
+      "videos/quiet-power-part-3/research/verified_calculations.json",
+      "videos/quiet-power-part-3/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/quiet-power-part-3/research/verified_calculations.json",
+    "voiceoverPath": "videos/quiet-power-part-3/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/quiet-power-part-3/renders/quiet_power_part_3_master.mp4",
+    "youtubeMetadataPath": "videos/quiet-power-part-3/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "4SnrtE5EJ0g",
+    "url": "https://youtu.be/4SnrtE5EJ0g",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-27T03:32:29.128Z",
+  "updatedAt": "2026-12-28T11:45:05.749Z",
+  "completedAt": "2026-12-27T03:47:25.792Z"
+}

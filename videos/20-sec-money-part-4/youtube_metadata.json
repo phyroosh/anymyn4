@@ -1,0 +1,131 @@
+{
+  "slug": "20-sec-money-part-4",
+  "channelKey": "anymyn-finance",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-27T03:37:58.423Z",
+  "updatedAt": "2026-12-27T03:37:58.423Z",
+  "title": "Why Dividends Drop the Stock Price",
+  "recommendedTitle": "Why Dividends Drop the Stock Price",
+  "alternativeTitles": [
+    "The Silent Trap Behind Dividends Drop the Stock",
+    "How Dividends Drop the Stock Costs You $2",
+    "Stop Guessing About Dividends Drop the Stock",
+    "Fix Dividends Drop the Stock in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Dividends Drop the Stock Price",
+      "charCount": 34,
+      "thumbnailHook": "HIDDEN MONEY LEAK",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind Dividends Drop the Stock",
+      "charCount": 47,
+      "thumbnailHook": "COSTS YOU THOUSANDS",
+      "rationale": "Triggers US/UK loss aversion\u2014viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How Dividends Drop the Stock Costs You $2",
+      "charCount": 41,
+      "thumbnailHook": "$2 MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About Dividends Drop the Stock",
+      "charCount": 44,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix Dividends Drop the Stock in 60 Seconds",
+      "charCount": 42,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "HIDDEN MONEY LEAK",
+  "engagementPrompt": "Quick question: What's one money rule you wish someone explained to you before your very first paycheck?",
+  "description": "When a company pays you a two-dollar dividend, its stock price drops by two dollars.\n\nA dividend transfers cash from the company vault to your pocket\u2014it never spawns free money out of thin air.\n\n\ud83d\udcac Quick question: What's one money rule you wish someone explained to you before your very first paycheck?\n\nSERIES: 20-Sec Money \u2014 Part 4\nPrevious Episode (Part 3): Why a Stock Split Won't Make You Richer (https://youtu.be/9iizRFqgDAg)\nUp Next: Part 5 in the 20-Sec Money series\n\nTIMESTAMPS:\n00:00 The $2 Dividend Paradox\n00:07 Inside the Company Vault\n00:13 Share Drops $100 to $98\n00:20 Left Pocket to Right Pocket\n\nRESEARCH & DATA SOURCES:\n\u2022 Official Economic and Financial Data Archives\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.\n\n#PersonalFinance #MoneyManagement #FinancialLiteracy #ANYMYN",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The $2 Dividend Paradox",
+      "sec": 0
+    },
+    {
+      "time": "00:07",
+      "title": "Inside the Company Vault",
+      "sec": 7
+    },
+    {
+      "time": "00:13",
+      "title": "Share Drops $100 to $98",
+      "sec": 13
+    },
+    {
+      "time": "00:20",
+      "title": "Left Pocket to Right Pocket",
+      "sec": 20
+    }
+  ],
+  "tags": [
+    "why dividends drop stock price",
+    "ex dividend date",
+    "dividend investing",
+    "stock market basics",
+    "personal finance",
+    "financial literacy",
+    "money management",
+    "investing for beginners"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#PersonalFinance",
+    "#MoneyManagement",
+    "#FinancialLiteracy",
+    "#ANYMYN"
+  ],
+  "sources": [
+    "Official Economic and Financial Data Archives"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_82ca5aeaf0e0",
+    "seriesSlug": "20-sec-money",
+    "seriesTitle": "20-Sec Money",
+    "episodeId": "ep_776c3e556847",
+    "partNumber": 4,
+    "youtubePlaylistId": null
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 34,
+      "aboveFoldLength": 84,
+      "tagsCount": 5,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

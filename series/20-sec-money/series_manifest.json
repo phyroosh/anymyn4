@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 2,
-  "latestCompletedPart": 2,
-  "nextPartNumber": 3,
+  "producedCount": 5,
+  "latestCompletedPart": 5,
+  "nextPartNumber": 6,
   "youtubePlaylistId": null,
   "visualIdentityNotes": "Unified 3-luminance ANYMYN studio (Dark #080808 / Light #EBEBEB / Emerald #085B3A), ultra-fast kinetic typography, crisp single metaphor",
   "narrativeIdentityNotes": "Snappy 20-35s hook-to-payoff ELI10 money punchline — zero fluff, zero intros, immediate curiosity gap",
   "educationalRoadmap": [],
   "createdAt": "2026-12-26T05:23:36.109Z",
-  "updatedAt": "2026-12-26T07:21:59.380Z",
+  "updatedAt": "2026-12-28T12:28:09.718Z",
   "episodes": [
     {
       "episodeId": "ep_yt_i7euq3ih9l0",
@@ -62,7 +62,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-23T18:30:21Z",
-      "updatedAt": "2026-12-26T07:21:59.245Z",
+      "updatedAt": "2026-12-28T11:45:11.156Z",
       "completedAt": "2026-12-23T18:30:21Z"
     },
     {
@@ -107,8 +107,143 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T05:23:47.792Z",
-      "updatedAt": "2026-12-26T07:21:59.380Z",
+      "updatedAt": "2026-12-28T11:45:11.301Z",
       "completedAt": "2026-12-26T05:33:41.726Z"
+    },
+    {
+      "episodeId": "ep_a18511e60995",
+      "seriesId": "ser_82ca5aeaf0e0",
+      "partNumber": 3,
+      "projectSlug": "20-sec-money-part-3",
+      "episodeTitle": "Why a Stock Split Won't Make You Richer",
+      "centralTopic": "Fast market mechanic: how stock splits (like 10-for-1) change share count and price without changing total company or portfolio value",
+      "uniqueAngle": "The Same-Pizza Trick: slicing a one-hundred-dollar pizza into ten slices gives you more pieces, never more cheese",
+      "hook": "You wake up with ten times more shares in a famous company—did you just get ten times richer overnight?",
+      "mainTakeaway": "A stock split divides the price and multiplies the shares equally, so total value stays exactly the same.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/20-sec-money-part-3",
+      "artifacts": {
+        "scriptPath": "videos/20-sec-money-part-3/script/script.md",
+        "storyboardPath": "videos/20-sec-money-part-3/storyboard/storyboard.md",
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/20-sec-money-part-3/research/research_notes.md",
+          "videos/20-sec-money-part-3/research/verified_calculations.json",
+          "videos/20-sec-money-part-3/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/20-sec-money-part-3/research/verified_calculations.json",
+        "voiceoverPath": "videos/20-sec-money-part-3/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/20-sec-money-part-3/renders/20_sec_money_part_3_master.mp4",
+        "youtubeMetadataPath": "videos/20-sec-money-part-3/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "9iizRFqgDAg",
+        "url": "https://youtu.be/9iizRFqgDAg",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-26T12:33:38.268Z",
+      "updatedAt": "2026-12-28T11:45:11.440Z",
+      "completedAt": "2026-12-26T13:25:35.915Z"
+    },
+    {
+      "episodeId": "ep_776c3e556847",
+      "seriesId": "ser_82ca5aeaf0e0",
+      "partNumber": 4,
+      "projectSlug": "20-sec-money-part-4",
+      "episodeTitle": "Why Dividends Drop the Stock Price",
+      "centralTopic": "Ex-dividend date mechanics: paying a $2 dividend on a $100 share drops the share price to ~$98 at the open because cash left the company vault to enter your pocket (no free magic money)",
+      "uniqueAngle": "Fast 20-35s wallet mechanic showing why dividends move money between pockets rather than spawning free wealth",
+      "hook": "When a company pays you a two-dollar dividend, its stock price drops by two dollars.",
+      "mainTakeaway": "A dividend transfers cash from the company vault to your pocket—it never spawns free money out of thin air.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/20-sec-money-part-4",
+      "artifacts": {
+        "scriptPath": "videos/20-sec-money-part-4/script/script.md",
+        "storyboardPath": "videos/20-sec-money-part-4/storyboard/storyboard.md",
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/20-sec-money-part-4/research/research_notes.md",
+          "videos/20-sec-money-part-4/research/verified_calculations.json",
+          "videos/20-sec-money-part-4/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/20-sec-money-part-4/research/verified_calculations.json",
+        "voiceoverPath": "videos/20-sec-money-part-4/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/20-sec-money-part-4/renders/20_sec_money_part_4_master.mp4",
+        "youtubeMetadataPath": "videos/20-sec-money-part-4/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "3POM38FXV6w",
+        "url": "https://youtu.be/3POM38FXV6w",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-27T03:32:29.081Z",
+      "updatedAt": "2026-12-28T11:45:11.579Z",
+      "completedAt": "2026-12-27T03:49:47.471Z"
+    },
+    {
+      "episodeId": "ep_c616ca381999",
+      "seriesId": "ser_82ca5aeaf0e0",
+      "partNumber": 5,
+      "projectSlug": "20-sec-money-part-5",
+      "episodeTitle": "Why a 50% Loss Needs a 100% Gain to Break Even",
+      "centralTopic": "Asymmetric loss recovery math: dropping 50% turns $100 into $50, so gaining 50% only gets you to $75—you need a full 100% gain just to get back to zero",
+      "uniqueAngle": "",
+      "hook": "",
+      "mainTakeaway": "",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/20-sec-money-part-5",
+      "artifacts": {
+        "scriptPath": "videos/20-sec-money-part-5/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/20-sec-money-part-5/research/research_notes.md",
+          "videos/20-sec-money-part-5/research/verified_calculations.json",
+          "videos/20-sec-money-part-5/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/20-sec-money-part-5/research/verified_calculations.json",
+        "voiceoverPath": "videos/20-sec-money-part-5/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/20-sec-money-part-5/renders/20-sec-money-part-5-master.mp4",
+        "youtubeMetadataPath": "videos/20-sec-money-part-5/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "FH3Wy87IVts",
+        "url": "https://youtu.be/FH3Wy87IVts",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-28T11:28:20.103Z",
+      "updatedAt": "2026-12-28T12:28:09.718Z",
+      "completedAt": "2026-12-28T12:28:09.717Z"
     }
   ]
 }

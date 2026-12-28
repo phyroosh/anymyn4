@@ -1,0 +1,35 @@
+{
+  "episode": "hidden-privacy-traps-part-1",
+  "currency": "USD",
+  "primary_study": {
+    "citation": "Ikram, Vallina-Rodriguez, Seneviratne, Kaafar, & Paxson (2016), ACM IMC '16 (CSIRO / UC Berkeley / ICSI)",
+    "total_android_vpn_apps_analyzed": 283,
+    "embedded_third_party_trackers_pct": 72.0,
+    "embedded_third_party_trackers_approx_count": 204,
+    "antivirus_flagged_malware_pct": 38.0,
+    "antivirus_flagged_malware_approx_count": 108,
+    "ipv6_leak_pct": 84.0,
+    "ipv6_leak_approx_count": 238,
+    "sensitive_permissions_pct": 82.0,
+    "no_encryption_pct": 18.0
+  },
+  "spoken_number_diet": {
+    "front_door_price_usd": 0.0,
+    "tracker_apps_spoken_ratio": "7 out of 10",
+    "tracker_apps_exact_pct": 72.0,
+    "paid_vpn_typical_monthly_usd": [
+      5.0,
+      12.0
+    ],
+    "paid_vpn_typical_annual_usd": [
+      60.0,
+      144.0
+    ],
+    "fix_step_count": 1
+  },
+  "verification_notes": [
+    "72% of 283 apps = ~204 apps; conservatively stated as 'seven out of ten' in spoken script.",
+    "Zero upfront price ($0) is accurate for ad- and data-supported free VPN tiers.",
+    "Typical audited paid VPN runs $5-$12/month ($60-$144/year) in the US retail market."
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "hidden-privacy-traps-part-2",
+  "channelKey": "techthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T14:33:53.070Z",
+  "updatedAt": "2026-12-26T14:33:53.070Z",
+  "title": "Incognito Mode Doesn't Hide Your Traffic",
+  "recommendedTitle": "Incognito Mode Doesn't Hide Your Traffic",
+  "alternativeTitles": [
+    "Who Can Actually See Your Private History",
+    "What Incognito Mode Actually Leaves Behind",
+    "The Big Lie About Private Browsing",
+    "Is Your Browser Really Watching You?"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Incognito Mode Doesn't Hide Your Traffic",
+      "charCount": 40,
+      "thumbnailHook": "WHO IS WATCHING",
+      "rationale": "Leverages a contrarian tech truth to immediately shatter common misconceptions and drive high curiosity."
+    },
+    {
+      "angle": "Curiosity Gap",
+      "title": "Who Can Actually See Your Private History",
+      "charCount": 41,
+      "thumbnailHook": "THEY SEE EVERYTHING",
+      "rationale": "Creates an immediate curiosity gap about external network visibility that viewers need to resolve."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "What Incognito Mode Actually Leaves Behind",
+      "charCount": 42,
+      "thumbnailHook": "EXPOSED ONLINE",
+      "rationale": "Appeals to tech-conscious audiences looking for precise facts on data privacy limits."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Big Lie About Private Browsing",
+      "charCount": 34,
+      "thumbnailHook": "STOP DOING THIS",
+      "rationale": "Triggers protective instincts and urgency by warning users about a false sense of security."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Is Your Browser Really Watching You?",
+      "charCount": 36,
+      "thumbnailHook": "CHECK YOUR SETTINGS",
+      "rationale": "Directly challenges the viewer's current safety habits to maximize engagement and watch time."
+    }
+  ],
+  "thumbnailHook": "WHO IS WATCHING",
+  "engagementPrompt": "Did you actually think incognito mode kept you completely hidden from your internet provider?",
+  "description": "Most people assume private browsing makes them completely invisible online, but your internet provider and Wi-Fi network still see every single website you visit.\n\nDiscover the hidden security limits of incognito mode, including what data your browser actually clears and who still tracks your internet activity.\n\n💬 Did you actually think incognito mode kept you completely hidden from your internet provider?\n\nSERIES: Hidden Privacy Traps — Part 2\nPrevious Episode (Part 1): Why Free VPN Apps Cost More Than Paid Ones (https://youtu.be/MupnWaoB9IA)\nUp Next: Part 3 in the Hidden Privacy Traps series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Published Security Research, Platform Documentation & Technical Standards\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only and does not constitute professional security or legal advice.\n\n#privacy #tech #cybersecurity #browsers",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "incognito mode truth",
+    "private browsing secrets",
+    "internet privacy tips",
+    "isp tracking",
+    "browser history safety",
+    "hidden tracking traps",
+    "wifi network monitoring",
+    "cyber security basics",
+    "online footprint",
+    "tech privacy myths",
+    "incognito mode doesn t hide you",
+    "hidden privacy traps",
+    "tech explained",
+    "digital privacy"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#privacy",
+    "#tech",
+    "#cybersecurity",
+    "#browsers"
+  ],
+  "sources": [
+    "Published Security Research, Platform Documentation & Technical Standards"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only and does not constitute professional security or legal advice.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_8454e312fc2e",
+    "seriesSlug": "hidden-privacy-traps",
+    "seriesTitle": "Hidden Privacy Traps",
+    "episodeId": "ep_b35c938b9b18",
+    "partNumber": 2,
+    "youtubePlaylistId": "PLJY8w6ajZ_TI"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 40,
+      "aboveFoldLength": 162,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

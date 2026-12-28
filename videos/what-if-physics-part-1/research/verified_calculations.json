@@ -1,0 +1,67 @@
+{
+  "sources": [
+    "NASA Earth Fact Sheet (equatorial radius 6,378.137 km; sidereal rotation period 23.9345 h)",
+    "NIST / International Mile definition (1 mi = 1.609344 km exact)",
+    "FAA / Boeing 737 typical cruise speed (~575 mph true airspeed)",
+    "Standard atmosphere sea-level speed of sound (15 C / 59 F: ~767 mph / 343 m/s)"
+  ],
+  "earth": {
+    "equatorial_radius_km": 6378.137,
+    "equatorial_circumference_km": 40075.017,
+    "equatorial_circumference_mi": 24901.46,
+    "sidereal_day_seconds": 86164.0905,
+    "sidereal_day_hours": 23.93447
+  },
+  "equatorial_speed": {
+    "sidereal_mph": 1040.4,
+    "sidereal_m_per_s": 465.1,
+    "sidereal_km_per_h": 1674.36,
+    "solar_40075km_24h_mph": 1037.56,
+    "rounded_hook_mph": 1000,
+    "display_mph": "1,037 MPH",
+    "note": "Sidereal rotation gives 1,040.40 mph (465.10 m/s); common rounded solar-day figure using 40,075 km / 24 h is 1,037.55 mph."
+  },
+  "one_second_travel": {
+    "meters": 465.1,
+    "feet": 1526.0,
+    "football_fields_approx": 5.1
+  },
+  "latitudes": [
+    {
+      "latitude_deg": 0,
+      "mph": 1040.4,
+      "m_per_s": 465.1,
+      "km_per_h": 1674.4
+    },
+    {
+      "latitude_deg": 30,
+      "mph": 901.0,
+      "m_per_s": 402.8,
+      "km_per_h": 1450.0
+    },
+    {
+      "latitude_deg": 45,
+      "mph": 735.7,
+      "m_per_s": 328.9,
+      "km_per_h": 1184.0
+    },
+    {
+      "latitude_deg": 60,
+      "mph": 520.2,
+      "m_per_s": 232.6,
+      "km_per_h": 837.2
+    },
+    {
+      "latitude_deg": 90,
+      "mph": 0.0,
+      "m_per_s": 0.0,
+      "km_per_h": 0.0
+    }
+  ],
+  "comparisons": {
+    "commercial_jet_mph": 575.0,
+    "speed_of_sound_mph": 767.0,
+    "ratio_to_jet": 1.81,
+    "mach_number_at_equator": 1.36
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_bf3b77798c57",
+  "seriesSlug": "what-if-physics",
+  "seriesTitle": "What If Physics",
+  "episodeId": "ep_7d20acf1f7d9",
+  "partNumber": 3,
+  "projectSlug": "what-if-physics-part-3",
+  "episodeTitle": "Why Space Is Silent Even in Giant Explosions",
+  "centralTopic": "Sound wave propagation requires matter (air/water/solid) to bump molecule to molecule; in the near-vacuum of space there are too few particles to carry acoustic waves, so even massive blasts make zero sound",
+  "uniqueAngle": "Domino-chain analogy explaining why movie boom effects are totally impossible in deep space",
+  "hook": "Even a giant star exploding right beside you in space would sound like total silence.",
+  "mainTakeaway": "No air means no sound dominoes—space movies add booms only because total silence feels eerie.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/what-if-physics-part-3",
+  "artifacts": {
+    "scriptPath": "videos/what-if-physics-part-3/script/script.md",
+    "storyboardPath": "videos/what-if-physics-part-3/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/what-if-physics-part-3/research/research_notes.md",
+      "videos/what-if-physics-part-3/research/verified_calculations.json",
+      "videos/what-if-physics-part-3/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/what-if-physics-part-3/research/verified_calculations.json",
+    "voiceoverPath": "videos/what-if-physics-part-3/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/what-if-physics-part-3/renders/what_if_physics_part_3_master.mp4",
+    "youtubeMetadataPath": "videos/what-if-physics-part-3/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "tPAO0Ewdcug",
+    "url": "https://youtu.be/tPAO0Ewdcug",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLT3ZhG1YIzws"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-27T03:32:29.198Z",
+  "updatedAt": "2026-12-28T11:45:08.439Z",
+  "completedAt": "2026-12-28T11:23:49.857Z"
+}

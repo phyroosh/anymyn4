@@ -1,0 +1,67 @@
+{
+  "slug": "quiet-power-part-2",
+  "series": "quiet-power",
+  "part": 2,
+  "title": "Stop Saying Sorry When It Isn't Your Fault",
+  "word_count": 143,
+  "estimated_duration_sec": {
+    "at_2_45_wps": 58.37,
+    "at_2_65_wps": 53.96,
+    "at_2_85_wps": 50.18
+  },
+  "target_window_sec": [
+    48.0,
+    60.0
+  ],
+  "within_word_target_135_155": true,
+  "swaps": [
+    {
+      "id": "late",
+      "avoid": "Sorry I'm late",
+      "use": "Thanks for waiting",
+      "word_count_avoid": 3,
+      "word_count_use": 3,
+      "focus_shift": "From self-fault to listener patience"
+    },
+    {
+      "id": "bother",
+      "avoid": "Sorry to bother you",
+      "use": "Thanks for your time",
+      "word_count_avoid": 4,
+      "word_count_use": 4,
+      "focus_shift": "From intrusion framing to valuing attention"
+    },
+    {
+      "id": "reply",
+      "avoid": "Sorry for the slow reply",
+      "use": "Thanks for your patience",
+      "word_count_avoid": 5,
+      "word_count_use": 4,
+      "focus_shift": "From delay spotlight to shared appreciation"
+    }
+  ],
+  "invented_statistics": 0,
+  "verified_sources": [
+    {
+      "authors": "Schumann, K., & Ross, M.",
+      "year": 2010,
+      "journal": "Psychological Science",
+      "title": "Why Women Apologize More Than Men: Gender Differences in Thresholds for Perceiving Offensive Behavior",
+      "core_mechanism": "Excessive apologizing tracks lower perceived-offense thresholds, not just actual wrongdoing."
+    },
+    {
+      "authors": "Brooks, A. W., Dai, H., & Schweitzer, M. E.",
+      "year": 2014,
+      "journal": "Social Psychological and Personality Science",
+      "title": "I'm Sorry About the Rain! Superfluous Apologies Demonstrate Empathic Concern and Increase Trust",
+      "core_mechanism": "Empathic framing preserves warmth and trust, distinguishing warmth (good) from self-blame (unnecessary)."
+    },
+    {
+      "authors": "Grant, A. M., & Gino, F.",
+      "year": 2010,
+      "journal": "Journal of Personality and Social Psychology",
+      "title": "A Little Thanks Goes a Long Way: Explaining Why Gratitude Expressions Motivate Prosocial Behavior",
+      "core_mechanism": "Gratitude activates perceived social worth\u2014making the listener feel respected and valued."
+    }
+  ]
+}

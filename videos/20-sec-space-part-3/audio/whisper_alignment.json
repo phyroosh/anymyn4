@@ -1,0 +1,1401 @@
+{
+  "source": "openai-whisper-base-word-timestamps",
+  "language": "en",
+  "fps": 60,
+  "audio_duration_sec": 35.09,
+  "total_frames": 2105,
+  "transcript": "Astronauts aren't in zero gravity. They're falling non-stop and missing Earth. Picture throwing a ball hard. The drops and hits the grass. Throw it way harder. It flies way farther before it lands. The space station sits 250 miles up. Earth still pulls on it, hard, almost 90% of full pull. So why don't they crash? Because they zoom sideways at 17,000 miles an hour. Each time they drop down, Earth curves right out from under them. Orbits just falling so fast that you keep missing the ground.",
+  "total_words": 91,
+  "speech_end_sec": 34.82,
+  "emphasis_threshold_dbfs": -19.34,
+  "words": [
+    {
+      "word": "Astronauts",
+      "start_sec": 0.0,
+      "end_sec": 0.64,
+      "duration_sec": 0.64,
+      "probability": 0.974,
+      "start_frame": 0,
+      "end_frame": 38,
+      "rms_dbfs": -21.7,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "aren't",
+      "start_sec": 0.64,
+      "end_sec": 0.92,
+      "duration_sec": 0.28,
+      "probability": 0.991,
+      "start_frame": 38,
+      "end_frame": 55,
+      "rms_dbfs": -21.51,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "in",
+      "start_sec": 0.92,
+      "end_sec": 1.08,
+      "duration_sec": 0.16,
+      "probability": 0.998,
+      "start_frame": 55,
+      "end_frame": 65,
+      "rms_dbfs": -17.44,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "zero",
+      "start_sec": 1.08,
+      "end_sec": 1.46,
+      "duration_sec": 0.38,
+      "probability": 0.984,
+      "start_frame": 65,
+      "end_frame": 88,
+      "rms_dbfs": -17.91,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "gravity.",
+      "start_sec": 1.46,
+      "end_sec": 1.94,
+      "duration_sec": 0.48,
+      "probability": 0.995,
+      "start_frame": 88,
+      "end_frame": 116,
+      "rms_dbfs": -21.52,
+      "markers": [
+        "[P]",
+        "[S]",
+        "[~]"
+      ],
+      "pause_after_ms": 500,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "They're",
+      "start_sec": 2.44,
+      "end_sec": 2.54,
+      "duration_sec": 0.1,
+      "probability": 0.97,
+      "start_frame": 146,
+      "end_frame": 152,
+      "rms_dbfs": -22.23,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "falling",
+      "start_sec": 2.54,
+      "end_sec": 2.92,
+      "duration_sec": 0.38,
+      "probability": 0.995,
+      "start_frame": 152,
+      "end_frame": 175,
+      "rms_dbfs": -18.05,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "non",
+      "start_sec": 2.92,
+      "end_sec": 3.24,
+      "duration_sec": 0.32,
+      "probability": 0.964,
+      "start_frame": 175,
+      "end_frame": 194,
+      "rms_dbfs": -17.98,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "-stop",
+      "start_sec": 3.24,
+      "end_sec": 3.64,
+      "duration_sec": 0.4,
+      "probability": 0.765,
+      "start_frame": 194,
+      "end_frame": 218,
+      "rms_dbfs": -20.33,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "and",
+      "start_sec": 3.64,
+      "end_sec": 4.1,
+      "duration_sec": 0.46,
+      "probability": 0.769,
+      "start_frame": 218,
+      "end_frame": 246,
+      "rms_dbfs": -25.36,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "missing",
+      "start_sec": 4.1,
+      "end_sec": 4.48,
+      "duration_sec": 0.38,
+      "probability": 0.988,
+      "start_frame": 246,
+      "end_frame": 269,
+      "rms_dbfs": -17.53,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "Earth.",
+      "start_sec": 4.48,
+      "end_sec": 4.9,
+      "duration_sec": 0.42,
+      "probability": 0.711,
+      "start_frame": 269,
+      "end_frame": 294,
+      "rms_dbfs": -19.79,
+      "markers": [
+        "[S]",
+        "[~]"
+      ],
+      "pause_after_ms": 700,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "Picture",
+      "start_sec": 5.6,
+      "end_sec": 5.96,
+      "duration_sec": 0.36,
+      "probability": 0.878,
+      "start_frame": 336,
+      "end_frame": 358,
+      "rms_dbfs": -24.19,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "throwing",
+      "start_sec": 5.96,
+      "end_sec": 6.66,
+      "duration_sec": 0.7,
+      "probability": 0.969,
+      "start_frame": 358,
+      "end_frame": 400,
+      "rms_dbfs": -19.85,
+      "markers": [
+        "[P]",
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "a",
+      "start_sec": 6.66,
+      "end_sec": 6.8,
+      "duration_sec": 0.14,
+      "probability": 0.997,
+      "start_frame": 400,
+      "end_frame": 408,
+      "rms_dbfs": -20.35,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "ball",
+      "start_sec": 6.8,
+      "end_sec": 6.98,
+      "duration_sec": 0.18,
+      "probability": 0.996,
+      "start_frame": 408,
+      "end_frame": 419,
+      "rms_dbfs": -21.77,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "hard.",
+      "start_sec": 6.98,
+      "end_sec": 7.5,
+      "duration_sec": 0.52,
+      "probability": 0.986,
+      "start_frame": 419,
+      "end_frame": 450,
+      "rms_dbfs": -22.75,
+      "markers": [
+        "[S]",
+        "[~]"
+      ],
+      "pause_after_ms": 360,
+      "pause_symbol": "[\u25ae]"
+    },
+    {
+      "word": "The",
+      "start_sec": 7.86,
+      "end_sec": 7.92,
+      "duration_sec": 0.06,
+      "probability": 0.44,
+      "start_frame": 472,
+      "end_frame": 475,
+      "rms_dbfs": -28.93,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "drops",
+      "start_sec": 7.92,
+      "end_sec": 8.24,
+      "duration_sec": 0.32,
+      "probability": 0.749,
+      "start_frame": 475,
+      "end_frame": 494,
+      "rms_dbfs": -23.15,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "and",
+      "start_sec": 8.24,
+      "end_sec": 8.58,
+      "duration_sec": 0.34,
+      "probability": 0.987,
+      "start_frame": 494,
+      "end_frame": 515,
+      "rms_dbfs": -26.25,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "hits",
+      "start_sec": 8.58,
+      "end_sec": 8.74,
+      "duration_sec": 0.16,
+      "probability": 0.994,
+      "start_frame": 515,
+      "end_frame": 524,
+      "rms_dbfs": -26.65,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "the",
+      "start_sec": 8.74,
+      "end_sec": 8.92,
+      "duration_sec": 0.18,
+      "probability": 0.998,
+      "start_frame": 524,
+      "end_frame": 535,
+      "rms_dbfs": -32.09,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "grass.",
+      "start_sec": 8.92,
+      "end_sec": 9.16,
+      "duration_sec": 0.24,
+      "probability": 0.994,
+      "start_frame": 535,
+      "end_frame": 550,
+      "rms_dbfs": -23.04,
+      "markers": [
+        "[P]",
+        "[~]"
+      ],
+      "pause_after_ms": 620,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "Throw",
+      "start_sec": 9.78,
+      "end_sec": 9.96,
+      "duration_sec": 0.18,
+      "probability": 0.959,
+      "start_frame": 587,
+      "end_frame": 598,
+      "rms_dbfs": -19.05,
+      "markers": [
+        "[P]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "it",
+      "start_sec": 9.96,
+      "end_sec": 10.1,
+      "duration_sec": 0.14,
+      "probability": 0.989,
+      "start_frame": 598,
+      "end_frame": 606,
+      "rms_dbfs": -19.19,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "way",
+      "start_sec": 10.1,
+      "end_sec": 10.46,
+      "duration_sec": 0.36,
+      "probability": 0.977,
+      "start_frame": 606,
+      "end_frame": 628,
+      "rms_dbfs": -26.57,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "harder.",
+      "start_sec": 10.46,
+      "end_sec": 10.82,
+      "duration_sec": 0.36,
+      "probability": 0.996,
+      "start_frame": 628,
+      "end_frame": 649,
+      "rms_dbfs": -19.35,
+      "markers": [
+        "[~]"
+      ],
+      "pause_after_ms": 420,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "It",
+      "start_sec": 11.24,
+      "end_sec": 11.32,
+      "duration_sec": 0.08,
+      "probability": 0.988,
+      "start_frame": 674,
+      "end_frame": 679,
+      "rms_dbfs": -21.25,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "flies",
+      "start_sec": 11.32,
+      "end_sec": 11.6,
+      "duration_sec": 0.28,
+      "probability": 0.995,
+      "start_frame": 679,
+      "end_frame": 696,
+      "rms_dbfs": -22.16,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "way",
+      "start_sec": 11.6,
+      "end_sec": 12.0,
+      "duration_sec": 0.4,
+      "probability": 0.995,
+      "start_frame": 696,
+      "end_frame": 720,
+      "rms_dbfs": -21.73,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "farther",
+      "start_sec": 12.0,
+      "end_sec": 12.48,
+      "duration_sec": 0.48,
+      "probability": 0.994,
+      "start_frame": 720,
+      "end_frame": 749,
+      "rms_dbfs": -18.35,
+      "markers": [
+        "[S]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "before",
+      "start_sec": 12.48,
+      "end_sec": 12.8,
+      "duration_sec": 0.32,
+      "probability": 0.99,
+      "start_frame": 749,
+      "end_frame": 768,
+      "rms_dbfs": -23.03,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "it",
+      "start_sec": 12.8,
+      "end_sec": 13.02,
+      "duration_sec": 0.22,
+      "probability": 0.994,
+      "start_frame": 768,
+      "end_frame": 781,
+      "rms_dbfs": -20.42,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "lands.",
+      "start_sec": 13.02,
+      "end_sec": 13.22,
+      "duration_sec": 0.2,
+      "probability": 0.993,
+      "start_frame": 781,
+      "end_frame": 793,
+      "rms_dbfs": -20.28,
+      "markers": [
+        "[~]"
+      ],
+      "pause_after_ms": 880,
+      "pause_symbol": "[\u25ae\u25ae\u25ae]"
+    },
+    {
+      "word": "The",
+      "start_sec": 14.1,
+      "end_sec": 14.32,
+      "duration_sec": 0.22,
+      "probability": 0.983,
+      "start_frame": 846,
+      "end_frame": 859,
+      "rms_dbfs": -22.82,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "space",
+      "start_sec": 14.32,
+      "end_sec": 14.5,
+      "duration_sec": 0.18,
+      "probability": 0.835,
+      "start_frame": 859,
+      "end_frame": 870,
+      "rms_dbfs": -18.98,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "station",
+      "start_sec": 14.5,
+      "end_sec": 14.9,
+      "duration_sec": 0.4,
+      "probability": 0.996,
+      "start_frame": 870,
+      "end_frame": 894,
+      "rms_dbfs": -20.36,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "sits",
+      "start_sec": 14.9,
+      "end_sec": 15.16,
+      "duration_sec": 0.26,
+      "probability": 0.993,
+      "start_frame": 894,
+      "end_frame": 910,
+      "rms_dbfs": -24.8,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "250",
+      "start_sec": 15.16,
+      "end_sec": 15.82,
+      "duration_sec": 0.66,
+      "probability": 0.982,
+      "start_frame": 910,
+      "end_frame": 949,
+      "rms_dbfs": -21.67,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "miles",
+      "start_sec": 15.82,
+      "end_sec": 16.26,
+      "duration_sec": 0.44,
+      "probability": 0.989,
+      "start_frame": 949,
+      "end_frame": 976,
+      "rms_dbfs": -20.33,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "up.",
+      "start_sec": 16.26,
+      "end_sec": 16.52,
+      "duration_sec": 0.26,
+      "probability": 0.976,
+      "start_frame": 976,
+      "end_frame": 991,
+      "rms_dbfs": -23.81,
+      "markers": [
+        "[~]"
+      ],
+      "pause_after_ms": 500,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "Earth",
+      "start_sec": 17.02,
+      "end_sec": 17.26,
+      "duration_sec": 0.24,
+      "probability": 0.996,
+      "start_frame": 1021,
+      "end_frame": 1036,
+      "rms_dbfs": -18.31,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "still",
+      "start_sec": 17.26,
+      "end_sec": 17.6,
+      "duration_sec": 0.34,
+      "probability": 0.996,
+      "start_frame": 1036,
+      "end_frame": 1056,
+      "rms_dbfs": -19.28,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "pulls",
+      "start_sec": 17.6,
+      "end_sec": 17.9,
+      "duration_sec": 0.3,
+      "probability": 0.981,
+      "start_frame": 1056,
+      "end_frame": 1074,
+      "rms_dbfs": -19.6,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "on",
+      "start_sec": 17.9,
+      "end_sec": 18.18,
+      "duration_sec": 0.28,
+      "probability": 0.997,
+      "start_frame": 1074,
+      "end_frame": 1091,
+      "rms_dbfs": -19.4,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "it,",
+      "start_sec": 18.18,
+      "end_sec": 18.3,
+      "duration_sec": 0.12,
+      "probability": 0.995,
+      "start_frame": 1091,
+      "end_frame": 1098,
+      "rms_dbfs": -35.29,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "hard,",
+      "start_sec": 18.42,
+      "end_sec": 18.68,
+      "duration_sec": 0.26,
+      "probability": 0.993,
+      "start_frame": 1105,
+      "end_frame": 1121,
+      "rms_dbfs": -17.7,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 480,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "almost",
+      "start_sec": 19.16,
+      "end_sec": 19.46,
+      "duration_sec": 0.3,
+      "probability": 0.994,
+      "start_frame": 1150,
+      "end_frame": 1168,
+      "rms_dbfs": -19.98,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "90",
+      "start_sec": 19.46,
+      "end_sec": 19.9,
+      "duration_sec": 0.44,
+      "probability": 0.993,
+      "start_frame": 1168,
+      "end_frame": 1194,
+      "rms_dbfs": -21.11,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "%",
+      "start_sec": 19.9,
+      "end_sec": 20.3,
+      "duration_sec": 0.4,
+      "probability": 0.698,
+      "start_frame": 1194,
+      "end_frame": 1218,
+      "rms_dbfs": -21.93,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "of",
+      "start_sec": 20.3,
+      "end_sec": 20.56,
+      "duration_sec": 0.26,
+      "probability": 0.979,
+      "start_frame": 1218,
+      "end_frame": 1234,
+      "rms_dbfs": -23.36,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "full",
+      "start_sec": 20.56,
+      "end_sec": 20.8,
+      "duration_sec": 0.24,
+      "probability": 0.993,
+      "start_frame": 1234,
+      "end_frame": 1248,
+      "rms_dbfs": -22.05,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "pull.",
+      "start_sec": 20.8,
+      "end_sec": 21.12,
+      "duration_sec": 0.32,
+      "probability": 0.712,
+      "start_frame": 1248,
+      "end_frame": 1267,
+      "rms_dbfs": -19.71,
+      "markers": [
+        "[P]",
+        "[~]"
+      ],
+      "pause_after_ms": 760,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "So",
+      "start_sec": 21.88,
+      "end_sec": 22.4,
+      "duration_sec": 0.52,
+      "probability": 0.98,
+      "start_frame": 1313,
+      "end_frame": 1344,
+      "rms_dbfs": -27.84,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "why",
+      "start_sec": 22.4,
+      "end_sec": 22.58,
+      "duration_sec": 0.18,
+      "probability": 0.912,
+      "start_frame": 1344,
+      "end_frame": 1355,
+      "rms_dbfs": -22.47,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "don't",
+      "start_sec": 22.58,
+      "end_sec": 22.7,
+      "duration_sec": 0.12,
+      "probability": 0.997,
+      "start_frame": 1355,
+      "end_frame": 1362,
+      "rms_dbfs": -24.99,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "they",
+      "start_sec": 22.7,
+      "end_sec": 22.82,
+      "duration_sec": 0.12,
+      "probability": 0.998,
+      "start_frame": 1362,
+      "end_frame": 1369,
+      "rms_dbfs": -27.27,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "crash?",
+      "start_sec": 22.82,
+      "end_sec": 23.08,
+      "duration_sec": 0.26,
+      "probability": 0.994,
+      "start_frame": 1369,
+      "end_frame": 1385,
+      "rms_dbfs": -21.84,
+      "markers": [
+        "[~]"
+      ],
+      "pause_after_ms": 500,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "Because",
+      "start_sec": 23.58,
+      "end_sec": 23.94,
+      "duration_sec": 0.36,
+      "probability": 0.991,
+      "start_frame": 1415,
+      "end_frame": 1436,
+      "rms_dbfs": -22.82,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "they",
+      "start_sec": 23.94,
+      "end_sec": 24.12,
+      "duration_sec": 0.18,
+      "probability": 0.986,
+      "start_frame": 1436,
+      "end_frame": 1447,
+      "rms_dbfs": -18.82,
+      "markers": [
+        "[P]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "zoom",
+      "start_sec": 24.12,
+      "end_sec": 24.34,
+      "duration_sec": 0.22,
+      "probability": 0.952,
+      "start_frame": 1447,
+      "end_frame": 1460,
+      "rms_dbfs": -18.06,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "sideways",
+      "start_sec": 24.34,
+      "end_sec": 24.96,
+      "duration_sec": 0.62,
+      "probability": 0.983,
+      "start_frame": 1460,
+      "end_frame": 1498,
+      "rms_dbfs": -20.2,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "at",
+      "start_sec": 24.96,
+      "end_sec": 25.32,
+      "duration_sec": 0.36,
+      "probability": 0.991,
+      "start_frame": 1498,
+      "end_frame": 1519,
+      "rms_dbfs": -21.49,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "17",
+      "start_sec": 25.32,
+      "end_sec": 25.82,
+      "duration_sec": 0.5,
+      "probability": 0.987,
+      "start_frame": 1519,
+      "end_frame": 1549,
+      "rms_dbfs": -23.85,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": ",000",
+      "start_sec": 25.82,
+      "end_sec": 26.36,
+      "duration_sec": 0.54,
+      "probability": 0.972,
+      "start_frame": 1549,
+      "end_frame": 1582,
+      "rms_dbfs": -19.28,
+      "markers": [
+        "[S]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "miles",
+      "start_sec": 26.36,
+      "end_sec": 26.68,
+      "duration_sec": 0.32,
+      "probability": 0.988,
+      "start_frame": 1582,
+      "end_frame": 1601,
+      "rms_dbfs": -20.62,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "an",
+      "start_sec": 26.68,
+      "end_sec": 26.9,
+      "duration_sec": 0.22,
+      "probability": 0.988,
+      "start_frame": 1601,
+      "end_frame": 1614,
+      "rms_dbfs": -21.29,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "hour.",
+      "start_sec": 26.9,
+      "end_sec": 27.18,
+      "duration_sec": 0.28,
+      "probability": 0.999,
+      "start_frame": 1614,
+      "end_frame": 1631,
+      "rms_dbfs": -22.09,
+      "markers": [
+        "[~]"
+      ],
+      "pause_after_ms": 560,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "Each",
+      "start_sec": 27.74,
+      "end_sec": 28.0,
+      "duration_sec": 0.26,
+      "probability": 0.15,
+      "start_frame": 1664,
+      "end_frame": 1680,
+      "rms_dbfs": -26.56,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "time",
+      "start_sec": 28.0,
+      "end_sec": 28.22,
+      "duration_sec": 0.22,
+      "probability": 0.995,
+      "start_frame": 1680,
+      "end_frame": 1693,
+      "rms_dbfs": -19.57,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "they",
+      "start_sec": 28.22,
+      "end_sec": 28.38,
+      "duration_sec": 0.16,
+      "probability": 0.985,
+      "start_frame": 1693,
+      "end_frame": 1703,
+      "rms_dbfs": -17.22,
+      "markers": [
+        "[P]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "drop",
+      "start_sec": 28.38,
+      "end_sec": 28.56,
+      "duration_sec": 0.18,
+      "probability": 0.994,
+      "start_frame": 1703,
+      "end_frame": 1714,
+      "rms_dbfs": -18.87,
+      "markers": [
+        "[P]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "down,",
+      "start_sec": 28.56,
+      "end_sec": 28.84,
+      "duration_sec": 0.28,
+      "probability": 0.994,
+      "start_frame": 1714,
+      "end_frame": 1730,
+      "rms_dbfs": -20.95,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 400,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "Earth",
+      "start_sec": 29.24,
+      "end_sec": 29.42,
+      "duration_sec": 0.18,
+      "probability": 0.655,
+      "start_frame": 1754,
+      "end_frame": 1765,
+      "rms_dbfs": -20.39,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "curves",
+      "start_sec": 29.42,
+      "end_sec": 29.88,
+      "duration_sec": 0.46,
+      "probability": 0.826,
+      "start_frame": 1765,
+      "end_frame": 1793,
+      "rms_dbfs": -21.33,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "right",
+      "start_sec": 29.88,
+      "end_sec": 30.16,
+      "duration_sec": 0.28,
+      "probability": 0.994,
+      "start_frame": 1793,
+      "end_frame": 1810,
+      "rms_dbfs": -24.26,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "out",
+      "start_sec": 30.16,
+      "end_sec": 30.36,
+      "duration_sec": 0.2,
+      "probability": 0.975,
+      "start_frame": 1810,
+      "end_frame": 1822,
+      "rms_dbfs": -20.82,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "from",
+      "start_sec": 30.36,
+      "end_sec": 30.52,
+      "duration_sec": 0.16,
+      "probability": 0.993,
+      "start_frame": 1822,
+      "end_frame": 1831,
+      "rms_dbfs": -28.6,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "under",
+      "start_sec": 30.52,
+      "end_sec": 30.76,
+      "duration_sec": 0.24,
+      "probability": 0.991,
+      "start_frame": 1831,
+      "end_frame": 1846,
+      "rms_dbfs": -21.54,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "them.",
+      "start_sec": 30.76,
+      "end_sec": 30.96,
+      "duration_sec": 0.2,
+      "probability": 0.983,
+      "start_frame": 1846,
+      "end_frame": 1858,
+      "rms_dbfs": -32.85,
+      "markers": [
+        "[P]",
+        "[~]"
+      ],
+      "pause_after_ms": 500,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "Orbits",
+      "start_sec": 31.46,
+      "end_sec": 31.84,
+      "duration_sec": 0.38,
+      "probability": 0.665,
+      "start_frame": 1888,
+      "end_frame": 1910,
+      "rms_dbfs": -18.99,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "just",
+      "start_sec": 31.84,
+      "end_sec": 32.08,
+      "duration_sec": 0.24,
+      "probability": 0.93,
+      "start_frame": 1910,
+      "end_frame": 1925,
+      "rms_dbfs": -21.75,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "falling",
+      "start_sec": 32.08,
+      "end_sec": 32.6,
+      "duration_sec": 0.52,
+      "probability": 0.955,
+      "start_frame": 1925,
+      "end_frame": 1956,
+      "rms_dbfs": -23.43,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "so",
+      "start_sec": 32.6,
+      "end_sec": 32.88,
+      "duration_sec": 0.28,
+      "probability": 0.995,
+      "start_frame": 1956,
+      "end_frame": 1973,
+      "rms_dbfs": -19.07,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "fast",
+      "start_sec": 32.88,
+      "end_sec": 33.28,
+      "duration_sec": 0.4,
+      "probability": 0.998,
+      "start_frame": 1973,
+      "end_frame": 1997,
+      "rms_dbfs": -20.96,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "that",
+      "start_sec": 33.28,
+      "end_sec": 33.64,
+      "duration_sec": 0.36,
+      "probability": 0.908,
+      "start_frame": 1997,
+      "end_frame": 2018,
+      "rms_dbfs": -28.5,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "you",
+      "start_sec": 33.64,
+      "end_sec": 33.78,
+      "duration_sec": 0.14,
+      "probability": 0.995,
+      "start_frame": 2018,
+      "end_frame": 2027,
+      "rms_dbfs": -26.09,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "keep",
+      "start_sec": 33.78,
+      "end_sec": 34.0,
+      "duration_sec": 0.22,
+      "probability": 0.995,
+      "start_frame": 2027,
+      "end_frame": 2040,
+      "rms_dbfs": -27.53,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "missing",
+      "start_sec": 34.0,
+      "end_sec": 34.34,
+      "duration_sec": 0.34,
+      "probability": 0.991,
+      "start_frame": 2040,
+      "end_frame": 2060,
+      "rms_dbfs": -21.57,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "the",
+      "start_sec": 34.34,
+      "end_sec": 34.54,
+      "duration_sec": 0.2,
+      "probability": 0.992,
+      "start_frame": 2060,
+      "end_frame": 2072,
+      "rms_dbfs": -18.79,
+      "markers": [
+        "[P]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "ground.",
+      "start_sec": 34.54,
+      "end_sec": 34.82,
+      "duration_sec": 0.28,
+      "probability": 0.998,
+      "start_frame": 2072,
+      "end_frame": 2089,
+      "rms_dbfs": -21.37,
+      "markers": [
+        "[P]",
+        "[~]"
+      ],
+      "pause_after_ms": 0
+    }
+  ],
+  "pauses": [
+    {
+      "after_word_index": 4,
+      "after_word": "gravity.",
+      "before_word": "They're",
+      "start_sec": 1.94,
+      "end_sec": 2.44,
+      "duration_ms": 500,
+      "start_frame": 116,
+      "end_frame": 146,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 11,
+      "after_word": "Earth.",
+      "before_word": "Picture",
+      "start_sec": 4.9,
+      "end_sec": 5.6,
+      "duration_ms": 700,
+      "start_frame": 294,
+      "end_frame": 336,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 16,
+      "after_word": "hard.",
+      "before_word": "The",
+      "start_sec": 7.5,
+      "end_sec": 7.86,
+      "duration_ms": 360,
+      "start_frame": 450,
+      "end_frame": 472,
+      "symbol": "[\u25ae]"
+    },
+    {
+      "after_word_index": 22,
+      "after_word": "grass.",
+      "before_word": "Throw",
+      "start_sec": 9.16,
+      "end_sec": 9.78,
+      "duration_ms": 620,
+      "start_frame": 550,
+      "end_frame": 587,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 26,
+      "after_word": "harder.",
+      "before_word": "It",
+      "start_sec": 10.82,
+      "end_sec": 11.24,
+      "duration_ms": 420,
+      "start_frame": 649,
+      "end_frame": 674,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 33,
+      "after_word": "lands.",
+      "before_word": "The",
+      "start_sec": 13.22,
+      "end_sec": 14.1,
+      "duration_ms": 880,
+      "start_frame": 793,
+      "end_frame": 846,
+      "symbol": "[\u25ae\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 40,
+      "after_word": "up.",
+      "before_word": "Earth",
+      "start_sec": 16.52,
+      "end_sec": 17.02,
+      "duration_ms": 500,
+      "start_frame": 991,
+      "end_frame": 1021,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 46,
+      "after_word": "hard,",
+      "before_word": "almost",
+      "start_sec": 18.68,
+      "end_sec": 19.16,
+      "duration_ms": 480,
+      "start_frame": 1121,
+      "end_frame": 1150,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 52,
+      "after_word": "pull.",
+      "before_word": "So",
+      "start_sec": 21.12,
+      "end_sec": 21.88,
+      "duration_ms": 760,
+      "start_frame": 1267,
+      "end_frame": 1313,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 57,
+      "after_word": "crash?",
+      "before_word": "Because",
+      "start_sec": 23.08,
+      "end_sec": 23.58,
+      "duration_ms": 500,
+      "start_frame": 1385,
+      "end_frame": 1415,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 67,
+      "after_word": "hour.",
+      "before_word": "Each",
+      "start_sec": 27.18,
+      "end_sec": 27.74,
+      "duration_ms": 560,
+      "start_frame": 1631,
+      "end_frame": 1664,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 72,
+      "after_word": "down,",
+      "before_word": "Earth",
+      "start_sec": 28.84,
+      "end_sec": 29.24,
+      "duration_ms": 400,
+      "start_frame": 1730,
+      "end_frame": 1754,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 79,
+      "after_word": "them.",
+      "before_word": "Orbits",
+      "start_sec": 30.96,
+      "end_sec": 31.46,
+      "duration_ms": 500,
+      "start_frame": 1858,
+      "end_frame": 1888,
+      "symbol": "[\u25ae\u25ae]"
+    }
+  ]
+}

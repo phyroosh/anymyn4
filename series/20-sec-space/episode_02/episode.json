@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_a1e46ef58693",
+  "seriesSlug": "20-sec-space",
+  "seriesTitle": "20-Sec Space",
+  "episodeId": "ep_852dde36d48c",
+  "partNumber": 2,
+  "projectSlug": "20-sec-space-part-2",
+  "episodeTitle": "You Have Never Seen the Sun Where It Actually Is",
+  "centralTopic": "Speed of light travel time between the Sun and Earth (~8 minutes 20 seconds): looking into the sky is looking into the past",
+  "uniqueAngle": "The Eight-Minute Postcard: sunlight takes over eight minutes to cross ninety-three million miles, so you're always watching an old replay of the Sun",
+  "hook": "Right now, you are not looking at the Sun—you are watching an eight-minute-old video of it!",
+  "mainTakeaway": "Light travels fast, not instantly, so every glance at the Sun—and every star—is a peek back in time.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/20-sec-space-part-2",
+  "artifacts": {
+    "scriptPath": "videos/20-sec-space-part-2/script/script.md",
+    "storyboardPath": "videos/20-sec-space-part-2/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/20-sec-space-part-2/research/research_notes.md",
+      "videos/20-sec-space-part-2/research/verified_calculations.json",
+      "videos/20-sec-space-part-2/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/20-sec-space-part-2/research/verified_calculations.json",
+    "voiceoverPath": "videos/20-sec-space-part-2/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/20-sec-space-part-2/renders/20_sec_space_part_2_master.mp4",
+    "youtubeMetadataPath": "videos/20-sec-space-part-2/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "jU2NDUgnw5o",
+    "url": "https://youtu.be/jU2NDUgnw5o",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLebmR30v83Qg"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T14:19:33.293Z",
+  "updatedAt": "2026-12-28T11:45:08.732Z",
+  "completedAt": "2026-12-26T15:05:04.034Z"
+}

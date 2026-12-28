@@ -1,0 +1,25 @@
+{
+  "slug": "secret-business-models-part-4",
+  "per_100_swipe": {
+    "swipe_amount_usd": 100.0,
+    "interchange_range_pct": [
+      1.5,
+      3.0
+    ],
+    "fee_low_usd": 1.5,
+    "fee_high_usd": 3.0,
+    "illustrative_fee_usd": 2.5,
+    "store_keeps_usd": 97.5,
+    "cardholder_cashback_usd": 2.0,
+    "spread_kept_by_bank_usd": 0.5
+  },
+  "carried_balance_example": {
+    "carried_balance_usd": 1000.0,
+    "apr_pct": 20.0,
+    "approx_annual_interest_usd": 200.0
+  },
+  "annual_merchant_cost_example": {
+    "annual_card_sales_usd": 10000.0,
+    "fees_at_2_5_pct_usd": 250.0
+  }
+}

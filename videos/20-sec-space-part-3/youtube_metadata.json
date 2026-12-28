@@ -1,0 +1,138 @@
+{
+  "slug": "20-sec-space-part-3",
+  "channelKey": "spacethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-28T11:16:21.909Z",
+  "updatedAt": "2026-12-28T11:16:21.909Z",
+  "title": "Why Astronauts Float (It Isn't Zero Gravity)",
+  "recommendedTitle": "Why Astronauts Float (It Isn't Zero Gravity)",
+  "alternativeTitles": [
+    "The Silent Trap Behind Astronauts Float",
+    "How Astronauts Float Costs You 90%",
+    "Stop Guessing About Astronauts Float",
+    "Fix Astronauts Float in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Astronauts Float (It Isn't Zero Gravity)",
+      "charCount": 44,
+      "thumbnailHook": "BRAIN GLITCH",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind Astronauts Float",
+      "charCount": 39,
+      "thumbnailHook": "QUIETLY DRAINING YOU",
+      "rationale": "Triggers US/UK loss aversion—viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How Astronauts Float Costs You 90%",
+      "charCount": 34,
+      "thumbnailHook": "90% MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About Astronauts Float",
+      "charCount": 36,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix Astronauts Float in 60 Seconds",
+      "charCount": 34,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "BRAIN GLITCH",
+  "engagementPrompt": "Quick question: What surprised you most about how this works—and what should we break down next?",
+  "description": "Astronauts are not floating in zero gravity—they are falling nonstop and missing Earth.\n\nOrbit is simply moving sideways so fast that the ground drops away right as fast as you fall.\n\n💬 Quick question: What surprised you most about how orbit works—and what space myth should we bust next?\n\nSERIES: 20-Sec Space — Part 3\nPrevious Episode (Part 2): You Have Never Seen the Sun Where It Actually Is (https://youtu.be/jU2NDUgnw5o)\nUp Next: Part 4 in the 20-Sec Space series\n\nTIMESTAMPS:\n00:00 Zero Gravity Myth\n00:05 Baseball Throw Analogy\n00:14 250 Miles & 90% Gravity\n00:22 17,000 MPH Sideways\n00:28 Falling & Missing Earth\n\nRESEARCH & DATA SOURCES:\n• NASA — International Space Station Orbital Altitude & Velocity\n• Newtonian Orbital Gravity (g at 253.5 mi ≈ 88.3% of surface)\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#SpaceScale #Physics #ScienceShorts #SpaceThings",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "Zero Gravity Myth",
+      "sec": 0
+    },
+    {
+      "time": "00:05",
+      "title": "Baseball Throw Analogy",
+      "sec": 5
+    },
+    {
+      "time": "00:14",
+      "title": "250 Miles & 90% Gravity",
+      "sec": 14
+    },
+    {
+      "time": "00:22",
+      "title": "17,000 MPH Sideways",
+      "sec": 22
+    },
+    {
+      "time": "00:28",
+      "title": "Falling & Missing Earth",
+      "sec": 28
+    }
+  ],
+  "tags": [
+    "why astronauts float",
+    "zero gravity myth",
+    "how orbit works",
+    "international space station",
+    "iss gravity",
+    "space facts",
+    "nasa science",
+    "physics explained",
+    "science shorts"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#SpaceScale",
+    "#Physics",
+    "#ScienceShorts",
+    "#SpaceThings"
+  ],
+  "sources": [
+    "NASA — International Space Station Orbital Altitude & Velocity",
+    "Newtonian Orbital Gravity (g at 253.5 mi ≈ 88.3% of surface)"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_a1e46ef58693",
+    "seriesSlug": "20-sec-space",
+    "seriesTitle": "20-Sec Space",
+    "episodeId": "ep_05e3c6ba17d3",
+    "partNumber": 3,
+    "youtubePlaylistId": "PLebmR30v83Qg"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 44,
+      "aboveFoldLength": 87,
+      "tagsCount": 7,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

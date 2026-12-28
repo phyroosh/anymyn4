@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_cabb8821f0f9",
+  "seriesSlug": "secret-business-models",
+  "seriesTitle": "Secret Business Models",
+  "episodeId": "ep_d99909f62706",
+  "partNumber": 4,
+  "projectSlug": "secret-business-models-part-4",
+  "episodeTitle": "Who Actually Pays for Your Free Card Rewards",
+  "centralTopic": "Credit card interchange economics: banks charge stores ~1.5% to 3% on every swipe plus high interest on carried balances, quietly funding cashback and airline points",
+  "uniqueAngle": "",
+  "hook": "",
+  "mainTakeaway": "",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/secret-business-models-part-4",
+  "artifacts": {
+    "scriptPath": "videos/secret-business-models-part-4/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/secret-business-models-part-4/research/research_notes.md",
+      "videos/secret-business-models-part-4/research/verified_calculations.json",
+      "videos/secret-business-models-part-4/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/secret-business-models-part-4/research/verified_calculations.json",
+    "voiceoverPath": "videos/secret-business-models-part-4/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/secret-business-models-part-4/renders/secret-business-models-part-4-master.mp4",
+    "youtubeMetadataPath": "videos/secret-business-models-part-4/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "Z2FFaGt3EGI",
+    "url": "https://youtu.be/Z2FFaGt3EGI",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLSkHg6ozhAnE"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-28T11:28:21.068Z",
+  "updatedAt": "2026-12-28T12:28:13.604Z",
+  "completedAt": "2026-12-28T12:28:13.604Z"
+}

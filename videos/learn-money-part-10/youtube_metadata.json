@@ -1,0 +1,113 @@
+{
+  "slug": "learn-money-part-10",
+  "channelKey": "anymyn-finance",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-28T11:30:00.000Z",
+  "updatedAt": "2026-12-28T11:30:00.000Z",
+  "title": "How Taxes Actually Work (The Neighborhood Road Jar Trick)",
+  "recommendedTitle": "How Taxes Actually Work (The Neighborhood Road Jar Trick)",
+  "alternativeTitles": [
+    "Where Do Your Paycheck Taxes Actually Go?",
+    "Taxes Explained Like You're 10 Years Old",
+    "The Neighborhood Road Jar Trick Explained",
+    "Why Part of Every Paycheck Disappears"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "How Taxes Actually Work (The Neighborhood Road Jar Trick)",
+      "charCount": 56,
+      "thumbnailHook": "THE ROAD JAR",
+      "rationale": "Pairs a universal beginner question with a memorable concrete analogy."
+    },
+    {
+      "angle": "ELI10 Simplicity",
+      "title": "Taxes Explained Like You're 10 Years Old",
+      "charCount": 40,
+      "thumbnailHook": "TAXES FROM ZERO",
+      "rationale": "Matches the Learn Money Like a Baby brand promise cleanly."
+    },
+    {
+      "angle": "Paycheck Mystery",
+      "title": "Where Do Your Paycheck Taxes Actually Go?",
+      "charCount": 41,
+      "thumbnailHook": "PAYCHECK SLICE",
+      "rationale": "Taps into the moment every new worker checks their first pay stub."
+    },
+    {
+      "angle": "Analogy Hook",
+      "title": "The Neighborhood Road Jar Trick Explained",
+      "charCount": 41,
+      "thumbnailHook": "GROUP TAB",
+      "rationale": "Uses curiosity around the named mental model."
+    },
+    {
+      "angle": "Loss Framing",
+      "title": "Why Part of Every Paycheck Disappears",
+      "charCount": 37,
+      "thumbnailHook": "NOT A BLACK HOLE",
+      "rationale": "Reframes paycheck withholding with a clear, honest takeaway."
+    }
+  ],
+  "thumbnailHook": "THE ROAD JAR",
+  "engagementPrompt": "Quick question: What's one public thing your town's road jar should fix first?",
+  "description": "Every time you earn a paycheck, a small slice disappears before you touch it—where does it go?\n\nThink of taxes like a big glass jar on the corner of your neighborhood. Everyone drops in a small slice to pay for smooth roads, safe schools, and fire trucks nobody can buy alone.\n\n💬 Quick question: What's one public thing your town's road jar should fix first?\n\nSERIES: Learn Money Like a Baby — Part 10\nPrevious Episode (Part 9): Why $1 Buys More Tickets in Some Countries (https://youtu.be/sDGjaeUV_5Q)\nUp Next: Part 11 in the Learn Money Like a Baby series\n\nTIMESTAMPS:\n00:00 The Missing Paycheck Slice\n00:07 The Neighborhood Road Jar\n00:15 Why Nobody Paves Solo\n00:24 A Giant Group Tab\n\nRESEARCH & DATA SOURCES:\n• IRS Understanding Taxes — Educational Overview\n• U.S. OMB Public Goods & Infrastructure Categories\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.\n\n#PersonalFinance #TaxesExplained #FinancialLiteracy #Shorts #ANYMYN",
+  "chapters": [
+    { "time": "00:00", "title": "The Missing Paycheck Slice", "sec": 0 },
+    { "time": "00:07", "title": "The Neighborhood Road Jar", "sec": 7 },
+    { "time": "00:15", "title": "Why Nobody Paves Solo", "sec": 15 },
+    { "time": "00:24", "title": "A Giant Group Tab", "sec": 24 }
+  ],
+  "tags": [
+    "how taxes work",
+    "taxes explained simply",
+    "what do taxes pay for",
+    "paycheck taxes explained",
+    "learn money like a baby",
+    "taxes for beginners",
+    "personal finance",
+    "financial literacy",
+    "money management",
+    "shorts"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#PersonalFinance",
+    "#TaxesExplained",
+    "#FinancialLiteracy",
+    "#Shorts",
+    "#ANYMYN"
+  ],
+  "sources": [
+    "IRS Understanding Taxes — Educational Overview",
+    "U.S. OMB Public Goods & Infrastructure Categories"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.",
+  "isSynthetic": true,
+  "generatorMode": "agent_v2",
+  "series": {
+    "seriesId": "ser_d9c14b45546d",
+    "seriesSlug": "learn-money-like-a-baby",
+    "seriesTitle": "Learn Money Like a Baby",
+    "episodeId": "ep_930362a073cb",
+    "partNumber": 10,
+    "youtubePlaylistId": "PLFs56zZTGMT0"
+  },
+  "scheduledIst": "Wed, Dec 30, 2026, 4:30 AM IST",
+  "qualityAudit": {
+    "passed": true,
+    "score": 98,
+    "issues": [],
+    "warnings": []
+  }
+}

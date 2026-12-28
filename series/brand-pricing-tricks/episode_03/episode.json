@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_8e9b221da50b",
+  "seriesSlug": "brand-pricing-tricks",
+  "seriesTitle": "Brand Pricing Tricks",
+  "episodeId": "ep_c9331a931498",
+  "partNumber": 3,
+  "projectSlug": "brand-pricing-tricks-part-3",
+  "episodeTitle": "Why $9.99 Always Looks Cheaper Than $10",
+  "centralTopic": "Left-digit charm pricing effect (Thomas & Morwitz 2005): shoppers scan prices left to right so changing one penny from ten dollars to nine ninety-nine tricks the brain into reading nine-something",
+  "uniqueAngle": "Visual spotlight on the leftmost digit showing how one cent makes a tag feel a whole dollar lighter",
+  "hook": "Shaving off a single penny can make your brain think a price dropped a whole dollar.",
+  "mainTakeaway": "Round every ninety-nine-cent tag up to the next dollar before deciding if it is actually worth buying.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/brand-pricing-tricks-part-3",
+  "artifacts": {
+    "scriptPath": "videos/brand-pricing-tricks-part-3/script/script.md",
+    "storyboardPath": "videos/brand-pricing-tricks-part-3/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/brand-pricing-tricks-part-3/research/research_notes.md",
+      "videos/brand-pricing-tricks-part-3/research/verified_calculations.json",
+      "videos/brand-pricing-tricks-part-3/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/brand-pricing-tricks-part-3/research/verified_calculations.json",
+    "voiceoverPath": "videos/brand-pricing-tricks-part-3/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/brand-pricing-tricks-part-3/renders/brand_pricing_tricks_part_3_master.mp4",
+    "youtubeMetadataPath": "videos/brand-pricing-tricks-part-3/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "4Eo6bWqGxBI",
+    "url": "https://youtu.be/4Eo6bWqGxBI",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLNYd5nOqhEvw"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-27T03:32:29.176Z",
+  "updatedAt": "2026-12-28T11:45:06.674Z",
+  "completedAt": "2026-12-27T04:06:04.025Z"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "brand-pricing-tricks-part-1",
+  "sources": {
+    "bls_cpi_u": "U.S. Bureau of Labor Statistics CPI-U Annual Average (1985: 107.6, 2025: 321.943)",
+    "costco_10k": "Costco Wholesale Corp. FY2025 Form 10-K (FY ended August 31, 2025)",
+    "membership_hike": "Costco U.S. & Canada membership fee increase effective September 1, 2024"
+  },
+  "hot_dog_inflation": {
+    "price_1985_usd": "1.50",
+    "price_today_usd": "1.50",
+    "years_frozen": 40,
+    "cpi_1985": "107.6",
+    "cpi_2025": "321.943",
+    "inflation_multiplier": "2.992",
+    "equivalent_2025_usd": "4.49",
+    "cumulative_inflation_pct": "199.2",
+    "gap_per_combo_usd": "2.99"
+  },
+  "costco_fy2025_usd_millions": {
+    "membership_fees_m": "5323",
+    "operating_income_m": "10383",
+    "net_income_m": "8099",
+    "membership_share_of_operating_income_pct": "51.3",
+    "membership_share_of_net_income_pct": "65.7"
+  },
+  "us_membership_fees_sept_2024": {
+    "gold_star_before_usd": "60.00",
+    "gold_star_after_usd": "65.00",
+    "executive_before_usd": "120.00",
+    "executive_after_usd": "130.00",
+    "gold_star_increase_usd": "5.00",
+    "hot_dog_combos_per_gold_star_fee": "43.3",
+    "inflation_gaps_per_gold_star_fee": "21.7"
+  }
+}

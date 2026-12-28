@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_5360d7ff77e2",
+  "seriesSlug": "20-sec-tech",
+  "seriesTitle": "20-Sec Tech",
+  "episodeId": "ep_6a8b320452b7",
+  "partNumber": 3,
+  "projectSlug": "20-sec-tech-part-3",
+  "episodeTitle": "Why 5 Bars of Wi-Fi Still Loads Nothing",
+  "centralTopic": "Signal strength vs internet bandwidth and congestion: Wi-Fi bars only measure radio loudness between phone and router, not traffic jams on the road to the website",
+  "uniqueAngle": "Fast 28-36s walkie-talkie plus highway analogy showing why full bars can still stall",
+  "hook": "Full Wi-Fi bars do not mean fast internet—they only mean your phone hears the router.",
+  "mainTakeaway": "Bars show local radio loudness, not road traffic; too many devices or slow upstream lines still freeze pages.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/20-sec-tech-part-3",
+  "artifacts": {
+    "scriptPath": "videos/20-sec-tech-part-3/script/script.md",
+    "storyboardPath": "videos/20-sec-tech-part-3/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/20-sec-tech-part-3/research/research_notes.md",
+      "videos/20-sec-tech-part-3/research/verified_calculations.json",
+      "videos/20-sec-tech-part-3/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/20-sec-tech-part-3/research/verified_calculations.json",
+    "voiceoverPath": "videos/20-sec-tech-part-3/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/20-sec-tech-part-3/renders/20_sec_tech_part_3_master.mp4",
+    "youtubeMetadataPath": "videos/20-sec-tech-part-3/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "Dthne3s8xz8",
+    "url": "https://youtu.be/Dthne3s8xz8",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLYysugSX-eQ0"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-27T03:32:29.144Z",
+  "updatedAt": "2026-12-28T11:45:10.195Z",
+  "completedAt": "2026-12-27T04:08:09.891Z"
+}

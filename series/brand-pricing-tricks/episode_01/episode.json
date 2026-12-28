@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_8e9b221da50b",
+  "seriesSlug": "brand-pricing-tricks",
+  "seriesTitle": "Brand Pricing Tricks",
+  "episodeId": "ep_c0103d968bd8",
+  "partNumber": 1,
+  "projectSlug": "brand-pricing-tricks-part-1",
+  "episodeTitle": "Why Costco's $1.50 Hot Dog Never Changes Price",
+  "centralTopic": "Loss leaders and membership retail economics: Costco's $1.50 hot dog combo anchoring trust and driving high-margin bulk & membership revenue",
+  "uniqueAngle": "The $1.50 Door Magnet: lose pennies on lunch so shoppers happily pay a yearly card fee and roll out with full carts",
+  "hook": "Inflation raised prices on almost everything for forty years—yet Costco's hot dog and soda are still a buck fifty. How?",
+  "mainTakeaway": "Cheap hero items build instant trust and bring shoppers in—the real profit waits in memberships and full carts.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/brand-pricing-tricks-part-1",
+  "artifacts": {
+    "scriptPath": "videos/brand-pricing-tricks-part-1/script/script.md",
+    "storyboardPath": "videos/brand-pricing-tricks-part-1/storyboard/storyboard.md",
+    "retentionMapPath": "videos/brand-pricing-tricks-part-1/retention_map.md",
+    "researchRecords": [
+      "videos/brand-pricing-tricks-part-1/research/research_notes.md",
+      "videos/brand-pricing-tricks-part-1/research/verified_calculations.json",
+      "videos/brand-pricing-tricks-part-1/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/brand-pricing-tricks-part-1/research/verified_calculations.json",
+    "voiceoverPath": "videos/brand-pricing-tricks-part-1/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/brand-pricing-tricks-part-1/renders/brand_pricing_tricks_part_1_master.mp4",
+    "youtubeMetadataPath": "videos/brand-pricing-tricks-part-1/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "QwVk-P12NiI",
+    "url": "https://youtu.be/QwVk-P12NiI",
+    "publicationStatus": "published",
+    "playlistId": "PLNYd5nOqhEvw"
+  },
+  "status": "published",
+  "statusLabel": "Published",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T09:09:22.392Z",
+  "updatedAt": "2026-12-28T11:45:06.394Z",
+  "completedAt": "2026-12-26T09:33:03.782Z"
+}

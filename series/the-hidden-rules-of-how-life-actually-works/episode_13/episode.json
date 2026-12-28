@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_951b2db673fb",
+  "seriesSlug": "the-hidden-rules-of-how-life-actually-works",
+  "seriesTitle": "The Hidden Rules of How Life Actually Works",
+  "episodeId": "ep_4753af696583",
+  "partNumber": 13,
+  "projectSlug": "lifethings-part-13",
+  "episodeTitle": "Why Being Almost First Hurts Most",
+  "centralTopic": "Counterfactual thinking and the Silver vs Bronze medal effect: why finishing second often feels worse than finishing third",
+  "uniqueAngle": "The Podium Brain Trick: silver compares up to gold ('almost won'), while bronze compares down to fourth ('almost got nothing')",
+  "hook": "Why do Olympic bronze winners often smile wider than silver winners who literally beat them?",
+  "mainTakeaway": "Happiness depends less on what you won than on what your brain compares it to—shift from 'almost lost' to 'almost missed.'",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/lifethings-part-13",
+  "artifacts": {
+    "scriptPath": "videos/lifethings-part-13/script/script.md",
+    "storyboardPath": "videos/lifethings-part-13/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/lifethings-part-13/research/research_notes.md",
+      "videos/lifethings-part-13/research/verified_calculations.json",
+      "videos/lifethings-part-13/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/lifethings-part-13/research/verified_calculations.json",
+    "voiceoverPath": "videos/lifethings-part-13/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/lifethings-part-13/renders/lifethings_part_13_master.mp4",
+    "youtubeMetadataPath": "videos/lifethings-part-13/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "5mBqB_xGHdA",
+    "url": "https://youtu.be/5mBqB_xGHdA",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T13:06:43.002Z",
+  "updatedAt": "2026-12-28T11:45:06.076Z",
+  "completedAt": "2026-12-26T13:30:50.617Z"
+}

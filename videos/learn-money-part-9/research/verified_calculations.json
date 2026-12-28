@@ -1,0 +1,21 @@
+{
+  "slug": "learn-money-part-9",
+  "topic": "Currency exchange rates via carnival ticket-booth analogy",
+  "toy_rates_per_usd": {
+    "country_a_tickets": 100.0,
+    "country_b_tokens": 0.8
+  },
+  "same_item_price_check": {
+    "soda_usd": 1.0,
+    "soda_country_a_tickets": 100.0,
+    "soda_country_b_tokens": 0.8,
+    "real_value_equal": true
+  },
+  "demand_shift_example": {
+    "before_tickets_per_usd": 100.0,
+    "after_tickets_per_usd": 80.0,
+    "usd_cost_of_100_tickets_before": 1.0,
+    "usd_cost_of_100_tickets_after": 1.25,
+    "note": "Illustrative toy numbers; real-world spot FX rates float continuously (e.g., ~150 JPY/USD, ~0.78 GBP/USD historically)."
+  }
+}

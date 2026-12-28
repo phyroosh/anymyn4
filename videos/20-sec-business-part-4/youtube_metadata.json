@@ -1,0 +1,109 @@
+{
+  "slug": "20-sec-business-part-4",
+  "channelKey": "businessthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-28T11:46:00.000Z",
+  "updatedAt": "2026-12-28T11:46:00.000Z",
+  "title": "Why Milk Is Always in the Back of the Store",
+  "recommendedTitle": "Why Milk Is Always in the Back of the Store",
+  "alternativeTitles": [
+    "The Sneaky Grocery Trick Behind Every Milk Run",
+    "How a $4 Milk Trip Turns Into $9",
+    "Grocery Stores Hide Milk on Purpose",
+    "The Real Profit Path Inside Every Supermarket"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Milk Is Always in the Back of the Store",
+      "charCount": 42,
+      "thumbnailHook": "BACK WALL TRAP",
+      "rationale": "Uses a universally familiar US grocery store annoyance to pull viewers in immediately."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How a $4 Milk Trip Turns Into $9",
+      "charCount": 32,
+      "thumbnailHook": "$4 → $9",
+      "rationale": "Shows the exact impulse-purchase math in a punchy mobile-ready title."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Grocery Stores Hide Milk on Purpose",
+      "charCount": 35,
+      "thumbnailHook": "ON PURPOSE",
+      "rationale": "Reframes store inconvenience as deliberate high-margin layout engineering."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Sneaky Grocery Trick Behind Every Milk Run",
+      "charCount": 46,
+      "thumbnailHook": "SNACK GAUNTLET",
+      "rationale": "Highlights the hidden cost of walking past high-margin impulse displays."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "The Real Profit Path Inside Every Supermarket",
+      "charCount": 45,
+      "thumbnailHook": "PROFIT PATH",
+      "rationale": "Positions the supermarket aisle walk as a classic business model breakdown."
+    }
+  ],
+  "thumbnailHook": "BACK WALL TRAP",
+  "engagementPrompt": "Quick question: What's the one snack you always end up grabbing on a quick milk run?",
+  "description": "Ever wonder why milk is never right next to the front door?\n\nStores put low-margin daily essentials at the back wall so you have to walk past high-margin snacks, candy, and bakery displays before checking out.\n\n💬 Quick question: What's the one snack you always end up grabbing on a quick milk run?\n\nSERIES: 20-Sec Business — Part 4\nPrevious Episode (Part 3): Why Free Shipping Has a $35 Minimum\nUp Next: Part 5 in the 20-Sec Business series\n\nTIMESTAMPS:\n00:00 Why Milk Is in the Back\n00:06 The Snack Gauntlet\n00:13 $4 Trip Turns Into $9\n00:19 The Real Profit Path\n\nRESEARCH & DATA SOURCES:\n• Inman, J. J., Winer, R. S., & Ferraro, R. (2009). The Interplay Among Category Characteristics, Customer Characteristics, and Customer Activities on In-Store Decision Making. Journal of Marketing.\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#BusinessModels #BrandSecrets #Economics #BusinessThings #Shorts",
+  "chapters": [
+    { "time": "00:00", "title": "Why Milk Is in the Back", "sec": 0 },
+    { "time": "00:06", "title": "The Snack Gauntlet", "sec": 6 },
+    { "time": "00:13", "title": "$4 Trip Turns Into $9", "sec": 13 },
+    { "time": "00:19", "title": "The Real Profit Path", "sec": 19 }
+  ],
+  "tags": [
+    "why milk is in the back",
+    "grocery store tricks",
+    "supermarket psychology",
+    "impulse buying economics",
+    "20-sec business",
+    "retail layout strategy",
+    "how stores make money",
+    "smart shopping usa",
+    "business shorts"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#BusinessModels",
+    "#BrandSecrets",
+    "#Economics",
+    "#BusinessThings",
+    "#Shorts"
+  ],
+  "sources": [
+    "Inman, J. J., Winer, R. S., & Ferraro, R. (2009). The Interplay Among Category Characteristics, Customer Characteristics, and Customer Activities on In-Store Decision Making. Journal of Marketing."
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_6461be570f4d",
+    "seriesSlug": "20-sec-business",
+    "seriesTitle": "20-Sec Business",
+    "partNumber": 4,
+    "youtubePlaylistId": "PLRmGj6Y2T21A"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": []
+  }
+}

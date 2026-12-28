@@ -1,0 +1,117 @@
+{
+  "slug": "how-ai-actually-works-part-4",
+  "channelKey": "techthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-28T11:40:00.000Z",
+  "updatedAt": "2026-12-28T11:40:00.000Z",
+  "title": "How AI Clones a Voice From 3 Seconds of Audio",
+  "recommendedTitle": "How AI Clones a Voice From 3 Seconds of Audio",
+  "alternativeTitles": [
+    "Why 3 Seconds of Your Voice Is Enough for AI",
+    "The Math Fingerprint Behind AI Voice Cloning",
+    "How Scammers Fake Your Voice in 3 Seconds",
+    "AI Voice Cloning Explained in 45 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "How AI Clones a Voice From 3 Seconds of Audio",
+      "charCount": 45,
+      "thumbnailHook": "3 SECONDS",
+      "rationale": "Front-loads the surprising 3-second threshold inside 50 characters."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "Why 3 Seconds of Your Voice Is Enough for AI",
+      "charCount": 44,
+      "thumbnailHook": "WAIT — REALLY?",
+      "rationale": "Triggers privacy curiosity for anyone with a voicemail greeting."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "The Math Fingerprint Behind AI Voice Cloning",
+      "charCount": 44,
+      "thumbnailHook": "VOICE FINGERPRINT",
+      "rationale": "Promises the exact simple mechanism behind the magic."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "How Scammers Fake Your Voice in 3 Seconds",
+      "charCount": 41,
+      "thumbnailHook": "CALL BACK FIRST",
+      "rationale": "Frames the explainer around real-world safety utility."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "AI Voice Cloning Explained in 45 Seconds",
+      "charCount": 40,
+      "thumbnailHook": "NO HYPE",
+      "rationale": "Low-friction, crisp explainer promise."
+    }
+  ],
+  "thumbnailHook": "3 SECONDS",
+  "engagementPrompt": "Quick question: Do you and your family have a safe word for weird emergency calls yet?",
+  "description": "Give AI just three seconds of your voice, and it can make you say anything—not by chopping old clips, but by building a math fingerprint.\n\nIf a familiar voice ever begs for money on the phone, hang up and call them back directly.\n\n💬 Quick question: Do you and your family have a safe word for weird emergency calls yet?\n\nSERIES: How AI Actually Works — Part 4\nPrevious Episode (Part 3): Why AI Sounds Sure Even When It Is Wrong\nUp Next: Part 5 in the How AI Actually Works series\n\nTIMESTAMPS:\n00:00 The Hook\n00:05 Not Cutting Old Clips\n00:12 The 3 Voice Traits\n00:24 New Sheet Music\n00:34 Stay Safe\n\nRESEARCH & DATA SOURCES:\n• Microsoft Research: Zero-Shot Text-to-Speech (VALL-E, 2023)\n• FTC Consumer Alert on AI Voice-Cloning Schemes\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only and does not constitute professional security or legal advice.\n\n#Shorts #AI #HowAIWorks #TechExplained #TechThings",
+  "chapters": [
+    { "time": "00:00", "title": "The Hook", "sec": 0 },
+    { "time": "00:05", "title": "Not Cutting Old Clips", "sec": 5 },
+    { "time": "00:12", "title": "The 3 Voice Traits", "sec": 12 },
+    { "time": "00:24", "title": "New Sheet Music", "sec": 24 },
+    { "time": "00:34", "title": "Stay Safe", "sec": 34 }
+  ],
+  "tags": [
+    "ai voice cloning",
+    "how ai actually works",
+    "voice clone explained",
+    "tech explained",
+    "ai tools",
+    "deepfake voice",
+    "digital privacy",
+    "shorts"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#Shorts",
+    "#AI",
+    "#HowAIWorks",
+    "#TechExplained",
+    "#TechThings"
+  ],
+  "sources": [
+    "Microsoft Research: Zero-Shot Text-to-Speech (VALL-E, 2023)",
+    "FTC Consumer Alert on AI Voice-Cloning Schemes"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only and does not constitute professional security or legal advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_64b4274f5024",
+    "seriesSlug": "how-ai-actually-works",
+    "seriesTitle": "How AI Actually Works",
+    "partNumber": 4,
+    "youtubePlaylistId": "PLAjzJm5ZtxnM"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 45,
+      "aboveFoldLength": 135,
+      "tagsCount": 8,
+      "chaptersCount": 5,
+      "anglesCount": 5
+    }
+  }
+}

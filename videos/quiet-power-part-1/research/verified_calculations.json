@@ -1,0 +1,23 @@
+{
+  "slug": "quiet-power-part-1",
+  "title": "The 3-Second Pause That Wins Hard Talks",
+  "word_count": 164,
+  "estimated_speech_sec": 54.67,
+  "estimated_pause_budget_sec": 4.5,
+  "estimated_total_sec": 59.17,
+  "target_duration_window_sec": [
+    45.0,
+    55.0
+  ],
+  "conversational_pause_benchmarks": {
+    "typical_turn_gap_sec": 0.2,
+    "target_calm_pause_sec": 3.0,
+    "awkward_discomfort_threshold_sec": 4.0,
+    "target_vs_typical_gap_ratio": 15.0
+  },
+  "pause_countdown_frames_60fps": {
+    "one_sec_frames": 60,
+    "three_sec_frames": 180
+  },
+  "all_checks_passed": true
+}

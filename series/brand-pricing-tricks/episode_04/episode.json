@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_8e9b221da50b",
+  "seriesSlug": "brand-pricing-tricks",
+  "seriesTitle": "Brand Pricing Tricks",
+  "episodeId": "ep_16b538375cf2",
+  "partNumber": 4,
+  "projectSlug": "brand-pricing-tricks-part-4",
+  "episodeTitle": "Why Luxury Stores Leave Shelves Almost Empty",
+  "centralTopic": "Scarcity and whitespace signaling in retail design: crowded racks whisper discount while wide empty space around a single item anchors perceived rarity and prestige pricing",
+  "uniqueAngle": "",
+  "hook": "",
+  "mainTakeaway": "",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/brand-pricing-tricks-part-4",
+  "artifacts": {
+    "scriptPath": "videos/brand-pricing-tricks-part-4/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/brand-pricing-tricks-part-4/research/research_notes.md",
+      "videos/brand-pricing-tricks-part-4/research/verified_calculations.json",
+      "videos/brand-pricing-tricks-part-4/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/brand-pricing-tricks-part-4/research/verified_calculations.json",
+    "voiceoverPath": "videos/brand-pricing-tricks-part-4/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/brand-pricing-tricks-part-4/renders/brand-pricing-tricks-part-4-master.mp4",
+    "youtubeMetadataPath": "videos/brand-pricing-tricks-part-4/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "BNn5YRTY3_s",
+    "url": "https://youtu.be/BNn5YRTY3_s",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLNYd5nOqhEvw"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-28T11:28:20.945Z",
+  "updatedAt": "2026-12-28T12:28:13.077Z",
+  "completedAt": "2026-12-28T12:28:13.077Z"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "20-sec-money-part-4",
+  "topic": "Ex-dividend date share price adjustment",
+  "single_share_example": {
+    "pre_ex_share_price_usd": 100.0,
+    "dividend_per_share_usd": 2.0,
+    "dividend_yield_pct": 2.0,
+    "theoretical_ex_open_price_usd": 98.0,
+    "investor_cash_received_usd": 2.0,
+    "investor_total_value_before_usd": 100.0,
+    "investor_total_value_after_usd": 100.0,
+    "net_wealth_change_pre_tax_usd": 0.0
+  },
+  "company_vault_example": {
+    "shares_outstanding": 1000000,
+    "cash_before_usd": 10000000.0,
+    "cash_paid_out_usd": 2000000.0,
+    "cash_after_usd": 8000000.0,
+    "per_share_cash_drop_usd": 2.0
+  },
+  "note": "Excludes market price drift on the open and any dividend taxes; shows the pure pocket-to-pocket cash transfer."
+}

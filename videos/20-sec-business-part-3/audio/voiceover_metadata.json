@@ -1,0 +1,31 @@
+{
+  "projectSlug": "20-sec-business-part-3",
+  "channelKey": "businessthingsxd",
+  "voicePreset": "koda_finance",
+  "provider": "gemini-tts",
+  "modelId": "gemini-3.8-flash-tts",
+  "apiKeySlot": "GEMINI_API_KEY_3",
+  "voiceId": "en-us-koda",
+  "voiceName": "Koda \u2014 Direct and helpful, Medium-low pitch",
+  "style": "Speak in a warm, sharp, and conversational creator tone\u2014like unveiling an insider business secret directly to the viewer. Keep a brisk, tight, continuous pace with minimal pauses.",
+  "temperature": null,
+  "languageCode": "en-US",
+  "mimeType": "audio/wav",
+  "chunkCount": 1,
+  "scriptSource": "videos/20-sec-business-part-3/voiceover/elevenlabs_script.txt",
+  "scriptFingerprint": "0f8adb6b78a5db07b3a9a3b9881718047d9b2d9a91fe7ea6c0cd46644977ca5b",
+  "characterCount": 468,
+  "wordCount": 80,
+  "duration": 28.67,
+  "durationSec": 28.67,
+  "audioFormat": "mp3_44100_192",
+  "qc": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 28.67,
+    "sizeBytes": 689676
+  },
+  "status": "ready",
+  "generatedAt": "2026-12-27T03:50:44.506921+00:00"
+}

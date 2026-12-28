@@ -22,6 +22,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import urllib.error
 import urllib.request
@@ -53,20 +54,72 @@ def load_env_file(env_path: Path) -> dict[str, str]:
     return parsed
 
 
-def resolve_api_key(root: Path, explicit_key: str | None = None) -> str:
-    """Resolve Gemini API key from explicit arg, environment, or root .env."""
+def resolve_api_keys(root: Path, explicit_key: str | None = None) -> list[tuple[str, str]]:
+    """Resolve ordered unique Gemini API keys as (label, secret) pairs.
+
+    Checks:
+      1. --api-key explicit override (if provided)
+      2. GEMINI_API_KEY, GEMINI_API_KEY_2, GEMINI_API_KEY_3, ... (env then .env)
+      3. Comma-separated GEMINI_API_KEYS (env then .env)
+    Never logs or exposes secret values.
+    """
     if explicit_key and explicit_key.strip():
-        return explicit_key.strip()
-    env_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if env_key:
-        return env_key
+        return [("explicit", explicit_key.strip())]
+
     env_vars = load_env_file(root / ".env")
-    key = env_vars.get("GEMINI_API_KEY", "").strip()
-    if not key or key == "your_gemini_api_key_here":
+    merged: dict[str, str] = dict(env_vars)
+    for k, v in os.environ.items():
+        if k == "GEMINI_API_KEYS" or k == "GEMINI_API_KEY" or re.fullmatch(r"GEMINI_API_KEY_\d+", k):
+            if v and v.strip():
+                merged[k] = v.strip()
+
+    candidates: list[tuple[str, str]] = []
+    seen: set[str] = set()
+
+    def _add(label: str, raw_val: str) -> None:
+        val = (raw_val or "").strip()
+        if not val or val == "your_gemini_api_key_here" or val in seen:
+            return
+        seen.add(val)
+        candidates.append((label, val))
+
+    if "GEMINI_API_KEY" in merged:
+        _add("GEMINI_API_KEY", merged["GEMINI_API_KEY"])
+
+    numbered = sorted(
+        (int(k.rsplit("_", 1)[1]), k)
+        for k in merged
+        if re.fullmatch(r"GEMINI_API_KEY_\d+", k)
+    )
+    for _, name in numbered:
+        _add(name, merged[name])
+
+    if merged.get("GEMINI_API_KEYS"):
+        for idx, item in enumerate(merged["GEMINI_API_KEYS"].split(","), start=1):
+            _add(f"GEMINI_API_KEYS[{idx}]", item)
+
+    if not candidates:
         raise RuntimeError(
-            "GEMINI_API_KEY is not configured. Set GEMINI_API_KEY in .env or environment."
+            "GEMINI_API_KEY is not configured. Set GEMINI_API_KEY (and optional GEMINI_API_KEY_2) in .env or environment."
         )
-    return key
+    return candidates
+
+
+def resolve_api_key(root: Path, explicit_key: str | None = None) -> str:
+    """Backwards-compatible helper returning the primary Gemini API key."""
+    return resolve_api_keys(root, explicit_key)[0][1]
+
+
+def _is_key_failover_http_error(status_code: int, err_text: str) -> bool:
+    """True when an HTTP error warrants switching to the next configured API key."""
+    if status_code in (429, 401, 403):
+        return True
+    lower = (err_text or "").lower()
+    if status_code == 400 and any(
+        tok in lower for tok in ("api_key", "api key", "invalid key", "quota", "resource_exhausted")
+    ):
+        return True
+    return any(tok in lower for tok in ("resource_exhausted", "quota exceeded", "rate limit"))
 
 
 def load_tts_defaults(
@@ -304,7 +357,10 @@ def synthesize_gemini_tts(
             body = json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         err_text = exc.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"Gemini TTS HTTP {exc.code}: {err_text[:500]}") from exc
+        err = RuntimeError(f"Gemini TTS HTTP {exc.code}: {err_text[:500]}")
+        setattr(err, "http_status", exc.code)
+        setattr(err, "http_body", err_text[:500])
+        raise err from exc
 
     candidates = body.get("candidates") or []
     if not candidates:
@@ -542,29 +598,19 @@ def generate_for_project(args: argparse.Namespace) -> dict[str, Any]:
         ts = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
         shutil.copy2(out_mp3, archive_dir / f"{out_mp3.stem}_{ts}{out_mp3.suffix}")
 
-    api_key = resolve_api_key(root, args.api_key)
-    chunk_chars = max(400, int(getattr(args, "chunk_chars", 1800) or 1800))
-    chunks = split_narration_chunks(script_text, max_chars=chunk_chars)
+    api_keys = resolve_api_keys(root, args.api_key)
+    key_idx = 0
+    used_key_label = api_keys[0][0]
 
-    out_wav.parent.mkdir(parents=True, exist_ok=True)
-    if len(chunks) == 1:
-        audio_bytes, mime_type = synthesize_gemini_tts(
-            api_key=api_key,
-            text=chunks[0],
-            model=model,
-            voice=voice,
-            style=style,
-            language_code=language_code,
-            temperature=temperature,
-        )
-        out_wav.write_bytes(audio_bytes)
-    else:
-        mime_type = "audio/wav"
-        with tempfile.TemporaryDirectory(prefix="anymyn_tts_") as tmpdir:
-            chunk_wavs: list[Path] = []
-            for idx, chunk_text in enumerate(chunks, start=1):
-                chunk_bytes, chunk_mime = synthesize_gemini_tts(
-                    api_key=api_key,
+    def _synthesize_with_failover(chunk_text: str) -> tuple[bytes, str]:
+        nonlocal key_idx, used_key_label
+        last_err: Exception | None = None
+        for offset in range(len(api_keys)):
+            idx = (key_idx + offset) % len(api_keys)
+            label, key_val = api_keys[idx]
+            try:
+                res = synthesize_gemini_tts(
+                    api_key=key_val,
                     text=chunk_text,
                     model=model,
                     voice=voice,
@@ -572,6 +618,38 @@ def generate_for_project(args: argparse.Namespace) -> dict[str, Any]:
                     language_code=language_code,
                     temperature=temperature,
                 )
+                key_idx = idx
+                used_key_label = label
+                if offset > 0:
+                    print(f"[Gemini TTS] Switched to {label} successfully.", file=sys.stderr)
+                return res
+            except RuntimeError as exc:
+                last_err = exc
+                status = getattr(exc, "http_status", None)
+                body = getattr(exc, "http_body", str(exc))
+                if status is not None and _is_key_failover_http_error(int(status), body) and offset + 1 < len(api_keys):
+                    next_label = api_keys[(idx + 1) % len(api_keys)][0]
+                    print(
+                        f"[Gemini TTS] {label} returned HTTP {status} (quota/key issue); failing over to {next_label}...",
+                        file=sys.stderr,
+                    )
+                    continue
+                raise
+        raise last_err or RuntimeError("All configured Gemini API keys failed.")
+
+    chunk_chars = max(400, int(getattr(args, "chunk_chars", 1800) or 1800))
+    chunks = split_narration_chunks(script_text, max_chars=chunk_chars)
+
+    out_wav.parent.mkdir(parents=True, exist_ok=True)
+    if len(chunks) == 1:
+        audio_bytes, mime_type = _synthesize_with_failover(chunks[0])
+        out_wav.write_bytes(audio_bytes)
+    else:
+        mime_type = "audio/wav"
+        with tempfile.TemporaryDirectory(prefix="anymyn_tts_") as tmpdir:
+            chunk_wavs: list[Path] = []
+            for idx, chunk_text in enumerate(chunks, start=1):
+                chunk_bytes, chunk_mime = _synthesize_with_failover(chunk_text)
                 mime_type = chunk_mime
                 c_path = Path(tmpdir) / f"chunk_{idx:03d}.wav"
                 c_path.write_bytes(chunk_bytes)
@@ -587,6 +665,7 @@ def generate_for_project(args: argparse.Namespace) -> dict[str, Any]:
         "voicePreset": defaults.get("voicePreset"),
         "provider": "gemini-tts",
         "modelId": model,
+        "apiKeySlot": used_key_label,
         "voiceId": voice,
         "voiceName": voice_name,
         "style": style,

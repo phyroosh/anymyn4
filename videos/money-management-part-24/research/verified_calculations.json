@@ -1,0 +1,57 @@
+{
+  "episode": "money-management-part-24",
+  "currency": "USD",
+  "assumptions": {
+    "biweekly_paycheck": "1600.00",
+    "paychecks_per_month_baseline": 2,
+    "monthly_take_home": "3200.00",
+    "fixed_bills_monthly": "2000.00",
+    "savings_monthly": "400.00",
+    "fun_allowance_monthly": "800.00",
+    "fun_allowance_weekly": "200.00",
+    "per_paycheck_split": {
+      "bills": "1000.00",
+      "savings": "200.00",
+      "fun": "400.00"
+    },
+    "note": "Uses 2 biweekly paychecks ($3,200/mo) as a standard monthly budgeting baseline; in 26-paycheck years, two months include a 3rd paycheck."
+  },
+  "scenario_a_single_pot": {
+    "starting_balance": "3200.00",
+    "savings_transferred": "400.00",
+    "overspend_amount": "450.00",
+    "total_fun_spent": "1250.00",
+    "remaining_for_bills": "1550.00",
+    "bill_shortfall": "450.00",
+    "example_legacy_overdraft_fee": "35.00",
+    "total_gap_with_fee": "485.00"
+  },
+  "scenario_b_two_account_firewall": {
+    "account_1_bill_box_funded": "2000.00",
+    "account_1_bills_due": "2000.00",
+    "account_1_shortfall": "0.00",
+    "account_1_protected_percent": "100.00",
+    "account_2_snack_wallet_funded": "800.00",
+    "account_2_weekly_transfer": "200.00",
+    "attempted_fun_spend": "1250.00",
+    "actual_fun_spend": "800.00",
+    "blocked_overspend": "450.00",
+    "account_2_end_balance": "0.00",
+    "overdraft_fee_triggered": "0.00"
+  },
+  "sources": [
+    {
+      "name": "Federal Reserve SHED 2024 (published May 2025)",
+      "fact": "63% of U.S. adults would cover a $400 emergency expense using cash or its equivalent; 37% would not (13% could not pay it by any means)."
+    },
+    {
+      "name": "Consumer Financial Protection Bureau (CFPB)",
+      "fact": "Traditional legacy bank overdraft fee benchmark has historically hovered around $35 per transaction, though some banks have reduced or eliminated fees."
+    }
+  ],
+  "spoken_eli10_numbers": [
+    "$1,600 (every two weeks)",
+    "$200 (weekly fun card transfer)",
+    "$0 (automatic hard stop)"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "hidden-privacy-traps-part-4",
+  "channelKey": "techthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-28T11:40:00.000Z",
+  "updatedAt": "2026-12-28T11:40:00.000Z",
+  "title": "Why Random QR Codes Can Hijack Your Phone",
+  "recommendedTitle": "Why Random QR Codes Can Hijack Your Phone",
+  "alternativeTitles": [
+    "The Sticker Scam Hiding on Parking Meters",
+    "Never Scan a Public QR Code Before Checking This",
+    "How a 5-Cent Sticker Steals Your Card Info",
+    "Stop QR Scams in 2 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Random QR Codes Can Hijack Your Phone",
+      "charCount": 41,
+      "thumbnailHook": "FAKE STICKER",
+      "rationale": "Front-loads the core risk inside 50 characters for mobile Shorts feeds."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Sticker Scam Hiding on Parking Meters",
+      "charCount": 41,
+      "thumbnailHook": "CHECK THIS FIRST",
+      "rationale": "Uses everyday US physical context (parking meters) to trigger immediate loss aversion."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How a 5-Cent Sticker Steals Your Card Info",
+      "charCount": 42,
+      "thumbnailHook": "5-CENT TRAP",
+      "rationale": "Anchors the scam to a concrete, shockingly cheap cost."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Never Scan a Public QR Code Before Checking This",
+      "charCount": 48,
+      "thumbnailHook": "CAMERA IS BLIND",
+      "rationale": "Calls out the hidden blind spot of built-in phone cameras."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Stop QR Scams in 2 Seconds",
+      "charCount": 26,
+      "thumbnailHook": "2-SECOND CHECK",
+      "rationale": "Promises an effortless, high-utility payoff."
+    }
+  ],
+  "thumbnailHook": "FAKE STICKER",
+  "engagementPrompt": "Quick question: Do you check the web address preview before tapping a QR code—or tap right away?",
+  "description": "A tiny sticker on a parking meter can drain your card in seconds—because your phone camera can't tell a real QR code from a fake one.\n\nTake two seconds before tapping: feel for a raised sticker edge and read the web address in the preview box.\n\n💬 Quick question: Do you check the web address preview before tapping a QR code—or tap right away?\n\nSERIES: Hidden Privacy Traps — Part 4\nPrevious Episode (Part 3): Why Free Public Wi-Fi Isn't Safe to Use\nUp Next: Part 5 in the Hidden Privacy Traps series\n\nTIMESTAMPS:\n00:00 The Hook\n00:05 Fake Sticker Swaps\n00:13 Why Your Camera Is Blind\n00:24 The 2-Second Check\n\nRESEARCH & DATA SOURCES:\n• FBI IC3 Public Service Announcement on Malicious QR Codes\n• FTC Consumer Advice on QR Code Phishing\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only and does not constitute professional security or legal advice.\n\n#Shorts #TechExplained #DigitalPrivacy #Cybersecurity #TechThings",
+  "chapters": [
+    { "time": "00:00", "title": "The Hook", "sec": 0 },
+    { "time": "00:05", "title": "Fake Sticker Swaps", "sec": 5 },
+    { "time": "00:13", "title": "Why Your Camera Is Blind", "sec": 13 },
+    { "time": "00:24", "title": "The 2-Second Check", "sec": 24 }
+  ],
+  "tags": [
+    "qr code scam",
+    "quishing",
+    "hidden privacy traps",
+    "tech explained",
+    "digital privacy",
+    "cybersecurity",
+    "phone privacy",
+    "shorts"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#Shorts",
+    "#TechExplained",
+    "#DigitalPrivacy",
+    "#Cybersecurity",
+    "#TechThings"
+  ],
+  "sources": [
+    "FBI IC3 Public Service Announcement on Malicious QR Codes",
+    "FTC Consumer Advice on QR Code Phishing"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only and does not constitute professional security or legal advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_8454e312fc2e",
+    "seriesSlug": "hidden-privacy-traps",
+    "seriesTitle": "Hidden Privacy Traps",
+    "partNumber": 4,
+    "youtubePlaylistId": "PLJY8w6ajZ_TI"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 41,
+      "aboveFoldLength": 133,
+      "tagsCount": 8,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

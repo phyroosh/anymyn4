@@ -1,0 +1,110 @@
+{
+  "slug": "brand-pricing-tricks-part-4",
+  "channelKey": "businessthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-28T11:46:00.000Z",
+  "updatedAt": "2026-12-28T11:46:00.000Z",
+  "title": "Why Luxury Stores Leave Shelves Almost Empty",
+  "recommendedTitle": "Why Luxury Stores Leave Shelves Almost Empty",
+  "alternativeTitles": [
+    "Why Empty Shelves Make Things Cost $1,500",
+    "The Retail Illusion Behind Luxury Boutiques",
+    "Why Discount Racks Look Cheap Instantly",
+    "Luxury Stores Sell Air—Here Is the Math"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Luxury Stores Leave Shelves Almost Empty",
+      "charCount": 44,
+      "thumbnailHook": "90% EMPTY",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "Why Empty Shelves Make Things Cost $1,500",
+      "charCount": 41,
+      "thumbnailHook": "$1,500 AIR",
+      "rationale": "Anchors an abstract design rule to a concrete dollar figure on the shelf."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "The Retail Illusion Behind Luxury Boutiques",
+      "charCount": 44,
+      "thumbnailHook": "MUSEUM TRICK",
+      "rationale": "Frames whitespace as an intentional psychological pricing signal rather than wasted rent."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "Why Discount Racks Look Cheap Instantly",
+      "charCount": 39,
+      "thumbnailHook": "JAMMED = CHEAP",
+      "rationale": "Contrasts crowded racks with museum-style displays to create instant visual recognition."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Luxury Stores Sell Air—Here Is the Math",
+      "charCount": 39,
+      "thumbnailHook": "40 VS 1",
+      "rationale": "Promises a crisp side-by-side wall revenue comparison in under 50 seconds."
+    }
+  ],
+  "thumbnailHook": "90% EMPTY",
+  "engagementPrompt": "Quick question: Do empty luxury displays make you think a bag is worth more—or just overpriced?",
+  "description": "Why do luxury stores pay huge rent just to leave their shelves mostly empty?\n\nThey aren't wasting space—wide blank space turns a single item into a museum piece and quietly anchors a higher price.\n\n💬 Quick question: Do empty luxury displays make you think a bag is worth more—or just overpriced?\n\nSERIES: Brand Pricing Tricks — Part 4\nPrevious Episode (Part 3): Why $9.99 Always Looks Cheaper Than $10\nUp Next: Part 5 in the Brand Pricing Tricks series\n\nTIMESTAMPS:\n00:00 Why Luxury Shelves Are Empty\n00:09 Discount Rack vs Spotlight\n00:25 The Museum Frame Effect\n00:32 $1,200 Wall vs $1,500 Bag\n\nRESEARCH & DATA SOURCES:\n• Sevilla, J., & Townsend, C. (2016). The Space-to-Product Ratio Effect: How Interstitial Space Influences Product Aesthetic Appeal and Purchase Intent. Journal of Marketing Research.\n• Kapferer, J.-N., & Bastien, V. The Luxury Strategy.\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#BusinessModels #BrandSecrets #Economics #BusinessThings #Shorts",
+  "chapters": [
+    { "time": "00:00", "title": "Why Luxury Shelves Are Empty", "sec": 0 },
+    { "time": "00:09", "title": "Discount Rack vs Spotlight", "sec": 9 },
+    { "time": "00:25", "title": "The Museum Frame Effect", "sec": 25 },
+    { "time": "00:32", "title": "$1,200 Wall vs $1,500 Bag", "sec": 32 }
+  ],
+  "tags": [
+    "why luxury stores are empty",
+    "luxury retail psychology",
+    "scarcity marketing",
+    "brand pricing tricks",
+    "whitespace retail design",
+    "consumer psychology usa",
+    "how stores trick you",
+    "pricing strategy",
+    "business shorts"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#BusinessModels",
+    "#BrandSecrets",
+    "#Economics",
+    "#BusinessThings",
+    "#Shorts"
+  ],
+  "sources": [
+    "Sevilla, J., & Townsend, C. (2016). The Space-to-Product Ratio Effect: How Interstitial Space Influences Product Aesthetic Appeal and Purchase Intent. Journal of Marketing Research.",
+    "Kapferer, J.-N., & Bastien, V. The Luxury Strategy."
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_8e9b221da50b",
+    "seriesSlug": "brand-pricing-tricks",
+    "seriesTitle": "Brand Pricing Tricks",
+    "partNumber": 4,
+    "youtubePlaylistId": "PLNYd5nOqhEvw"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": []
+  }
+}

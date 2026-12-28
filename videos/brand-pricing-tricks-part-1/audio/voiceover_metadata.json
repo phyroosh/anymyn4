@@ -1,0 +1,30 @@
+{
+  "projectSlug": "brand-pricing-tricks-part-1",
+  "channelKey": "businessthingsxd",
+  "voicePreset": "koda_finance",
+  "provider": "gemini-tts",
+  "modelId": "gemini-3.8-flash-tts",
+  "voiceId": "en-us-koda",
+  "voiceName": "Koda \u2014 Direct and helpful, Medium-low pitch",
+  "style": "Speak in a warm, sharp, and conversational creator tone\u2014like unveiling an insider business secret directly to the viewer. Keep a brisk, tight, continuous pace with minimal pauses.",
+  "temperature": null,
+  "languageCode": "en-US",
+  "mimeType": "audio/wav",
+  "chunkCount": 1,
+  "scriptSource": "videos/brand-pricing-tricks-part-1/voiceover/elevenlabs_script.txt",
+  "scriptFingerprint": "138dbdfaec33af8ddf7609c6131a0c0ddc0d7b0b7de3da312cac8531d492d8f4",
+  "characterCount": 849,
+  "wordCount": 157,
+  "duration": 48.37,
+  "durationSec": 48.37,
+  "audioFormat": "mp3_44100_192",
+  "qc": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 48.37,
+    "sizeBytes": 1162388
+  },
+  "status": "ready",
+  "generatedAt": "2026-12-26T09:26:01.745061+00:00"
+}

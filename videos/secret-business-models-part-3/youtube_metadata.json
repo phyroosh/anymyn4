@@ -1,0 +1,132 @@
+{
+  "slug": "secret-business-models-part-3",
+  "channelKey": "businessthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-27T03:58:12.979Z",
+  "updatedAt": "2026-12-27T03:58:12.979Z",
+  "title": "How Gyms Make Money From People Who Quit",
+  "recommendedTitle": "How Gyms Make Money From People Who Quit",
+  "alternativeTitles": [
+    "The Silent Trap Behind Gyms Make Money From",
+    "How Gyms Make Money From Costs You 5x",
+    "Stop Guessing About Gyms Make Money From",
+    "Fix Gyms Make Money From in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "How Gyms Make Money From People Who Quit",
+      "charCount": 40,
+      "thumbnailHook": "EMPTY GYMS WIN",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind Gyms Make Money From",
+      "charCount": 43,
+      "thumbnailHook": "QUIETLY DRAINING YOU",
+      "rationale": "Triggers US/UK loss aversion\u2014viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How Gyms Make Money From Costs You 5x",
+      "charCount": 37,
+      "thumbnailHook": "5X MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About Gyms Make Money From",
+      "charCount": 40,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix Gyms Make Money From in 60 Seconds",
+      "charCount": 38,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "EMPTY GYMS WIN",
+  "engagementPrompt": "Quick question: What surprised you most about how this works\u2014and what should we break down next?",
+  "description": "Cheap gyms secretly hope most of their members never actually show up.\n\nSubscription gyms sell optimism and rely on forgetfulness\u2014check your actual visits per dollar each month.\n\n\ud83d\udcac Quick question: What surprised you most about how this works\u2014and what should we break down next?\n\nSERIES: Secret Business Models \u2014 Part 3\nPrevious Episode (Part 2): McDonald's Isn't a Burger Shop\u2014It's a Landlord (https://youtu.be/HeBOmcxItS4)\nUp Next: Part 4 in the Secret Business Models series\n\nTIMESTAMPS:\n00:00 Why Gyms Hate Crowds\n00:11 50 Machines vs 5,000 Passes\n00:21 The $10 Subscription Trap\n00:35 Visits Per Dollar Rule\n\nRESEARCH & DATA SOURCES:\n\u2022 DellaVigna, S., & Malmendier, U. (2006). Paying Not to Go to the Gym. American Economic Review.\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#BusinessModels #BrandSecrets #Economics #BusinessThings",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "Why Gyms Hate Crowds",
+      "sec": 0
+    },
+    {
+      "time": "00:11",
+      "title": "50 Machines vs 5,000 Passes",
+      "sec": 11
+    },
+    {
+      "time": "00:21",
+      "title": "The $10 Subscription Trap",
+      "sec": 21
+    },
+    {
+      "time": "00:35",
+      "title": "Visits Per Dollar Rule",
+      "sec": 35
+    }
+  ],
+  "tags": [
+    "how gyms make money",
+    "gym business model",
+    "subscription breakage",
+    "cheap gym membership",
+    "secret business models",
+    "how companies make money",
+    "gym economics usa",
+    "recurring revenue",
+    "business shorts"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#BusinessModels",
+    "#BrandSecrets",
+    "#Economics",
+    "#BusinessThings"
+  ],
+  "sources": [
+    "DellaVigna, S., & Malmendier, U. (2006). Paying Not to Go to the Gym. American Economic Review."
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_cabb8821f0f9",
+    "seriesSlug": "secret-business-models",
+    "seriesTitle": "Secret Business Models",
+    "episodeId": "ep_70debd261112",
+    "partNumber": 3,
+    "youtubePlaylistId": "PLSkHg6ozhAnE"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 40,
+      "aboveFoldLength": 70,
+      "tagsCount": 7,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

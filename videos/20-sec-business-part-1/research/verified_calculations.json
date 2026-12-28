@@ -1,0 +1,34 @@
+{
+  "episode": "20-sec-business-part-1",
+  "title": "Why Printers Are Cheap and Ink Costs Gold",
+  "model": "razor-and-blade",
+  "currency": "USD",
+  "illustrative_disclaimer": "Illustrative US retail benchmark modeled on entry-level inkjet printers (~$50) and small standard/combo replacement cartridges (~12 mL per $30 or ~24 mL combo for $60). Actual yields, volumes, and prices vary by brand and retailer.",
+  "constants": {
+    "ml_per_us_gallon": "3785.41"
+  },
+  "inputs": {
+    "printer_price_usd": "50.00",
+    "refill_combo_price_usd": "60.00",
+    "refill_combo_ml": "24.0",
+    "single_cartridge_price_usd": "30.00",
+    "single_cartridge_ml": "12.0",
+    "gas_price_per_gal_usd": "3.50"
+  },
+  "computed": {
+    "single_price_per_ml_usd": "2.50",
+    "combo_price_per_ml_usd": "2.50",
+    "price_per_us_gallon_usd": "9463.53",
+    "cartridges_per_gallon": "315.45",
+    "combo_packs_per_gallon": "157.73",
+    "four_combo_refills_usd": "240.00",
+    "total_cost_printer_plus_four_refills_usd": "290.00",
+    "ink_share_of_total_pct": "82.8",
+    "ink_vs_gas_multiple": "2703.9"
+  },
+  "assertions": {
+    "rate_matches": true,
+    "refill_exceeds_printer": true,
+    "over_9000_per_gallon": true
+  }
+}

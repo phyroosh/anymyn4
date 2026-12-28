@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 12,
-  "latestCompletedPart": 12,
-  "nextPartNumber": 13,
+  "producedCount": 15,
+  "latestCompletedPart": 15,
+  "nextPartNumber": 16,
   "youtubePlaylistId": null,
   "visualIdentityNotes": "Unified 3-luminance studio (Dark #080808 / Light #EBEBEB / Channel Accent), tactile physical metaphors, zero clutter",
   "narrativeIdentityNotes": "Curious 10-Year-Old standard, spoken delivery, retention-engineered open loops",
   "educationalRoadmap": [],
   "createdAt": "2026-12-03T08:22:00.896Z",
-  "updatedAt": "2026-12-26T07:21:58.664Z",
+  "updatedAt": "2026-12-28T12:28:10.198Z",
   "episodes": [
     {
       "episodeId": "ep_ad2d4ecd2c27",
@@ -67,7 +67,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-03T08:22:01.035Z",
-      "updatedAt": "2026-12-26T07:21:58.479Z",
+      "updatedAt": "2026-12-28T11:45:05.761Z",
       "completedAt": "2026-12-03T08:36:25.555Z"
     },
     {
@@ -108,7 +108,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-04T15:46:42.685Z",
-      "updatedAt": "2026-12-26T07:21:58.481Z",
+      "updatedAt": "2026-12-28T11:45:05.764Z",
       "completedAt": "2026-12-04T16:16:58.575Z"
     },
     {
@@ -149,7 +149,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-04T20:04:32.530Z",
-      "updatedAt": "2026-12-26T07:21:58.485Z",
+      "updatedAt": "2026-12-28T11:45:05.768Z",
       "completedAt": "2026-12-04T20:43:22.120Z"
     },
     {
@@ -190,7 +190,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-07T13:23:20.119Z",
-      "updatedAt": "2026-12-26T07:21:58.488Z",
+      "updatedAt": "2026-12-28T11:45:05.770Z",
       "completedAt": "2026-12-07T13:42:52.993Z"
     },
     {
@@ -231,7 +231,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-08T07:47:15.223Z",
-      "updatedAt": "2026-12-26T07:21:58.491Z",
+      "updatedAt": "2026-12-28T11:45:05.773Z",
       "completedAt": "2026-12-08T08:27:19.899Z"
     },
     {
@@ -278,7 +278,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T01:27:01.108Z",
-      "updatedAt": "2026-12-26T07:21:58.495Z",
+      "updatedAt": "2026-12-28T11:45:05.778Z",
       "completedAt": "2026-12-09T01:35:59.698Z"
     },
     {
@@ -325,7 +325,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T07:16:46.732Z",
-      "updatedAt": "2026-12-26T07:21:58.499Z",
+      "updatedAt": "2026-12-28T11:45:05.780Z",
       "completedAt": "2026-12-09T07:33:22.394Z"
     },
     {
@@ -372,7 +372,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T05:22:50.333Z",
-      "updatedAt": "2026-12-26T07:21:58.502Z",
+      "updatedAt": "2026-12-28T11:45:05.783Z",
       "completedAt": "2026-12-17T05:41:53.747Z"
     },
     {
@@ -419,7 +419,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T06:42:37.416Z",
-      "updatedAt": "2026-12-26T07:21:58.506Z",
+      "updatedAt": "2026-12-28T11:45:05.785Z",
       "completedAt": "2026-12-18T13:22:28.131Z"
     },
     {
@@ -460,7 +460,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-19T06:38:00.029Z",
-      "updatedAt": "2026-12-26T07:21:58.509Z",
+      "updatedAt": "2026-12-28T11:45:05.787Z",
       "completedAt": "2026-12-19T06:56:01.303Z"
     },
     {
@@ -501,7 +501,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-21T18:30:35Z",
-      "updatedAt": "2026-12-26T07:21:58.513Z",
+      "updatedAt": "2026-12-28T11:45:05.790Z",
       "completedAt": "2026-12-21T18:30:35Z"
     },
     {
@@ -546,8 +546,143 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T05:15:02.889Z",
-      "updatedAt": "2026-12-26T07:21:58.663Z",
+      "updatedAt": "2026-12-28T11:45:05.931Z",
       "completedAt": "2026-12-26T05:33:41.974Z"
+    },
+    {
+      "episodeId": "ep_4753af696583",
+      "seriesId": "ser_951b2db673fb",
+      "partNumber": 13,
+      "projectSlug": "lifethings-part-13",
+      "episodeTitle": "Why Being Almost First Hurts Most",
+      "centralTopic": "Counterfactual thinking and the Silver vs Bronze medal effect: why finishing second often feels worse than finishing third",
+      "uniqueAngle": "The Podium Brain Trick: silver compares up to gold ('almost won'), while bronze compares down to fourth ('almost got nothing')",
+      "hook": "Why do Olympic bronze winners often smile wider than silver winners who literally beat them?",
+      "mainTakeaway": "Happiness depends less on what you won than on what your brain compares it to—shift from 'almost lost' to 'almost missed.'",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/lifethings-part-13",
+      "artifacts": {
+        "scriptPath": "videos/lifethings-part-13/script/script.md",
+        "storyboardPath": "videos/lifethings-part-13/storyboard/storyboard.md",
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/lifethings-part-13/research/research_notes.md",
+          "videos/lifethings-part-13/research/verified_calculations.json",
+          "videos/lifethings-part-13/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/lifethings-part-13/research/verified_calculations.json",
+        "voiceoverPath": "videos/lifethings-part-13/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/lifethings-part-13/renders/lifethings_part_13_master.mp4",
+        "youtubeMetadataPath": "videos/lifethings-part-13/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "5mBqB_xGHdA",
+        "url": "https://youtu.be/5mBqB_xGHdA",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-26T13:06:43.002Z",
+      "updatedAt": "2026-12-28T11:45:06.076Z",
+      "completedAt": "2026-12-26T13:30:50.617Z"
+    },
+    {
+      "episodeId": "ep_59b1107daa07",
+      "seriesId": "ser_951b2db673fb",
+      "partNumber": 14,
+      "projectSlug": "lifethings-part-14",
+      "episodeTitle": "Why Winning Feels Boring After 20 Minutes",
+      "centralTopic": "Hedonic adaptation (Brickman, Coates & Janoff-Bulman 1978): why the brain quickly resets its happiness baseline after big wins or shiny buys, and how savoring experiences slows the reset",
+      "uniqueAngle": "Toy-first ELI10 story about the brain thermostat resetting happiness back to neutral",
+      "hook": "Your brain has a secret thermostat that steals the thrill out of winning surprisingly fast.",
+      "mainTakeaway": "Shiny stuff resets your joy meter fast—tiny varied experiences and sharing them keep joy alive longer.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/lifethings-part-14",
+      "artifacts": {
+        "scriptPath": "videos/lifethings-part-14/script/script.md",
+        "storyboardPath": "videos/lifethings-part-14/storyboard/storyboard.md",
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/lifethings-part-14/research/research_notes.md",
+          "videos/lifethings-part-14/research/verified_calculations.json",
+          "videos/lifethings-part-14/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/lifethings-part-14/research/verified_calculations.json",
+        "voiceoverPath": "videos/lifethings-part-14/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/lifethings-part-14/renders/lifethings_part_14_master.mp4",
+        "youtubeMetadataPath": "videos/lifethings-part-14/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "5sWMfY4z9Ak",
+        "url": "https://youtu.be/5sWMfY4z9Ak",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-27T03:32:29.136Z",
+      "updatedAt": "2026-12-28T11:45:06.217Z",
+      "completedAt": "2026-12-27T03:47:26.125Z"
+    },
+    {
+      "episodeId": "ep_4421d3e79100",
+      "seriesId": "ser_951b2db673fb",
+      "partNumber": 15,
+      "projectSlug": "lifethings-part-15",
+      "episodeTitle": "Why You Suddenly See New Words Everywhere",
+      "centralTopic": "The Frequency Illusion (Baader-Meinhof Phenomenon): selective attention plus confirmation bias makes newly noticed cars, phrases, or names seem to multiply overnight when only your filter changed",
+      "uniqueAngle": "",
+      "hook": "",
+      "mainTakeaway": "",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/lifethings-part-15",
+      "artifacts": {
+        "scriptPath": "videos/lifethings-part-15/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/lifethings-part-15/research/research_notes.md",
+          "videos/lifethings-part-15/research/verified_calculations.json",
+          "videos/lifethings-part-15/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/lifethings-part-15/research/verified_calculations.json",
+        "voiceoverPath": "videos/lifethings-part-15/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/lifethings-part-15/renders/lifethings-part-15-master.mp4",
+        "youtubeMetadataPath": "videos/lifethings-part-15/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "krSKE6ZLz-I",
+        "url": "https://youtu.be/krSKE6ZLz-I",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-28T11:28:20.224Z",
+      "updatedAt": "2026-12-28T12:28:10.196Z",
+      "completedAt": "2026-12-28T12:28:10.196Z"
     }
   ]
 }

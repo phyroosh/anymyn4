@@ -1,0 +1,31 @@
+{
+  "projectSlug": "how-ai-actually-works-part-3",
+  "channelKey": "techthingsxd",
+  "voicePreset": "arlo_self_improvement",
+  "provider": "gemini-tts",
+  "modelId": "gemini-3.8-flash-tts",
+  "apiKeySlot": "GEMINI_API_KEY_3",
+  "voiceId": "en-us-arlo",
+  "voiceName": "Arlo \u2014 Confident and clear, Deep pitch",
+  "style": "Speak in a grounded, sharp, and conversational tone\u2014like a smart tech creator decoding a secret behind your screen. Keep a brisk, tight, continuous pace with minimal pauses between sentences.",
+  "temperature": 2.0,
+  "languageCode": "en-US",
+  "mimeType": "audio/wav",
+  "chunkCount": 1,
+  "scriptSource": "videos/how-ai-actually-works-part-3/voiceover/elevenlabs_script.txt",
+  "scriptFingerprint": "ba25c377621a48386821eed012828c012ba6181c7a34711d414e06cdda92e709",
+  "characterCount": 849,
+  "wordCount": 155,
+  "duration": 52.93,
+  "durationSec": 52.93,
+  "audioFormat": "mp3_44100_192",
+  "qc": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 52.93,
+    "sizeBytes": 1272102
+  },
+  "status": "ready",
+  "generatedAt": "2026-12-27T03:49:40.614187+00:00"
+}

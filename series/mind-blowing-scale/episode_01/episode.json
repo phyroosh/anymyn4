@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_fb54b9bb1941",
+  "seriesSlug": "mind-blowing-scale",
+  "seriesTitle": "Mind-Blowing Scale",
+  "episodeId": "ep_06adb325da48",
+  "partNumber": 1,
+  "projectSlug": "mind-blowing-scale-part-1",
+  "episodeTitle": "Fold Paper 42 Times and You Reach the Moon",
+  "centralTopic": "Exponential doubling math: folding a 0.1 mm sheet of paper 42 times reaches ~439,805 km, past the Moon at ~384,400 km",
+  "uniqueAngle": "The Doubling Ladder: each fold doubles the entire stack instead of adding one sheet",
+  "hook": "How many times would you have to fold one thin sheet of paper... to touch the Moon?",
+  "mainTakeaway": "Exponential doubling feels tiny at first—then rockets past your imagination in just 42 steps.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/mind-blowing-scale-part-1",
+  "artifacts": {
+    "scriptPath": "videos/mind-blowing-scale-part-1/script/script.md",
+    "storyboardPath": "videos/mind-blowing-scale-part-1/storyboard/storyboard.md",
+    "retentionMapPath": "videos/mind-blowing-scale-part-1/retention_map.md",
+    "researchRecords": [
+      "videos/mind-blowing-scale-part-1/research/research_notes.md",
+      "videos/mind-blowing-scale-part-1/research/verified_calculations.json",
+      "videos/mind-blowing-scale-part-1/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/mind-blowing-scale-part-1/research/verified_calculations.json",
+    "voiceoverPath": "videos/mind-blowing-scale-part-1/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/mind-blowing-scale-part-1/renders/mind_blowing_scale_part_1_master.mp4",
+    "youtubeMetadataPath": "videos/mind-blowing-scale-part-1/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "p-YqykY_KPo",
+    "url": "https://youtu.be/p-YqykY_KPo",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLXe9orqdh8qs"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T09:09:23.075Z",
+  "updatedAt": "2026-12-28T11:45:07.732Z",
+  "completedAt": "2026-12-26T10:03:24.450Z"
+}

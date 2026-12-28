@@ -1,0 +1,9 @@
+{
+  "speed_of_sound_sea_level_mph": 767.0,
+  "air_molecules_per_cubic_inch": "4.10e+20",
+  "space_atoms_per_cubic_inch_approx": 82.0,
+  "density_ratio_air_to_space": "5.00e+18",
+  "mean_free_path_air_nm": 68,
+  "mean_free_path_space_miles_approx": "millions of miles",
+  "audible_sound_in_deep_space_db": 0.0
+}

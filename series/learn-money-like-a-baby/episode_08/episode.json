@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_d9c14b45546d",
+  "seriesSlug": "learn-money-like-a-baby",
+  "seriesTitle": "Learn Money Like a Baby",
+  "episodeId": "ep_064d8a9ac4ae",
+  "partNumber": 8,
+  "projectSlug": "learn-money-part-8",
+  "episodeTitle": "Why $1 Buys Half as Much Today",
+  "centralTopic": "Inflation and purchasing power using real US BLS CPI data: why prices rise slowly every year and a single dollar buys far less over 25 years",
+  "uniqueAngle": "The Shrinking Movie-Snack Basket: the exact same dollar bill stays crisp and green in your pocket, while the snacks it buys quietly shrink over decades",
+  "hook": "Keep a crisp dollar bill in a shoebox for twenty-five years and nobody steals a penny—yet half its power vanishes!",
+  "mainTakeaway": "Inflation quietly shrinks what cash buys each year, so money you park idle loses real power even if the number stays the same.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/learn-money-part-8",
+  "artifacts": {
+    "scriptPath": "videos/learn-money-part-8/script/script.md",
+    "storyboardPath": "videos/learn-money-part-8/storyboard/storyboard.md",
+    "retentionMapPath": "videos/learn-money-part-8/retention_map.md",
+    "researchRecords": [
+      "videos/learn-money-part-8/research/research_notes.md",
+      "videos/learn-money-part-8/research/verified_calculations.json",
+      "videos/learn-money-part-8/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/learn-money-part-8/research/verified_calculations.json",
+    "voiceoverPath": "videos/learn-money-part-8/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/learn-money-part-8/renders/learn_money_part_8_master.mp4",
+    "youtubeMetadataPath": "videos/learn-money-part-8/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "oAGaaVBE83g",
+    "url": "https://youtu.be/oAGaaVBE83g",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLFs56zZTGMT0"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T12:33:24.662Z",
+  "updatedAt": "2026-12-28T11:45:11.008Z",
+  "completedAt": "2026-12-26T12:54:09.497Z"
+}

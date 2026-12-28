@@ -1,0 +1,137 @@
+{
+  "slug": "20-sec-money-part-3",
+  "channelKey": "anymyn-finance",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T13:25:13.749Z",
+  "updatedAt": "2026-12-26T13:25:13.749Z",
+  "title": "Why a Stock Split Makes You Zero Extra Money",
+  "recommendedTitle": "Why a Stock Split Makes You Zero Extra Money",
+  "alternativeTitles": [
+    "Ten Times More Shares But No Extra Wealth?",
+    "The 10-for-1 Stock Split Illusion Explained",
+    "Stop Falling for the Stock Split Trap",
+    "Why a Stock Split Won't Make You Richer"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Why a Stock Split Makes You Zero Extra Money",
+      "charCount": 44,
+      "thumbnailHook": "THE PIZZA TRICK",
+      "rationale": "Challenges a common retail investing myth directly to capture immediate high-intent curiosity."
+    },
+    {
+      "angle": "Curiosity Gap",
+      "title": "Ten Times More Shares But No Extra Wealth?",
+      "charCount": 42,
+      "thumbnailHook": "MATH DOESNT LIE",
+      "rationale": "Poses an intriguing counter-intuitive paradox that forces viewers to watch the full loop."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "The 10-for-1 Stock Split Illusion Explained",
+      "charCount": 43,
+      "thumbnailHook": "EXACT SAME PIE",
+      "rationale": "Uses concrete financial terminology combined with visual phrasing to attract finance-curious audiences."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "Stop Falling for the Stock Split Trap",
+      "charCount": 37,
+      "thumbnailHook": "BIG MISTAKE",
+      "rationale": "Leverages protective urgency and fear of misunderstanding basic market mechanics."
+    },
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why a Stock Split Won't Make You Richer",
+      "charCount": 39,
+      "thumbnailHook": "HIDDEN MONEY LEAK",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    }
+  ],
+  "thumbnailHook": "THE PIZZA TRICK",
+  "engagementPrompt": "Which company do you think should announce a stock split next?",
+  "description": "Did you just get ten times richer overnight? Discover how forward stock splits like 10-for-1 really change share count without adding value.\n\nUnderstand the core market mechanics behind forward stock splits, market capitalization, and share price adjustments using simple analogies.\n\n💬 Which company do you think should announce a stock split next?\n\nSERIES: 20-Sec Money — Part 3\nPrevious Episode (Part 2): How a $1,000 Stock Turns Into $100 Overnight (https://youtu.be/MTn0yaLwKhQ)\nUp Next: Part 4 in the 20-Sec Money series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Official Economic and Financial Data Archives\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.\n\n#StockSplit #Investing #Finance #WallStreet",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "stock splits explained",
+    "how stock splits work",
+    "what is a stock split",
+    "market capitalization",
+    "investing for beginners",
+    "stock market basics",
+    "nvidia stock split",
+    "apple stock split",
+    "retail investing",
+    "personal finance",
+    "a stock split won t make",
+    "20-sec money",
+    "financial literacy",
+    "money management"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#StockSplit",
+    "#Investing",
+    "#Finance",
+    "#WallStreet"
+  ],
+  "sources": [
+    "Official Economic and Financial Data Archives"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_82ca5aeaf0e0",
+    "seriesSlug": "20-sec-money",
+    "seriesTitle": "20-Sec Money",
+    "episodeId": "ep_a18511e60995",
+    "partNumber": 3,
+    "youtubePlaylistId": null
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 44,
+      "aboveFoldLength": 140,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

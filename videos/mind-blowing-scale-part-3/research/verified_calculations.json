@@ -1,0 +1,12 @@
+{
+  "sun_diameter_miles": 864000.0,
+  "earth_diameter_miles": 7917.5,
+  "diameter_ratio": 109.1,
+  "volume_ratio_exact": 1299502.0,
+  "volume_ratio_spoken": "about 1.3 million",
+  "sphere_packing_factor": 0.74,
+  "solid_packed_earths_approx": 962255.0,
+  "demo_box_side": 10,
+  "demo_box_total_blocks": 1000,
+  "sun_share_of_solar_system_mass_pct": 99.86
+}

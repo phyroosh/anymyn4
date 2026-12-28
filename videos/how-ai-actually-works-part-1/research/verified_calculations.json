@@ -1,0 +1,45 @@
+{
+  "episode": "how-ai-actually-works-part-1",
+  "topic": "Next-token prediction in large language models",
+  "prompt": "The cat sat on the ___",
+  "is_illustrative": true,
+  "distribution": [
+    {
+      "token": "mat",
+      "probability_pct": 62,
+      "featured_on_screen": true
+    },
+    {
+      "token": "couch",
+      "probability_pct": 21,
+      "featured_on_screen": true
+    },
+    {
+      "token": "other (floor, bed, etc.)",
+      "probability_pct": 16,
+      "featured_on_screen": false
+    },
+    {
+      "token": "moon",
+      "probability_pct": 1,
+      "featured_on_screen": true
+    }
+  ],
+  "total_probability_pct": 100,
+  "featured_probability_sum_pct": 84,
+  "other_tokens_remainder_pct": 16,
+  "checks": {
+    "sums_to_100": true,
+    "monotone_featured": true,
+    "positive_entries": true
+  },
+  "pacing_estimate": {
+    "target_word_count": 132,
+    "est_duration_low_s": 49.8,
+    "est_duration_high_s": 56.2,
+    "target_window_s": [
+      48,
+      58
+    ]
+  }
+}

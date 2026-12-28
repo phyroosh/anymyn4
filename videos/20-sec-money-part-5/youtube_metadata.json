@@ -1,0 +1,112 @@
+{
+  "slug": "20-sec-money-part-5",
+  "channelKey": "anymyn-finance",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-28T11:30:00.000Z",
+  "updatedAt": "2026-12-28T11:30:00.000Z",
+  "title": "Why a 50% Loss Needs a 100% Gain to Break Even",
+  "recommendedTitle": "Why a 50% Loss Needs a 100% Gain to Break Even",
+  "alternativeTitles": [
+    "Down 50%, Up 50% Does NOT Equal Zero",
+    "The Brutal Math of Losing 50%",
+    "Why Losses Always Hit Harder Than Gains",
+    "The $100 → $50 → $75 Stock Market Trap"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why a 50% Loss Needs a 100% Gain to Break Even",
+      "charCount": 46,
+      "thumbnailHook": "-50% NEEDS +100%",
+      "rationale": "Front-loads the iconic asymmetric math paradox in under 50 characters."
+    },
+    {
+      "angle": "Myth Buster",
+      "title": "Down 50%, Up 50% Does NOT Equal Zero",
+      "charCount": 37,
+      "thumbnailHook": "STILL DOWN $25",
+      "rationale": "Directly contradicts intuitive linear math for fast Shorts retention."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Brutal Math of Losing 50%",
+      "charCount": 29,
+      "thumbnailHook": "LOSS MATH",
+      "rationale": "Crisp loss-aversion framing for retail investors."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "The $100 → $50 → $75 Stock Market Trap",
+      "charCount": 38,
+      "thumbnailHook": "MISSING $25",
+      "rationale": "Visual number sequence makes the paradox instantly legible."
+    },
+    {
+      "angle": "Universal Rule",
+      "title": "Why Losses Always Hit Harder Than Gains",
+      "charCount": 39,
+      "thumbnailHook": "DOUBLE BACK",
+      "rationale": "Memorable rule-of-thumb investors carry forever."
+    }
+  ],
+  "thumbnailHook": "-50% NEEDS +100%",
+  "engagementPrompt": "Quick question: What's the biggest drawdown you've ever held through?",
+  "description": "Drop 50% from $100 and you're at $50. Gain 50% back and you only hit $75—still down $25.\n\nBecause percentage gains apply to a smaller pile, you need a full +100% double just to break even.\n\n💬 Quick question: What's the biggest drawdown you've ever held through?\n\nSERIES: 20-Sec Money — Part 5\nPrevious Episode (Part 4): Why Dividends Drop the Stock Price (https://youtu.be/3POM38FXV6w)\nUp Next: Part 6 in the 20-Sec Money series\n\nTIMESTAMPS:\n00:00 The -50% / +50% Paradox\n00:06 $100 Drops to $50\n00:11 +50% Only Reaches $75\n00:17 Why You Need +100%\n\nRESEARCH & DATA SOURCES:\n• Standard financial mathematics: drawdown recovery G = L / (1 - L)\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.\n\n#Investing #StockMarket #MoneyMath #Shorts #ANYMYN",
+  "chapters": [
+    { "time": "00:00", "title": "The -50% / +50% Paradox", "sec": 0 },
+    { "time": "00:06", "title": "$100 Drops to $50", "sec": 6 },
+    { "time": "00:11", "title": "+50% Only Reaches $75", "sec": 11 },
+    { "time": "00:17", "title": "Why You Need +100%", "sec": 17 }
+  ],
+  "tags": [
+    "50 loss needs 100 gain",
+    "drawdown recovery math",
+    "stock market math",
+    "investing for beginners",
+    "asymmetric risk reward",
+    "why losses hurt more",
+    "personal finance",
+    "investing",
+    "financial literacy",
+    "shorts"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#Investing",
+    "#StockMarket",
+    "#MoneyMath",
+    "#Shorts",
+    "#ANYMYN"
+  ],
+  "sources": [
+    "Standard financial mathematics: drawdown recovery G = L / (1 - L)"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.",
+  "isSynthetic": true,
+  "generatorMode": "agent_v2",
+  "series": {
+    "seriesId": "ser_82ca5aeaf0e0",
+    "seriesSlug": "20-sec-money",
+    "seriesTitle": "20-Sec Money",
+    "episodeId": "ep_c616ca381999",
+    "partNumber": 5,
+    "youtubePlaylistId": null
+  },
+  "scheduledIst": "Wed, Dec 30, 2026, 8:30 AM IST",
+  "qualityAudit": {
+    "passed": true,
+    "score": 98,
+    "issues": [],
+    "warnings": []
+  }
+}

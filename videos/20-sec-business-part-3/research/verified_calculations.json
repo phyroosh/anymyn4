@@ -1,0 +1,26 @@
+{
+  "slug": "20-sec-business-part-3",
+  "assumptions": {
+    "mug_price_usd": 20.0,
+    "candle_price_usd": 15.0,
+    "shipping_fee_usd": 6.0,
+    "free_shipping_minimum_usd": 35.0,
+    "actual_shipping_and_pack_cost_usd": 6.0,
+    "illustrative_cogs_rate": 0.4
+  },
+  "shopper_comparison": {
+    "pay_shipping_total_usd": 26.0,
+    "bundle_for_free_shipping_total_usd": 35.0,
+    "extra_item_added_usd": 15.0,
+    "net_extra_cash_spent_usd": 9.0
+  },
+  "store_unit_economics": {
+    "mug_cogs_usd": 8.0,
+    "candle_cogs_usd": 6.0,
+    "profit_if_store_absorbs_shipping_usd": 6.0,
+    "profit_if_shopper_pays_shipping_usd": 12.0,
+    "profit_if_shopper_hits_35_min_usd": 15.0,
+    "profit_gain_vs_absorbed_usd": 9.0,
+    "profit_gain_vs_paid_shipping_usd": 3.0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "projectSlug": "what-if-physics-part-3",
+  "channelKey": "spacethingsxd",
+  "voicePreset": "arlo_self_improvement",
+  "provider": "gemini-tts",
+  "modelId": "gemini-3.8-flash-tts",
+  "apiKeySlot": "GEMINI_API_KEY",
+  "voiceId": "en-us-arlo",
+  "voiceName": "Arlo \u2014 Confident and clear, Deep pitch",
+  "style": "Speak in a grounded, curious, and wonder-filled tone\u2014like showing a friend a mind-bending space fact that makes them pause. Keep a brisk, tight, continuous flow.",
+  "temperature": 2.0,
+  "languageCode": "en-US",
+  "mimeType": "audio/wav",
+  "chunkCount": 1,
+  "scriptSource": "videos/what-if-physics-part-3/voiceover/elevenlabs_script.txt",
+  "scriptFingerprint": "eba6e5e2101d1ac97c485c7e0e40e2b9382f21d4460b64be13288a3f61d81fcc",
+  "characterCount": 696,
+  "wordCount": 127,
+  "duration": 49.34,
+  "durationSec": 49.34,
+  "audioFormat": "mp3_44100_192",
+  "qc": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 49.34,
+    "sizeBytes": 1185585
+  },
+  "status": "ready",
+  "generatedAt": "2026-12-28T11:11:56.420554+00:00"
+}

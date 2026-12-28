@@ -1,0 +1,27 @@
+{
+  "source": "NASA NSSDC Planetary Fact Sheet - Venus",
+  "source_url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+  "venus_sidereal_rotation_days_signed": -243.025,
+  "venus_sidereal_rotation_days": 243.025,
+  "venus_sidereal_rotation_rounded": 243,
+  "venus_orbital_period_days": 224.701,
+  "venus_orbital_period_rounded": 225,
+  "difference_days_exact": 18.324,
+  "difference_days_rounded": 18,
+  "venus_solar_day_days_computed": 116.75,
+  "venus_solar_day_days_nasa": 116.75,
+  "spin_to_year_ratio": 1.082,
+  "spin_percent_complete_at_one_year": 92.5,
+  "spin_degrees_complete_at_one_year": 332.9,
+  "spin_degrees_remaining_at_one_year": 27.1,
+  "retrograde_spin": true,
+  "earth_comparison": {
+    "earth_rotation_hours": 23.934,
+    "earth_orbital_period_days": 365.256
+  },
+  "checks": {
+    "spin_longer_than_year": true,
+    "difference_is_18_days_rounded": true,
+    "solar_day_matches_nasa_within_0_1": true
+  }
+}

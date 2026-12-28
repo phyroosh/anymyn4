@@ -1,0 +1,137 @@
+{
+  "slug": "20-sec-business-part-1",
+  "channelKey": "businessthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T10:07:09.360Z",
+  "updatedAt": "2026-12-26T10:07:09.360Z",
+  "title": "This ink costs $9,463 a gallon",
+  "recommendedTitle": "This ink costs $9,463 a gallon",
+  "alternativeTitles": [
+    "Why printers cost less than ink",
+    "The dirty secret of cheap printers",
+    "Never buy a printer until you do this",
+    "The biggest printer scam in retail"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why printers cost less than ink",
+      "charCount": 31,
+      "thumbnailHook": "$9,000 GALLON",
+      "rationale": "Leverages immediate cognitive dissonance between a cheap device and its expensive consumable to stop fast-scrolling US viewers."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "This ink costs $9,463 a gallon",
+      "charCount": 30,
+      "thumbnailHook": "THE PRINTER TRAP",
+      "rationale": "Uses a shockingly precise, high-stakes dollar amount to trigger instant disbelief and high average view duration."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "The dirty secret of cheap printers",
+      "charCount": 34,
+      "thumbnailHook": "NEVER BUY THIS",
+      "rationale": "Frames standard corporate pricing mechanics as an insider trick, driving high click-through rates from Western audiences."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Never buy a printer until you do this",
+      "charCount": 37,
+      "thumbnailHook": "CHECK THE INK",
+      "rationale": "Presents a direct, urgent warning that compels viewers to watch the full 30 seconds to avoid a costly mistake."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The biggest printer scam in retail",
+      "charCount": 34,
+      "thumbnailHook": "HUGE RIP OFF",
+      "rationale": "Taps into consumer frustration over recurring expenses to maximize emotional engagement and comment velocity."
+    }
+  ],
+  "thumbnailHook": "THE PRINTER TRAP",
+  "engagementPrompt": "What is the worst product trap you have ever fallen for?",
+  "description": "Ever wonder why brand-new inkjet printers are practically given away while replacement cartridges cost a fortune? Discover the brilliant razor-and-blade business model that turns everyday office supplies into a liquid goldmine.\n\nExposing the razor-and-blade pricing strategy behind cheap consumer printers and high-margin ink cartridges using real retail math.\n\n💬 What is the worst product trap you have ever fallen for?\n\nSERIES: 20-Sec Business — Part 1\nUp Next: Part 2 in the 20-Sec Business series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Public Company Filings (10-K), Earnings Reports & Industry Research\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#businessstrategy #entrepreneurship #business #marketing",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "razor and blade business model",
+    "why printer ink is so expensive",
+    "business strategy explained",
+    "smart business models",
+    "printer business model",
+    "hidden business costs",
+    "consumer traps",
+    "retail pricing strategies",
+    "business case studies",
+    "office supply secrets",
+    "printers are cheap and ink",
+    "20-sec business",
+    "business models",
+    "how companies make money"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#businessstrategy",
+    "#entrepreneurship",
+    "#business",
+    "#marketing"
+  ],
+  "sources": [
+    "Public Company Filings (10-K), Earnings Reports & Industry Research"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_6461be570f4d",
+    "seriesSlug": "20-sec-business",
+    "seriesTitle": "20-Sec Business",
+    "episodeId": "ep_4b424efbaae2",
+    "partNumber": 1,
+    "youtubePlaylistId": "PLRmGj6Y2T21A"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 30,
+      "aboveFoldLength": 227,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

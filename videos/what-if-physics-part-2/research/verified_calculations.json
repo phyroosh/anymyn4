@@ -1,0 +1,23 @@
+{
+  "episode": "what-if-physics-part-2",
+  "constants": {
+    "G_m3_kg_s2": 6.6743e-11,
+    "M_earth_kg": 5.972168e+24,
+    "R_earth_m": 6371000.0,
+    "surface_gravity_ms2": 9.8202
+  },
+  "uniform_density_model": {
+    "omega_rad_s": 0.00124153,
+    "one_way_seconds": 2530.42,
+    "one_way_minutes": 42.17,
+    "round_trip_minutes": 84.35,
+    "max_speed_center_ms": 7909.79,
+    "max_speed_center_kmh": 28475.3,
+    "max_speed_center_mph": 17693.7
+  },
+  "prem_realistic_model": {
+    "one_way_seconds": 2291.0,
+    "one_way_minutes": 38.18,
+    "note": "Klotz (2015) Am. J. Phys. 83, 231 \u2014 dense iron core speeds up fall by ~4 min vs uniform sphere."
+  }
+}

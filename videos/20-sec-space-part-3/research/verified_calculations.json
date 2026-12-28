@@ -1,0 +1,11 @@
+{
+  "iss_altitude_miles": 253.5,
+  "surface_gravity_m_s2": 9.82,
+  "iss_gravity_m_s2": 8.67,
+  "iss_gravity_percent_of_surface": 88.3,
+  "orbital_speed_mph": 17153.0,
+  "orbital_speed_miles_per_sec": 4.76,
+  "gravity_drop_per_sec_ft": 14.2,
+  "earth_curve_drop_per_sec_ft": 14.2,
+  "orbit_period_min": 92.6
+}

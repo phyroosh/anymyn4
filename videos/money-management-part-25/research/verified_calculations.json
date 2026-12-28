@@ -1,0 +1,33 @@
+{
+  "slug": "money-management-part-25",
+  "topic": "Grocery unit-price shelf labels and the fake bulk trap",
+  "small_box": {
+    "weight_oz": 10.0,
+    "price_usd": 3.0,
+    "unit_price_per_oz_usd": 0.3
+  },
+  "two_small_boxes": {
+    "weight_oz": 20.0,
+    "price_usd": 6.0,
+    "unit_price_per_oz_usd": 0.3
+  },
+  "family_size_box": {
+    "weight_oz": 18.0,
+    "price_usd": 6.3,
+    "unit_price_per_oz_usd": 0.35
+  },
+  "comparison": {
+    "family_box_extra_cost_per_oz_usd": 0.05,
+    "family_box_pct_more_per_oz": 16.67,
+    "two_small_extra_food_oz": 2.0,
+    "two_small_savings_usd": 0.3
+  },
+  "shrinkage_check": {
+    "old_weight_oz": 20.0,
+    "new_weight_oz": 18.0,
+    "same_price_usd": 6.3,
+    "old_unit_usd": 0.315,
+    "new_unit_usd": 0.35,
+    "hidden_price_jump_pct": 11.11
+  }
+}

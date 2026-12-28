@@ -1,0 +1,37 @@
+{
+  "episode": "mind-blowing-scale-part-2",
+  "constants": {
+    "seconds_per_day": 86400,
+    "seconds_per_julian_year": 31557600.0,
+    "seconds_per_common_year": 31536000
+  },
+  "million": {
+    "label": "1 Million",
+    "seconds": 1000000,
+    "days": 11.5741,
+    "weeks": 1.6534,
+    "years_julian_365_25": 0.0317,
+    "years_common_365": 0.0317
+  },
+  "billion": {
+    "label": "1 Billion",
+    "seconds": 1000000000,
+    "days": 11574.0741,
+    "weeks": 1653.4392,
+    "years_julian_365_25": 31.6881,
+    "years_common_365": 31.7098
+  },
+  "trillion": {
+    "label": "1 Trillion",
+    "seconds": 1000000000000,
+    "days": 11574074.0741,
+    "weeks": 1653439.1534,
+    "years_julian_365_25": 31688.0878,
+    "years_common_365": 31709.792
+  },
+  "ratios": {
+    "billion_to_million": 1000,
+    "trillion_to_billion": 1000,
+    "trillion_to_million": 1000000
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "slug": "secret-business-models-part-1",
+  "channelKey": "businessthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T10:05:31.548Z",
+  "updatedAt": "2026-12-26T10:05:31.548Z",
+  "title": "Airlines Aren't Travel Companies—They're Banks",
+  "recommendedTitle": "Airlines Aren't Travel Companies—They're Banks",
+  "alternativeTitles": [
+    "The Silent Trap Behind Airlines Aren't Travel Companies",
+    "How Airlines Aren't Travel Companies—They're Costs You 5x",
+    "Stop Guessing About Airlines Aren't Travel Companies—They're",
+    "Fix Airlines Aren't Travel Companies—They're in 60 Seconds"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Airlines Aren't Travel Companies—They're Banks",
+      "charCount": 46,
+      "thumbnailHook": "BRAIN GLITCH",
+      "rationale": "Front-loads the core paradox inside the first 50 characters so mobile and Shorts feeds cannot truncate the hook."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "The Silent Trap Behind Airlines Aren't Travel Companies",
+      "charCount": 55,
+      "thumbnailHook": "QUIETLY DRAINING YOU",
+      "rationale": "Triggers US/UK loss aversion—viewers click faster to protect money, time, or focus than to gain an abstract tip."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How Airlines Aren't Travel Companies—They're Costs You 5x",
+      "charCount": 57,
+      "thumbnailHook": "5X MISTAKE",
+      "rationale": "Anchors an abstract lesson to a concrete number, signaling real evidence rather than generic advice."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Stop Guessing About Airlines Aren't Travel Companies—They're",
+      "charCount": 60,
+      "thumbnailHook": "YOU WERE LIED TO",
+      "rationale": "Pattern-interrupts conventional wisdom in US/UK browse feeds with an anti-guru, myth-busting frame."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Fix Airlines Aren't Travel Companies—They're in 60 Seconds",
+      "charCount": 58,
+      "thumbnailHook": "1 SIMPLE RULE",
+      "rationale": "Combines immediate utility with a clear low-friction payoff promise to lift both browse CTR and stayed-to-watch."
+    }
+  ],
+  "thumbnailHook": "BRAIN GLITCH",
+  "engagementPrompt": "Quick question: What surprised you most about how this works—and what should we break down next?",
+  "description": "Think airlines make their real money flying planes? Nope—they're giant points banks with wings attached.\n\nAlways look past the front-door product—the biggest profits often hide in the membership or points engine.\n\n💬 Quick question: What surprised you most about how this works—and what should we break down next?\n\nSERIES: Secret Business Models — Part 1\nUp Next: Part 2 in the Secret Business Models series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n• Delta Air Lines, Inc. FY2024 Form 10-K (SEC)\n• 2020 Pandemic Loyalty Program Appraisals (SEC / Credit Filings)\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#BusinessModels #BrandSecrets #Economics #BusinessThings",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "secret business models",
+    "business models",
+    "how companies make money",
+    "brand secrets",
+    "pricing tricks",
+    "business shorts"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#BusinessModels",
+    "#BrandSecrets",
+    "#Economics",
+    "#BusinessThings"
+  ],
+  "sources": [
+    "Delta Air Lines, Inc. FY2024 Form 10-K (SEC)",
+    "2020 Pandemic Loyalty Program Appraisals (SEC / Credit Filings)"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_cabb8821f0f9",
+    "seriesSlug": "secret-business-models",
+    "seriesTitle": "Secret Business Models",
+    "episodeId": "ep_4281aad1e4c0",
+    "partNumber": 1,
+    "youtubePlaylistId": "PLSkHg6ozhAnE"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 46,
+      "aboveFoldLength": 104,
+      "tagsCount": 6,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

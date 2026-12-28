@@ -1,0 +1,24 @@
+{
+  "episode": "how-ai-actually-works-part-3",
+  "title": "Why AI Sounds Sure Even When It Is Wrong",
+  "core_mechanism": {
+    "optimizes_for": "smooth, believable next-word probability",
+    "base_model_fact_lookups": 0,
+    "librarian_fact_lookups": 2,
+    "illustrative_next_word_score": 0.88,
+    "why_tone_stays_calm": "Grammar style and confidence phrasing are learned separately from truth verification."
+  },
+  "compounding_error_example": {
+    "per_claim_accuracy": 0.9,
+    "claims_in_paragraph": 5,
+    "all_five_correct_pct": 59.0,
+    "at_least_one_wrong_pct": 41.0
+  },
+  "high_risk_details_to_verify": [
+    "names",
+    "dates",
+    "numbers",
+    "links",
+    "quotes"
+  ]
+}

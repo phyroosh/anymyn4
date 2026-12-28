@@ -1,0 +1,19 @@
+{
+  "slug": "brand-pricing-tricks-part-4",
+  "wall_comparison": {
+    "wall_width_ft": 10,
+    "discount_bags_on_wall": 40,
+    "discount_price_per_bag_usd": 30.0,
+    "discount_wall_total_usd": 1200.0,
+    "discount_ft_per_bag": 0.25,
+    "luxury_bags_on_wall": 1,
+    "luxury_price_per_bag_usd": 1500.0,
+    "luxury_wall_total_usd": 1500.0,
+    "luxury_ft_per_bag": 10.0
+  },
+  "ratios": {
+    "fewer_items_ratio": 40.0,
+    "price_multiplier": 50.0,
+    "luxury_wall_revenue_premium_usd": 300.0
+  }
+}

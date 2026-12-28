@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_8454e312fc2e",
+  "seriesSlug": "hidden-privacy-traps",
+  "seriesTitle": "Hidden Privacy Traps",
+  "episodeId": "ep_42742ac5a0eb",
+  "partNumber": 4,
+  "projectSlug": "hidden-privacy-traps-part-4",
+  "episodeTitle": "Why Random QR Codes Can Hijack Your Phone",
+  "centralTopic": "QR code phishing (quishing) sticker swaps on restaurant menus and parking meters, why your camera cannot tell real from fake, and the 2-second URL preview check that stops it",
+  "uniqueAngle": "",
+  "hook": "",
+  "mainTakeaway": "",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/hidden-privacy-traps-part-4",
+  "artifacts": {
+    "scriptPath": "videos/hidden-privacy-traps-part-4/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/hidden-privacy-traps-part-4/research/research_notes.md",
+      "videos/hidden-privacy-traps-part-4/research/verified_calculations.json",
+      "videos/hidden-privacy-traps-part-4/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/hidden-privacy-traps-part-4/research/verified_calculations.json",
+    "voiceoverPath": "videos/hidden-privacy-traps-part-4/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/hidden-privacy-traps-part-4/renders/hidden-privacy-traps-part-4-master.mp4",
+    "youtubeMetadataPath": "videos/hidden-privacy-traps-part-4/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "jVMkC1NDfcU",
+    "url": "https://youtu.be/jVMkC1NDfcU",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLJY8w6ajZ_TI"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-28T11:28:20.589Z",
+  "updatedAt": "2026-12-28T12:28:11.610Z",
+  "completedAt": "2026-12-28T12:28:11.610Z"
+}

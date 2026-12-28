@@ -1,0 +1,65 @@
+{
+  "slug": "what-if-physics-part-4",
+  "channelKey": "spacethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "title": "What If the Sun Disappeared Right This Second?",
+  "recommendedTitle": "What If the Sun Disappeared Right This Second?",
+  "alternativeTitles": [
+    "Why You Wouldn't Notice the Sun Vanish for 8 Minutes",
+    "Earth Would Orbit a Ghost Sun for 8:20",
+    "Gravity Has a Speed Limit Too",
+    "8 Minutes 20 Seconds Until Lights Out"
+  ],
+  "thumbnailHook": "8:20 LEFT",
+  "engagementPrompt": "Quick question: What would you do in those final 8 minutes—and what physics myth should we test next?",
+  "description": "If the Sun vanished right this second, you wouldn't even notice for over eight minutes.\n\nBoth light and gravity obey the exact same cosmic speed limit—so Earth would stay bright and keep orbiting a ghost Sun for 8 minutes and 20 seconds before sudden darkness and shooting off in a straight line at 67,000 mph.\n\n💬 Quick question: What would you do in those final 8 minutes—and what physics myth should we test next?\n\nSERIES: What If Physics — Part 4\nPrevious Episode (Part 3): Why Space Is Silent Even in Giant Explosions\nUp Next: Part 5 in the What If Physics series\n\nTIMESTAMPS:\n00:00 Sun Vanishes Right Now\n00:08 93 Million Miles Away\n00:16 8 Minutes 20 Seconds\n00:24 Gravity's Speed Limit\n00:32 Ghost Sun Orbit & Launch\n\nRESEARCH & DATA SOURCES:\n• NASA Planetary Fact Sheet — 1 AU (92,955,807 miles) & Earth Orbital Speed (~66,616 mph)\n• General Relativity / GW170817 — Speed of Gravity Equals Speed of Light\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#SpaceScale #Physics #ScienceShorts #SpaceThings",
+  "chapters": [
+    { "time": "00:00", "title": "Sun Vanishes Right Now", "sec": 0 },
+    { "time": "00:08", "title": "93 Million Miles Away", "sec": 8 },
+    { "time": "00:16", "title": "8 Minutes 20 Seconds", "sec": 16 },
+    { "time": "00:24", "title": "Gravity's Speed Limit", "sec": 24 },
+    { "time": "00:32", "title": "Ghost Sun Orbit & Launch", "sec": 32 }
+  ],
+  "tags": [
+    "what if the sun disappeared",
+    "sun vanished right now",
+    "8 minutes 20 seconds light",
+    "speed of gravity",
+    "earth orbital speed mph",
+    "what if physics",
+    "space facts",
+    "science shorts",
+    "physics explained"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#SpaceScale",
+    "#Physics",
+    "#ScienceShorts",
+    "#SpaceThings"
+  ],
+  "sources": [
+    "NASA Planetary Fact Sheet — 1 AU (92,955,807 miles) & Earth Orbital Speed (~66,616 mph)",
+    "General Relativity / GW170817 — Speed of Gravity Equals Speed of Light"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_bf3b77798c57",
+    "seriesSlug": "what-if-physics",
+    "seriesTitle": "What If Physics",
+    "partNumber": 4,
+    "youtubePlaylistId": "PLT3ZhG1YIzws"
+  }
+}

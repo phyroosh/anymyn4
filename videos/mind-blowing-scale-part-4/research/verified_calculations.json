@@ -1,0 +1,13 @@
+{
+  "proton_diameter_m": 1.68e-15,
+  "hydrogen_diameter_m": 1.06e-10,
+  "hydrogen_diameter_ratio": 63095.2,
+  "hydrogen_nucleus_volume_fraction": 3.98116566024302e-15,
+  "hydrogen_empty_percent": 99.9999999999996,
+  "classic_ratio": 100000,
+  "classic_empty_percent_display": "99.9999999%+",
+  "stadium_analogy_note": "If a nucleus is a marble on the 50-yard line, outer electrons reach the upper bleachers (for heavy atoms) or hundreds of yards beyond (for hydrogen).",
+  "scaled_hydrogen_width_m": 1009.5,
+  "scaled_heavy_atom_width_m": 240.0,
+  "math_checked": true
+}

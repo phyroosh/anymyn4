@@ -1,0 +1,13 @@
+{
+  "slug": "hidden-privacy-traps-part-4",
+  "metrics": {
+    "url_preview_check_seconds": 2,
+    "human_visual_qr_readability_percent": 0,
+    "typical_sticker_cost_cents": 5,
+    "example_real_domain": "citypark.gov",
+    "example_fake_domain": "citypark-pay.xyz",
+    "estimated_script_words": 116,
+    "estimated_duration_sec_at_155wpm": 44.9
+  },
+  "verified": true
+}

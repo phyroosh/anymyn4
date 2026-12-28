@@ -1,0 +1,31 @@
+{
+  "source": "McDonald's Corporation FY2024 Form 10-K (year ended December 31, 2024)",
+  "total_restaurants_worldwide": 43477,
+  "franchised_share_pct_reported": 95.0,
+  "revenues_usd_millions": {
+    "total_revenues": 25920,
+    "franchised_revenues": 15715,
+    "franchised_rents": 10017,
+    "franchised_royalties": 5606,
+    "franchised_initial_fees_other": 92,
+    "company_operated_sales": 9782,
+    "other_revenues": 423
+  },
+  "ratios": {
+    "franchised_share_of_total_rev_pct": 60.6,
+    "rent_share_of_franchised_rev_pct": 63.7,
+    "rent_share_of_total_rev_pct": 38.6,
+    "rent_vs_company_sales_diff_m": 235,
+    "company_operated_share_of_total_rev_pct": 37.7
+  },
+  "margins": {
+    "franchised_occupancy_expenses_m": 2536,
+    "franchised_margin_m": 13179,
+    "franchised_margin_pct": 83.9,
+    "company_operated_margin_m": 1447,
+    "company_operated_margin_pct": 14.8,
+    "total_restaurant_margin_m": 14626,
+    "franchised_share_of_margin_dollars_pct": 90.1
+  },
+  "assertions_passed": true
+}

@@ -1,0 +1,66 @@
+{
+  "source": "US Bureau of Labor Statistics (BLS) CPI-U Annual Averages (1982-84=100)",
+  "cpi": {
+    "1999": "166.6",
+    "2000": "172.2",
+    "2024": "313.689",
+    "2025": "321.943"
+  },
+  "window_2000_to_2025": {
+    "years": 25,
+    "priceMultiplier": "1.87",
+    "priceOf2000OneDollarBasketIn2025": "$1.87",
+    "purchasingPowerOfIdleDollar": "$0.53",
+    "purchasingPowerCents": 53,
+    "powerLossPercent": "46.51",
+    "impliedAnnualInflationPct": 2.53,
+    "snackBasketRemainingPct": "53.5"
+  },
+  "crossCheck_1999_to_2025": {
+    "years": 26,
+    "priceMultiplier": "1.93",
+    "purchasingPowerOfIdleDollar": "$0.52"
+  },
+  "ruleOfThumb_3pct_25y": {
+    "priceMultiplier": "2.09",
+    "purchasingPower": "$0.48"
+  },
+  "compoundingCurve": [
+    {
+      "year": 2000,
+      "yearsElapsed": 0,
+      "priceOfOldDollar": 1.0,
+      "realValueOfDollar": 1.0
+    },
+    {
+      "year": 2005,
+      "yearsElapsed": 5,
+      "priceOfOldDollar": 1.13,
+      "realValueOfDollar": 0.88
+    },
+    {
+      "year": 2010,
+      "yearsElapsed": 10,
+      "priceOfOldDollar": 1.28,
+      "realValueOfDollar": 0.78
+    },
+    {
+      "year": 2015,
+      "yearsElapsed": 15,
+      "priceOfOldDollar": 1.46,
+      "realValueOfDollar": 0.69
+    },
+    {
+      "year": 2020,
+      "yearsElapsed": 20,
+      "priceOfOldDollar": 1.65,
+      "realValueOfDollar": 0.61
+    },
+    {
+      "year": 2025,
+      "yearsElapsed": 25,
+      "priceOfOldDollar": 1.87,
+      "realValueOfDollar": 0.53
+    }
+  ]
+}

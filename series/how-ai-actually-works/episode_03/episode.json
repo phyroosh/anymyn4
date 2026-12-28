@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_64b4274f5024",
+  "seriesSlug": "how-ai-actually-works",
+  "seriesTitle": "How AI Actually Works",
+  "episodeId": "ep_3937232ed89e",
+  "partNumber": 3,
+  "projectSlug": "how-ai-actually-works-part-3",
+  "episodeTitle": "Why AI Sounds Sure Even When It Is Wrong",
+  "centralTopic": "AI hallucinations explained simply: language models optimize for smooth believable word patterns rather than looking up truth in a checked vault, decoupling tone confidence from factual accuracy",
+  "uniqueAngle": "Kitchen-table analogy comparing a fast improv storyteller to a librarian checking real books",
+  "hook": "AI can tell you a total lie in the exact same calm voice it uses for real facts.",
+  "mainTakeaway": "Smooth writing is not proof of truth—always double-check names, dates, and numbers from AI.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/how-ai-actually-works-part-3",
+  "artifacts": {
+    "scriptPath": "videos/how-ai-actually-works-part-3/script/script.md",
+    "storyboardPath": "videos/how-ai-actually-works-part-3/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/how-ai-actually-works-part-3/research/research_notes.md",
+      "videos/how-ai-actually-works-part-3/research/verified_calculations.json",
+      "videos/how-ai-actually-works-part-3/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/how-ai-actually-works-part-3/research/verified_calculations.json",
+    "voiceoverPath": "videos/how-ai-actually-works-part-3/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/how-ai-actually-works-part-3/renders/how_ai_actually_works_part_3_master.mp4",
+    "youtubeMetadataPath": "videos/how-ai-actually-works-part-3/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "P29XUxtmoEY",
+    "url": "https://youtu.be/P29XUxtmoEY",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLAjzJm5ZtxnM"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-27T03:32:29.152Z",
+  "updatedAt": "2026-12-28T11:45:09.754Z",
+  "completedAt": "2026-12-27T04:08:10.182Z"
+}

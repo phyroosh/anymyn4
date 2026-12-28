@@ -1,0 +1,65 @@
+{
+  "slug": "mind-blowing-scale-part-4",
+  "channelKey": "spacethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "title": "How Empty an Atom Really Is (99.9999999% Nothing)",
+  "recommendedTitle": "How Empty an Atom Really Is (99.9999999% Nothing)",
+  "alternativeTitles": [
+    "Why You're Almost Total Empty Space",
+    "The Marble-in-a-Stadium Atom Paradox",
+    "You Have Never Actually Touched Anything",
+    "99.9999999% Empty: Inside One Single Atom"
+  ],
+  "thumbnailHook": "99.9999% EMPTY",
+  "engagementPrompt": "Quick question: What surprised you most about how empty atoms are—and what scale puzzle should we test next?",
+  "description": "Everything you are touching right now is over 99.9999999% empty space.\n\nIf an atom's nucleus were a tiny marble on the 50-yard line of a football stadium, the electrons would buzz around the upper outer bleachers—and electric force fields keep your hand from falling through your desk.\n\n💬 Quick question: What surprised you most about how empty atoms are—and what scale puzzle should we test next?\n\nSERIES: Mind-Blowing Scale — Part 4\nPrevious Episode (Part 3): How Many Earths Fit Inside the Sun?\nUp Next: Part 5 in the Mind-Blowing Scale series\n\nTIMESTAMPS:\n00:00 99.9999999% Nothing\n00:09 Why Doesn't Your Hand Fall Through?\n00:15 Marble on the 50-Yard Line\n00:25 Electrons in the Upper Bleachers\n00:35 Invisible Electric Bumpers\n\nRESEARCH & DATA SOURCES:\n• NIST Fundamental Physical Constants — Proton & Bohr Radii\n• Electromagnetic Electron Cloud Repulsion (Why Solid Matter Feels Solid)\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#SpaceScale #Physics #ScienceShorts #SpaceThings",
+  "chapters": [
+    { "time": "00:00", "title": "99.9999999% Nothing", "sec": 0 },
+    { "time": "00:09", "title": "Why Doesn't Your Hand Fall Through?", "sec": 9 },
+    { "time": "00:15", "title": "Marble on the 50-Yard Line", "sec": 15 },
+    { "time": "00:25", "title": "Electrons in the Upper Bleachers", "sec": 25 },
+    { "time": "00:35", "title": "Invisible Electric Bumpers", "sec": 35 }
+  ],
+  "tags": [
+    "how empty is an atom",
+    "atom empty space",
+    "marble in a football stadium atom",
+    "nucleus vs electron scale",
+    "never really touch anything",
+    "mind-blowing scale",
+    "physics explained",
+    "science shorts",
+    "space facts"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#SpaceScale",
+    "#Physics",
+    "#ScienceShorts",
+    "#SpaceThings"
+  ],
+  "sources": [
+    "NIST Fundamental Physical Constants — Proton & Bohr Radii",
+    "Electromagnetic Electron Cloud Repulsion (Why Solid Matter Feels Solid)"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_fb54b9bb1941",
+    "seriesSlug": "mind-blowing-scale",
+    "seriesTitle": "Mind-Blowing Scale",
+    "partNumber": 4,
+    "youtubePlaylistId": "PLXe9orqdh8qs"
+  }
+}

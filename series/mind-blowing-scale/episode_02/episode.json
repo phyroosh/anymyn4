@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_fb54b9bb1941",
+  "seriesSlug": "mind-blowing-scale",
+  "seriesTitle": "Mind-Blowing Scale",
+  "episodeId": "ep_2f571fe030a0",
+  "partNumber": 2,
+  "projectSlug": "mind-blowing-scale-part-2",
+  "episodeTitle": "A Million vs A Billion Seconds Will Break You",
+  "centralTopic": "Exponential scale gap between one million, one billion, and one trillion seconds in human time",
+  "uniqueAngle": "The Calendar-Jump Trick: one million seconds passes before two weeks end, one billion lasts thirty-one years, and one trillion reaches back to the Ice Age",
+  "hook": "A million and a billion sound like close cousins—until you turn them into seconds!",
+  "mainTakeaway": "Humans naturally imagine billions as slightly bigger millions, when in reality a billion is one thousand times larger.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/mind-blowing-scale-part-2",
+  "artifacts": {
+    "scriptPath": "videos/mind-blowing-scale-part-2/script/script.md",
+    "storyboardPath": "videos/mind-blowing-scale-part-2/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/mind-blowing-scale-part-2/research/research_notes.md",
+      "videos/mind-blowing-scale-part-2/research/verified_calculations.json",
+      "videos/mind-blowing-scale-part-2/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/mind-blowing-scale-part-2/research/verified_calculations.json",
+    "voiceoverPath": "videos/mind-blowing-scale-part-2/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/mind-blowing-scale-part-2/renders/mind_blowing_scale_part_2_master.mp4",
+    "youtubeMetadataPath": "videos/mind-blowing-scale-part-2/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "Hy_ixWqCkPw",
+    "url": "https://youtu.be/Hy_ixWqCkPw",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLXe9orqdh8qs"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T14:19:33.039Z",
+  "updatedAt": "2026-12-28T11:45:07.870Z",
+  "completedAt": "2026-12-26T15:06:58.973Z"
+}

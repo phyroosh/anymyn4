@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_cabb8821f0f9",
+  "seriesSlug": "secret-business-models",
+  "seriesTitle": "Secret Business Models",
+  "episodeId": "ep_80a527902535",
+  "partNumber": 2,
+  "projectSlug": "secret-business-models-part-2",
+  "episodeTitle": "McDonald's Isn't a Burger Shop—It's a Landlord",
+  "centralTopic": "How McDonald's generates most of its high-margin revenue from franchise real estate rent and royalties rather than flipping burgers",
+  "uniqueAngle": "The Secret Real-Estate Lease: franchisees run the grills while the parent company owns or leases the prime corner lot and collects rent every month",
+  "hook": "McDonald's sells billions of burgers—yet burgers aren't even the smartest way it makes money!",
+  "mainTakeaway": "Some giant food brands don't win by selling snacks—they win by owning the land under every store and collecting predictable rent.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/secret-business-models-part-2",
+  "artifacts": {
+    "scriptPath": "videos/secret-business-models-part-2/script/script.md",
+    "storyboardPath": "videos/secret-business-models-part-2/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/secret-business-models-part-2/research/research_notes.md",
+      "videos/secret-business-models-part-2/research/verified_calculations.json",
+      "videos/secret-business-models-part-2/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/secret-business-models-part-2/research/verified_calculations.json",
+    "voiceoverPath": "videos/secret-business-models-part-2/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/secret-business-models-part-2/renders/secret_business_models_part_2_master.mp4",
+    "youtubeMetadataPath": "videos/secret-business-models-part-2/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "HeBOmcxItS4",
+    "url": "https://youtu.be/HeBOmcxItS4",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLSkHg6ozhAnE"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T13:35:41.523Z",
+  "updatedAt": "2026-12-28T11:45:06.975Z",
+  "completedAt": "2026-12-26T14:48:55.722Z"
+}

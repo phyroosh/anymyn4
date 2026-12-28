@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_d9c14b45546d",
+  "seriesSlug": "learn-money-like-a-baby",
+  "seriesTitle": "Learn Money Like a Baby",
+  "episodeId": "ep_fd374e28aff8",
+  "partNumber": 9,
+  "projectSlug": "learn-money-part-9",
+  "episodeTitle": "Why $1 Buys More Tickets in Some Countries",
+  "centralTopic": "Currency exchange rates explained via carnival ticket booth analogy: how floating demand shifts swap rates between countries and why a bigger foreign number does not mean richer or cheaper",
+  "uniqueAngle": "Toy-first ELI10 explanation of currency exchange rates with zero econ jargon",
+  "hook": "One US dollar can buy a hundred tickets in one country and zero point eight in another—here is why.",
+  "mainTakeaway": "Exchange rates are just ticket-swap prices driven by demand, not a scoreboard for who is richer.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/learn-money-part-9",
+  "artifacts": {
+    "scriptPath": "videos/learn-money-part-9/script/script.md",
+    "storyboardPath": "videos/learn-money-part-9/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/learn-money-part-9/research/research_notes.md",
+      "videos/learn-money-part-9/research/verified_calculations.json",
+      "videos/learn-money-part-9/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/learn-money-part-9/research/verified_calculations.json",
+    "voiceoverPath": "videos/learn-money-part-9/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/learn-money-part-9/renders/learn_money_part_9_master.mp4",
+    "youtubeMetadataPath": "videos/learn-money-part-9/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "sDGjaeUV_5Q",
+    "url": "https://youtu.be/sDGjaeUV_5Q",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLFs56zZTGMT0"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-27T03:32:29.098Z",
+  "updatedAt": "2026-12-28T11:45:11.146Z",
+  "completedAt": "2026-12-27T03:49:47.732Z"
+}

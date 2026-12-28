@@ -1,0 +1,137 @@
+{
+  "slug": "20-sec-space-part-1",
+  "channelKey": "spacethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-26T10:09:36.903Z",
+  "updatedAt": "2026-12-26T10:09:36.903Z",
+  "title": "1 Day on Venus Outlasts Its Whole Year",
+  "recommendedTitle": "Venus Has No Birthdays",
+  "alternativeTitles": [
+    "Why Venus Spins Too Slow",
+    "The Planet Where Years Beat Days",
+    "Don't Visit Venus for New Year",
+    "Why Time Makes No Sense on Venus"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Venus Has No Birthdays",
+      "charCount": 22,
+      "thumbnailHook": "SPINNING BACKWARDS",
+      "rationale": "Triggers immediate curiosity in US/UK viewers by stating an impossible-sounding planetary rule."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "Why Venus Spins Too Slow",
+      "charCount": 24,
+      "thumbnailHook": "243 EARTH DAYS",
+      "rationale": "Leverages precise scientific numbers to attract science enthusiasts looking for quick facts."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "The Planet Where Years Beat Days",
+      "charCount": 32,
+      "thumbnailHook": "TIME IS BROKEN",
+      "rationale": "Presents a contrarian time paradox that defies standard planetary expectations."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "Don't Visit Venus for New Year",
+      "charCount": 30,
+      "thumbnailHook": "WORST CALENDAR EVER",
+      "rationale": "Uses a direct warning hook to drive high click-through rates in the YouTube Shorts feed."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "Why Time Makes No Sense on Venus",
+      "charCount": 32,
+      "thumbnailHook": "PLANET LOST TIME",
+      "rationale": "Exploits the fear of missing out on basic logic to grab instant audience retention."
+    }
+  ],
+  "thumbnailHook": "SPINNING BACKWARDS",
+  "engagementPrompt": "Would you want to live on a planet where your birthday arrives early every single year?",
+  "description": "Discover how Venus bends the laws of time by taking longer to complete one single spin than it does to orbit the Sun.\n\nExplore the bizarre planetary rotation of Venus where sidereal spin outlasts its orbital year. Learn why space facts challenge our standard definition of time.\n\n\ud83d\udcac Would you want to live on a planet where your birthday arrives early every single year?\n\nSERIES: 20-Sec Space \u2014 Part 1\nUp Next: Part 2 in the 20-Sec Space series\n\nTIMESTAMPS:\n00:00 The Hook\n00:15 Why It Happens\n00:35 The Real Math\n00:50 What To Do Instead\n\nRESEARCH & DATA SOURCES:\n\u2022 NASA, ESA, NIST & Peer-Reviewed Physics Literature\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#space #science #venus #astronomy",
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "The Hook",
+      "sec": 0
+    },
+    {
+      "time": "00:15",
+      "title": "Why It Happens",
+      "sec": 15
+    },
+    {
+      "time": "00:35",
+      "title": "The Real Math",
+      "sec": 35
+    },
+    {
+      "time": "00:50",
+      "title": "What To Do Instead",
+      "sec": 50
+    }
+  ],
+  "tags": [
+    "venus space facts",
+    "planet venus rotation",
+    "venus day vs year",
+    "space mysteries",
+    "solar system facts",
+    "astronomy shorts",
+    "weird planet facts",
+    "venus orbit speed",
+    "science education",
+    "planetary science",
+    "1 day on venus is",
+    "20-sec space",
+    "space scale",
+    "size comparison"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#space",
+    "#science",
+    "#venus",
+    "#astronomy"
+  ],
+  "sources": [
+    "NASA, ESA, NIST & Peer-Reviewed Physics Literature"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "gemini_3_5_flash_lite_v2",
+  "series": {
+    "seriesId": "ser_a1e46ef58693",
+    "seriesSlug": "20-sec-space",
+    "seriesTitle": "20-Sec Space",
+    "episodeId": "ep_6485d22aafbe",
+    "partNumber": 1,
+    "youtubePlaylistId": "PLebmR30v83Qg"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "titleLength": 22,
+      "aboveFoldLength": 117,
+      "tagsCount": 14,
+      "chaptersCount": 4,
+      "anglesCount": 5
+    }
+  }
+}

@@ -1,0 +1,1128 @@
+{
+  "source": "openai-whisper-small-word-timestamps",
+  "language": "en",
+  "fps": 60,
+  "audio_duration_sec": 30.56,
+  "total_frames": 1834,
+  "transcript": "On Venus, your birthday comes around before a single spin even finishes. Sounds weird, right? Picture two clocks on one planet. Clock one tracks a trip around the sun. That's one year. 225 Earth days. Clock two tracks one full spin. Venus spins backwards and it's super slow. 243 Earth days. So the birthday cake shows up 18 Earth days early. That means one spin on Venus lasts longer than its whole year.",
+  "total_words": 73,
+  "speech_end_sec": 30.38,
+  "emphasis_threshold_dbfs": -20.54,
+  "words": [
+    {
+      "word": "On",
+      "start_sec": 0.0,
+      "end_sec": 0.36,
+      "duration_sec": 0.36,
+      "probability": 0.534,
+      "start_frame": 0,
+      "end_frame": 22,
+      "rms_dbfs": -21.03,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "Venus,",
+      "start_sec": 0.36,
+      "end_sec": 0.66,
+      "duration_sec": 0.3,
+      "probability": 0.993,
+      "start_frame": 22,
+      "end_frame": 40,
+      "rms_dbfs": -19.48,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 360,
+      "pause_symbol": "[\u25ae]"
+    },
+    {
+      "word": "your",
+      "start_sec": 1.02,
+      "end_sec": 1.24,
+      "duration_sec": 0.22,
+      "probability": 0.972,
+      "start_frame": 61,
+      "end_frame": 74,
+      "rms_dbfs": -24.16,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "birthday",
+      "start_sec": 1.24,
+      "end_sec": 1.62,
+      "duration_sec": 0.38,
+      "probability": 0.981,
+      "start_frame": 74,
+      "end_frame": 97,
+      "rms_dbfs": -21.9,
+      "markers": [
+        "[P]",
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "comes",
+      "start_sec": 1.62,
+      "end_sec": 1.92,
+      "duration_sec": 0.3,
+      "probability": 0.992,
+      "start_frame": 97,
+      "end_frame": 115,
+      "rms_dbfs": -23.56,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "around",
+      "start_sec": 1.92,
+      "end_sec": 2.26,
+      "duration_sec": 0.34,
+      "probability": 0.995,
+      "start_frame": 115,
+      "end_frame": 136,
+      "rms_dbfs": -26.07,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "before",
+      "start_sec": 2.26,
+      "end_sec": 2.52,
+      "duration_sec": 0.26,
+      "probability": 0.971,
+      "start_frame": 136,
+      "end_frame": 151,
+      "rms_dbfs": -26.05,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "a",
+      "start_sec": 2.52,
+      "end_sec": 2.76,
+      "duration_sec": 0.24,
+      "probability": 0.995,
+      "start_frame": 151,
+      "end_frame": 166,
+      "rms_dbfs": -21.83,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "single",
+      "start_sec": 2.76,
+      "end_sec": 2.98,
+      "duration_sec": 0.22,
+      "probability": 0.998,
+      "start_frame": 166,
+      "end_frame": 179,
+      "rms_dbfs": -23.75,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "spin",
+      "start_sec": 2.98,
+      "end_sec": 3.4,
+      "duration_sec": 0.42,
+      "probability": 0.956,
+      "start_frame": 179,
+      "end_frame": 204,
+      "rms_dbfs": -24.1,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "even",
+      "start_sec": 3.4,
+      "end_sec": 3.78,
+      "duration_sec": 0.38,
+      "probability": 0.985,
+      "start_frame": 204,
+      "end_frame": 227,
+      "rms_dbfs": -22.1,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "finishes.",
+      "start_sec": 3.78,
+      "end_sec": 4.2,
+      "duration_sec": 0.42,
+      "probability": 0.995,
+      "start_frame": 227,
+      "end_frame": 252,
+      "rms_dbfs": -21.59,
+      "markers": [
+        "[S]",
+        "[~]"
+      ],
+      "pause_after_ms": 520,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "Sounds",
+      "start_sec": 4.72,
+      "end_sec": 5.3,
+      "duration_sec": 0.58,
+      "probability": 0.842,
+      "start_frame": 283,
+      "end_frame": 318,
+      "rms_dbfs": -28.39,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "weird,",
+      "start_sec": 5.3,
+      "end_sec": 5.62,
+      "duration_sec": 0.32,
+      "probability": 0.998,
+      "start_frame": 318,
+      "end_frame": 337,
+      "rms_dbfs": -21.32,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "right?",
+      "start_sec": 5.62,
+      "end_sec": 5.88,
+      "duration_sec": 0.26,
+      "probability": 0.999,
+      "start_frame": 337,
+      "end_frame": 353,
+      "rms_dbfs": -25.43,
+      "markers": [
+        "[~]"
+      ],
+      "pause_after_ms": 800,
+      "pause_symbol": "[\u25ae\u25ae\u25ae]"
+    },
+    {
+      "word": "Picture",
+      "start_sec": 6.68,
+      "end_sec": 6.9,
+      "duration_sec": 0.22,
+      "probability": 0.913,
+      "start_frame": 401,
+      "end_frame": 414,
+      "rms_dbfs": -18.84,
+      "markers": [
+        "[P]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "two",
+      "start_sec": 6.9,
+      "end_sec": 7.16,
+      "duration_sec": 0.26,
+      "probability": 0.912,
+      "start_frame": 414,
+      "end_frame": 430,
+      "rms_dbfs": -21.61,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "clocks",
+      "start_sec": 7.16,
+      "end_sec": 7.48,
+      "duration_sec": 0.32,
+      "probability": 0.997,
+      "start_frame": 430,
+      "end_frame": 449,
+      "rms_dbfs": -21.29,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "on",
+      "start_sec": 7.48,
+      "end_sec": 7.9,
+      "duration_sec": 0.42,
+      "probability": 0.989,
+      "start_frame": 449,
+      "end_frame": 474,
+      "rms_dbfs": -26.11,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "one",
+      "start_sec": 7.9,
+      "end_sec": 8.06,
+      "duration_sec": 0.16,
+      "probability": 0.993,
+      "start_frame": 474,
+      "end_frame": 484,
+      "rms_dbfs": -20.69,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "planet.",
+      "start_sec": 8.06,
+      "end_sec": 8.4,
+      "duration_sec": 0.34,
+      "probability": 0.998,
+      "start_frame": 484,
+      "end_frame": 504,
+      "rms_dbfs": -27.62,
+      "markers": [
+        "[P]",
+        "[~]"
+      ],
+      "pause_after_ms": 540,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "Clock",
+      "start_sec": 8.94,
+      "end_sec": 9.08,
+      "duration_sec": 0.14,
+      "probability": 0.898,
+      "start_frame": 536,
+      "end_frame": 545,
+      "rms_dbfs": -19.36,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "one",
+      "start_sec": 9.08,
+      "end_sec": 9.38,
+      "duration_sec": 0.3,
+      "probability": 0.697,
+      "start_frame": 545,
+      "end_frame": 563,
+      "rms_dbfs": -19.64,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "tracks",
+      "start_sec": 9.38,
+      "end_sec": 9.7,
+      "duration_sec": 0.32,
+      "probability": 0.935,
+      "start_frame": 563,
+      "end_frame": 582,
+      "rms_dbfs": -21.47,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "a",
+      "start_sec": 9.7,
+      "end_sec": 9.94,
+      "duration_sec": 0.24,
+      "probability": 0.904,
+      "start_frame": 582,
+      "end_frame": 596,
+      "rms_dbfs": -25.81,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "trip",
+      "start_sec": 9.94,
+      "end_sec": 10.02,
+      "duration_sec": 0.08,
+      "probability": 0.999,
+      "start_frame": 596,
+      "end_frame": 601,
+      "rms_dbfs": -20.19,
+      "markers": [
+        "[P]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "around",
+      "start_sec": 10.02,
+      "end_sec": 10.28,
+      "duration_sec": 0.26,
+      "probability": 0.99,
+      "start_frame": 601,
+      "end_frame": 617,
+      "rms_dbfs": -20.25,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "the",
+      "start_sec": 10.28,
+      "end_sec": 10.4,
+      "duration_sec": 0.12,
+      "probability": 0.999,
+      "start_frame": 617,
+      "end_frame": 624,
+      "rms_dbfs": -21.07,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "sun.",
+      "start_sec": 10.4,
+      "end_sec": 10.62,
+      "duration_sec": 0.22,
+      "probability": 0.728,
+      "start_frame": 624,
+      "end_frame": 637,
+      "rms_dbfs": -26.0,
+      "markers": [
+        "[~]"
+      ],
+      "pause_after_ms": 440,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "That's",
+      "start_sec": 11.06,
+      "end_sec": 11.16,
+      "duration_sec": 0.1,
+      "probability": 0.996,
+      "start_frame": 664,
+      "end_frame": 670,
+      "rms_dbfs": -27.02,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "one",
+      "start_sec": 11.16,
+      "end_sec": 11.3,
+      "duration_sec": 0.14,
+      "probability": 0.982,
+      "start_frame": 670,
+      "end_frame": 678,
+      "rms_dbfs": -21.94,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "year.",
+      "start_sec": 11.3,
+      "end_sec": 11.52,
+      "duration_sec": 0.22,
+      "probability": 0.997,
+      "start_frame": 678,
+      "end_frame": 691,
+      "rms_dbfs": -18.73,
+      "markers": [
+        "[!]",
+        "[~]"
+      ],
+      "pause_after_ms": 600,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "225",
+      "start_sec": 12.12,
+      "end_sec": 12.76,
+      "duration_sec": 0.64,
+      "probability": 0.978,
+      "start_frame": 727,
+      "end_frame": 766,
+      "rms_dbfs": -20.73,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "Earth",
+      "start_sec": 12.76,
+      "end_sec": 12.92,
+      "duration_sec": 0.16,
+      "probability": 0.831,
+      "start_frame": 766,
+      "end_frame": 775,
+      "rms_dbfs": -21.07,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "days.",
+      "start_sec": 12.92,
+      "end_sec": 13.08,
+      "duration_sec": 0.16,
+      "probability": 0.624,
+      "start_frame": 775,
+      "end_frame": 785,
+      "rms_dbfs": -28.13,
+      "markers": [
+        "[P]",
+        "[~]"
+      ],
+      "pause_after_ms": 760,
+      "pause_symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "word": "Clock",
+      "start_sec": 13.84,
+      "end_sec": 14.14,
+      "duration_sec": 0.3,
+      "probability": 0.989,
+      "start_frame": 830,
+      "end_frame": 848,
+      "rms_dbfs": -22.41,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "two",
+      "start_sec": 14.14,
+      "end_sec": 14.58,
+      "duration_sec": 0.44,
+      "probability": 0.973,
+      "start_frame": 848,
+      "end_frame": 875,
+      "rms_dbfs": -20.18,
+      "markers": [
+        "[P]",
+        "[S]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "tracks",
+      "start_sec": 14.58,
+      "end_sec": 15.12,
+      "duration_sec": 0.54,
+      "probability": 0.976,
+      "start_frame": 875,
+      "end_frame": 907,
+      "rms_dbfs": -20.61,
+      "markers": [
+        "[P]",
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "one",
+      "start_sec": 15.12,
+      "end_sec": 15.42,
+      "duration_sec": 0.3,
+      "probability": 0.993,
+      "start_frame": 907,
+      "end_frame": 925,
+      "rms_dbfs": -24.82,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "full",
+      "start_sec": 15.42,
+      "end_sec": 15.68,
+      "duration_sec": 0.26,
+      "probability": 0.999,
+      "start_frame": 925,
+      "end_frame": 941,
+      "rms_dbfs": -23.97,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "spin.",
+      "start_sec": 15.68,
+      "end_sec": 16.12,
+      "duration_sec": 0.44,
+      "probability": 0.984,
+      "start_frame": 941,
+      "end_frame": 967,
+      "rms_dbfs": -24.1,
+      "markers": [
+        "[S]",
+        "[~]"
+      ],
+      "pause_after_ms": 820,
+      "pause_symbol": "[\u25ae\u25ae\u25ae]"
+    },
+    {
+      "word": "Venus",
+      "start_sec": 16.94,
+      "end_sec": 17.3,
+      "duration_sec": 0.36,
+      "probability": 0.995,
+      "start_frame": 1016,
+      "end_frame": 1038,
+      "rms_dbfs": -20.55,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "spins",
+      "start_sec": 17.3,
+      "end_sec": 17.7,
+      "duration_sec": 0.4,
+      "probability": 0.997,
+      "start_frame": 1038,
+      "end_frame": 1062,
+      "rms_dbfs": -23.53,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "backwards",
+      "start_sec": 17.7,
+      "end_sec": 18.32,
+      "duration_sec": 0.62,
+      "probability": 0.988,
+      "start_frame": 1062,
+      "end_frame": 1099,
+      "rms_dbfs": -22.03,
+      "markers": [
+        "[P]",
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "and",
+      "start_sec": 18.32,
+      "end_sec": 18.8,
+      "duration_sec": 0.48,
+      "probability": 0.706,
+      "start_frame": 1099,
+      "end_frame": 1128,
+      "rms_dbfs": -28.5,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "it's",
+      "start_sec": 18.8,
+      "end_sec": 19.02,
+      "duration_sec": 0.22,
+      "probability": 0.986,
+      "start_frame": 1128,
+      "end_frame": 1141,
+      "rms_dbfs": -26.28,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "super",
+      "start_sec": 19.02,
+      "end_sec": 19.36,
+      "duration_sec": 0.34,
+      "probability": 0.998,
+      "start_frame": 1141,
+      "end_frame": 1162,
+      "rms_dbfs": -25.23,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "slow.",
+      "start_sec": 19.36,
+      "end_sec": 19.7,
+      "duration_sec": 0.34,
+      "probability": 0.978,
+      "start_frame": 1162,
+      "end_frame": 1182,
+      "rms_dbfs": -22.37,
+      "markers": [
+        "[S]",
+        "[~]"
+      ],
+      "pause_after_ms": 860,
+      "pause_symbol": "[\u25ae\u25ae\u25ae]"
+    },
+    {
+      "word": "243",
+      "start_sec": 20.56,
+      "end_sec": 21.2,
+      "duration_sec": 0.64,
+      "probability": 0.988,
+      "start_frame": 1234,
+      "end_frame": 1272,
+      "rms_dbfs": -20.48,
+      "markers": [
+        "[S]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "Earth",
+      "start_sec": 21.2,
+      "end_sec": 21.44,
+      "duration_sec": 0.24,
+      "probability": 0.986,
+      "start_frame": 1272,
+      "end_frame": 1286,
+      "rms_dbfs": -23.28,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "days.",
+      "start_sec": 21.44,
+      "end_sec": 21.66,
+      "duration_sec": 0.22,
+      "probability": 0.984,
+      "start_frame": 1286,
+      "end_frame": 1300,
+      "rms_dbfs": -33.53,
+      "markers": [
+        "[P]",
+        "[~]"
+      ],
+      "pause_after_ms": 800,
+      "pause_symbol": "[\u25ae\u25ae\u25ae]"
+    },
+    {
+      "word": "So",
+      "start_sec": 22.46,
+      "end_sec": 22.74,
+      "duration_sec": 0.28,
+      "probability": 0.983,
+      "start_frame": 1348,
+      "end_frame": 1364,
+      "rms_dbfs": -22.38,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "the",
+      "start_sec": 22.74,
+      "end_sec": 22.94,
+      "duration_sec": 0.2,
+      "probability": 0.783,
+      "start_frame": 1364,
+      "end_frame": 1376,
+      "rms_dbfs": -21.85,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "birthday",
+      "start_sec": 22.94,
+      "end_sec": 23.18,
+      "duration_sec": 0.24,
+      "probability": 0.994,
+      "start_frame": 1376,
+      "end_frame": 1391,
+      "rms_dbfs": -18.67,
+      "markers": [
+        "[P]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "cake",
+      "start_sec": 23.18,
+      "end_sec": 23.54,
+      "duration_sec": 0.36,
+      "probability": 0.997,
+      "start_frame": 1391,
+      "end_frame": 1412,
+      "rms_dbfs": -19.02,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "shows",
+      "start_sec": 23.54,
+      "end_sec": 23.78,
+      "duration_sec": 0.24,
+      "probability": 0.997,
+      "start_frame": 1412,
+      "end_frame": 1427,
+      "rms_dbfs": -20.46,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "up",
+      "start_sec": 23.78,
+      "end_sec": 23.98,
+      "duration_sec": 0.2,
+      "probability": 0.996,
+      "start_frame": 1427,
+      "end_frame": 1439,
+      "rms_dbfs": -21.21,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "18",
+      "start_sec": 23.98,
+      "end_sec": 24.48,
+      "duration_sec": 0.5,
+      "probability": 0.98,
+      "start_frame": 1439,
+      "end_frame": 1469,
+      "rms_dbfs": -24.31,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "Earth",
+      "start_sec": 24.48,
+      "end_sec": 24.88,
+      "duration_sec": 0.4,
+      "probability": 0.984,
+      "start_frame": 1469,
+      "end_frame": 1493,
+      "rms_dbfs": -18.97,
+      "markers": [
+        "[S]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "days",
+      "start_sec": 24.88,
+      "end_sec": 25.16,
+      "duration_sec": 0.28,
+      "probability": 0.978,
+      "start_frame": 1493,
+      "end_frame": 1510,
+      "rms_dbfs": -23.59,
+      "markers": [
+        "[P]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "early.",
+      "start_sec": 25.16,
+      "end_sec": 25.58,
+      "duration_sec": 0.42,
+      "probability": 0.997,
+      "start_frame": 1510,
+      "end_frame": 1535,
+      "rms_dbfs": -21.19,
+      "markers": [
+        "[S]",
+        "[~]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "That",
+      "start_sec": 25.58,
+      "end_sec": 26.6,
+      "duration_sec": 1.02,
+      "probability": 0.577,
+      "start_frame": 1535,
+      "end_frame": 1596,
+      "rms_dbfs": -28.84,
+      "markers": [
+        "[P]",
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "means",
+      "start_sec": 26.6,
+      "end_sec": 26.76,
+      "duration_sec": 0.16,
+      "probability": 0.993,
+      "start_frame": 1596,
+      "end_frame": 1606,
+      "rms_dbfs": -19.57,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "one",
+      "start_sec": 26.76,
+      "end_sec": 27.18,
+      "duration_sec": 0.42,
+      "probability": 0.943,
+      "start_frame": 1606,
+      "end_frame": 1631,
+      "rms_dbfs": -22.89,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "spin",
+      "start_sec": 27.18,
+      "end_sec": 27.66,
+      "duration_sec": 0.48,
+      "probability": 0.98,
+      "start_frame": 1631,
+      "end_frame": 1660,
+      "rms_dbfs": -23.09,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "on",
+      "start_sec": 27.66,
+      "end_sec": 27.98,
+      "duration_sec": 0.32,
+      "probability": 0.993,
+      "start_frame": 1660,
+      "end_frame": 1679,
+      "rms_dbfs": -19.7,
+      "markers": [
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "Venus",
+      "start_sec": 27.98,
+      "end_sec": 28.32,
+      "duration_sec": 0.34,
+      "probability": 0.984,
+      "start_frame": 1679,
+      "end_frame": 1699,
+      "rms_dbfs": -20.79,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "lasts",
+      "start_sec": 28.32,
+      "end_sec": 28.86,
+      "duration_sec": 0.54,
+      "probability": 0.953,
+      "start_frame": 1699,
+      "end_frame": 1732,
+      "rms_dbfs": -27.81,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "longer",
+      "start_sec": 28.86,
+      "end_sec": 29.34,
+      "duration_sec": 0.48,
+      "probability": 0.993,
+      "start_frame": 1732,
+      "end_frame": 1760,
+      "rms_dbfs": -22.22,
+      "markers": [
+        "[S]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "than",
+      "start_sec": 29.34,
+      "end_sec": 29.6,
+      "duration_sec": 0.26,
+      "probability": 0.99,
+      "start_frame": 1760,
+      "end_frame": 1776,
+      "rms_dbfs": -20.22,
+      "markers": [
+        "[P]",
+        "[!]"
+      ],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "its",
+      "start_sec": 29.6,
+      "end_sec": 29.74,
+      "duration_sec": 0.14,
+      "probability": 0.895,
+      "start_frame": 1776,
+      "end_frame": 1784,
+      "rms_dbfs": -22.65,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "whole",
+      "start_sec": 29.74,
+      "end_sec": 30.0,
+      "duration_sec": 0.26,
+      "probability": 0.978,
+      "start_frame": 1784,
+      "end_frame": 1800,
+      "rms_dbfs": -21.5,
+      "markers": [],
+      "pause_after_ms": 0
+    },
+    {
+      "word": "year.",
+      "start_sec": 30.0,
+      "end_sec": 30.38,
+      "duration_sec": 0.38,
+      "probability": 0.996,
+      "start_frame": 1800,
+      "end_frame": 1823,
+      "rms_dbfs": -23.19,
+      "markers": [
+        "[S]",
+        "[~]"
+      ],
+      "pause_after_ms": 0
+    }
+  ],
+  "pauses": [
+    {
+      "after_word_index": 1,
+      "after_word": "Venus,",
+      "before_word": "your",
+      "start_sec": 0.66,
+      "end_sec": 1.02,
+      "duration_ms": 360,
+      "start_frame": 40,
+      "end_frame": 61,
+      "symbol": "[\u25ae]"
+    },
+    {
+      "after_word_index": 11,
+      "after_word": "finishes.",
+      "before_word": "Sounds",
+      "start_sec": 4.2,
+      "end_sec": 4.72,
+      "duration_ms": 520,
+      "start_frame": 252,
+      "end_frame": 283,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 14,
+      "after_word": "right?",
+      "before_word": "Picture",
+      "start_sec": 5.88,
+      "end_sec": 6.68,
+      "duration_ms": 800,
+      "start_frame": 353,
+      "end_frame": 401,
+      "symbol": "[\u25ae\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 20,
+      "after_word": "planet.",
+      "before_word": "Clock",
+      "start_sec": 8.4,
+      "end_sec": 8.94,
+      "duration_ms": 540,
+      "start_frame": 504,
+      "end_frame": 536,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 28,
+      "after_word": "sun.",
+      "before_word": "That's",
+      "start_sec": 10.62,
+      "end_sec": 11.06,
+      "duration_ms": 440,
+      "start_frame": 637,
+      "end_frame": 664,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 31,
+      "after_word": "year.",
+      "before_word": "225",
+      "start_sec": 11.52,
+      "end_sec": 12.12,
+      "duration_ms": 600,
+      "start_frame": 691,
+      "end_frame": 727,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 34,
+      "after_word": "days.",
+      "before_word": "Clock",
+      "start_sec": 13.08,
+      "end_sec": 13.84,
+      "duration_ms": 760,
+      "start_frame": 785,
+      "end_frame": 830,
+      "symbol": "[\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 40,
+      "after_word": "spin.",
+      "before_word": "Venus",
+      "start_sec": 16.12,
+      "end_sec": 16.94,
+      "duration_ms": 820,
+      "start_frame": 967,
+      "end_frame": 1016,
+      "symbol": "[\u25ae\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 47,
+      "after_word": "slow.",
+      "before_word": "243",
+      "start_sec": 19.7,
+      "end_sec": 20.56,
+      "duration_ms": 860,
+      "start_frame": 1182,
+      "end_frame": 1234,
+      "symbol": "[\u25ae\u25ae\u25ae]"
+    },
+    {
+      "after_word_index": 50,
+      "after_word": "days.",
+      "before_word": "So",
+      "start_sec": 21.66,
+      "end_sec": 22.46,
+      "duration_ms": 800,
+      "start_frame": 1300,
+      "end_frame": 1348,
+      "symbol": "[\u25ae\u25ae\u25ae]"
+    }
+  ]
+}

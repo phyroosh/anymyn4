@@ -1,0 +1,31 @@
+{
+  "projectSlug": "20-sec-tech-part-2",
+  "channelKey": "techthingsxd",
+  "voicePreset": "arlo_self_improvement",
+  "provider": "gemini-tts",
+  "modelId": "gemini-3.8-flash-tts",
+  "apiKeySlot": "GEMINI_API_KEY_2",
+  "voiceId": "en-us-arlo",
+  "voiceName": "Arlo \u2014 Confident and clear, Deep pitch",
+  "style": "Speak in a grounded, sharp, and conversational tone\u2014like a smart tech creator decoding a secret behind your screen. Keep a brisk, tight, continuous pace with minimal pauses between sentences.",
+  "temperature": 2.0,
+  "languageCode": "en-US",
+  "mimeType": "audio/wav",
+  "chunkCount": 1,
+  "scriptSource": "videos/20-sec-tech-part-2/voiceover/elevenlabs_script.txt",
+  "scriptFingerprint": "0fac8f0e331f349476f3f5e21f0d7ed8e67fe9696385b6bcf0e098d0091f0666",
+  "characterCount": 457,
+  "wordCount": 83,
+  "duration": 28.27,
+  "durationSec": 28.27,
+  "audioFormat": "mp3_44100_192",
+  "qc": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 28.27,
+    "sizeBytes": 680272
+  },
+  "status": "ready",
+  "generatedAt": "2026-12-26T13:35:09.080101+00:00"
+}

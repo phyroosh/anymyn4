@@ -1,0 +1,97 @@
+{
+  "slug": "quiet-power-part-4",
+  "channelKey": "lifethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "title": "The Calm Line That Stops Someone Interrupting You",
+  "recommendedTitle": "The Calm Line That Stops Someone Interrupting You",
+  "alternativeTitles": [
+    "Say This Calm Line When Cut Off",
+    "Stop Shrinking When People Interrupt You",
+    "How to Hold the Floor Without Snapping",
+    "Quiet Voice. Clear Wall. Zero Drama."
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "The Calm Line That Stops Someone Interrupting You",
+      "charCount": 49,
+      "thumbnailHook": "CALM LINE",
+      "rationale": "Promises an exact, immediately usable script inside the first 50 characters."
+    },
+    {
+      "angle": "Practical Utility",
+      "title": "Say This Calm Line When Cut Off",
+      "charCount": 31,
+      "thumbnailHook": "STOP CUT-OFFS",
+      "rationale": "Fast mobile-first phrasing for Shorts browse feeds."
+    },
+    {
+      "angle": "Loss Aversion",
+      "title": "Stop Shrinking When People Interrupt You",
+      "charCount": 40,
+      "thumbnailHook": "HOLD YOUR SPOT",
+      "rationale": "Highlights the everyday cost of apologizing or shutting down."
+    },
+    {
+      "angle": "Quiet Authority",
+      "title": "How to Hold the Floor Without Snapping",
+      "charCount": 38,
+      "thumbnailHook": "ZERO DRAMA",
+      "rationale": "Positions calm confidence over loud confrontation."
+    },
+    {
+      "angle": "Punchy Takeaway",
+      "title": "Quiet Voice. Clear Wall. Zero Drama.",
+      "charCount": 36,
+      "thumbnailHook": "QUIET POWER",
+      "rationale": "Captures the exact signature rhythm of Quiet Power."
+    }
+  ],
+  "thumbnailHook": "CALM LINE",
+  "engagementPrompt": "Quick question: When someone cuts you off, do you usually go quiet—or push back?",
+  "description": "Someone cuts you off mid-sentence. Don't shrink back, and don't snap.\n\nUse this calm pause-and-return boundary line: \"Hold on, let me finish this thought, then I'm all yours.\"\n\n💬 Quick question: When someone cuts you off, do you usually go quiet—or push back?\n\nSERIES: Quiet Power — Part 4\nPrevious Episode (Part 3): Repeat Their Last 3 Words to Get Truth\nUp Next: Part 5 in Quiet Power\n\nTIMESTAMPS:\n00:00 The Cut-Off\n00:08 Two Losing Traps\n00:18 The Calm Line\n00:30 Why It Works\n\nRESEARCH & DATA SOURCES:\n• Sacks, Schegloff & Jefferson (1974), Language — Conversational Turn-Taking\n• Deborah Tannen (1994), Talking from 9 to 5\n\nDISCLAIMER:\nThis video is for educational and personal development purposes only and does not replace professional psychological or medical advice.\n\n#Communication #QuietPower #Shorts #Confidence",
+  "chapters": [
+    { "time": "00:00", "title": "The Cut-Off", "sec": 0 },
+    { "time": "00:08", "title": "Two Losing Traps", "sec": 8 },
+    { "time": "00:18", "title": "The Calm Line", "sec": 18 },
+    { "time": "00:30", "title": "Why It Works", "sec": 30 }
+  ],
+  "tags": [
+    "how to stop interruptions",
+    "quiet power",
+    "communication skills",
+    "boundaries",
+    "confidence",
+    "self improvement"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#Communication",
+    "#QuietPower",
+    "#Shorts",
+    "#Confidence"
+  ],
+  "sources": [
+    "Sacks, Schegloff & Jefferson (1974), Language — Conversational Turn-Taking",
+    "Deborah Tannen (1994), Talking from 9 to 5"
+  ],
+  "disclaimer": "This video is for educational and personal development purposes only and does not replace professional psychological or medical advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesSlug": "quiet-power",
+    "seriesTitle": "Quiet Power",
+    "partNumber": 4,
+    "youtubePlaylistId": null
+  }
+}

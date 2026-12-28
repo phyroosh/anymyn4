@@ -1,0 +1,30 @@
+{
+  "projectSlug": "20-sec-space-part-1",
+  "channelKey": "spacethingsxd",
+  "voicePreset": "arlo_self_improvement",
+  "provider": "gemini-tts",
+  "modelId": "gemini-3.8-flash-tts",
+  "voiceId": "en-us-arlo",
+  "voiceName": "Arlo \u2014 Confident and clear, Deep pitch",
+  "style": "Speak in a grounded, curious, and wonder-filled tone\u2014like showing a friend a mind-bending space fact that makes them pause. Keep a brisk, tight, continuous flow.",
+  "temperature": 2.0,
+  "languageCode": "en-US",
+  "mimeType": "audio/wav",
+  "chunkCount": 1,
+  "scriptSource": "videos/20-sec-space-part-1/voiceover/elevenlabs_script.txt",
+  "scriptFingerprint": "9d0de0a7d0088b37f17e12e047403aa8babcc0aa6c290f71f6d563fa920d05bd",
+  "characterCount": 452,
+  "wordCount": 77,
+  "duration": 30.56,
+  "durationSec": 30.56,
+  "audioFormat": "mp3_44100_192",
+  "qc": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 30.56,
+    "sizeBytes": 734816
+  },
+  "status": "ready",
+  "generatedAt": "2026-12-26T09:44:25.345088+00:00"
+}

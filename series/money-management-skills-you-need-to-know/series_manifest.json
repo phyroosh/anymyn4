@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 21,
-  "latestCompletedPart": 23,
-  "nextPartNumber": 24,
+  "producedCount": 24,
+  "latestCompletedPart": 26,
+  "nextPartNumber": 27,
   "youtubePlaylistId": null,
   "visualIdentityNotes": "Unified Ivory Grid Studio (#F3EFE5 / #FAF7F0 / #E9DFC9), tactile physical metaphors, zero dark dashboard cards",
   "narrativeIdentityNotes": "Curious 10-Year-Old standard, spoken delivery, retention-engineered open loops",
   "educationalRoadmap": [],
   "createdAt": "2026-11-11T16:26:52.111Z",
-  "updatedAt": "2026-12-26T07:21:59.029Z",
+  "updatedAt": "2026-12-28T12:28:08.756Z",
   "episodes": [
     {
       "episodeId": "ep_816b93818ab0",
@@ -68,7 +68,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-11T16:26:52.311Z",
-      "updatedAt": "2026-12-26T07:21:58.835Z",
+      "updatedAt": "2026-12-28T11:45:10.205Z",
       "completedAt": "2026-11-11T16:32:11.270Z"
     },
     {
@@ -115,7 +115,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-12T03:34:19.794Z",
-      "updatedAt": "2026-12-26T07:21:58.839Z",
+      "updatedAt": "2026-12-28T11:45:10.208Z",
       "completedAt": "2026-11-12T04:04:16.725Z"
     },
     {
@@ -251,7 +251,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-17T09:01:44.873Z",
-      "updatedAt": "2026-12-26T07:21:58.841Z",
+      "updatedAt": "2026-12-28T11:45:10.212Z",
       "completedAt": "2026-11-17T13:34:40.269Z"
     },
     {
@@ -292,7 +292,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-19T07:13:29.429Z",
-      "updatedAt": "2026-12-26T07:21:58.845Z",
+      "updatedAt": "2026-12-28T11:45:10.216Z",
       "completedAt": "2026-11-19T08:10:24.655Z"
     },
     {
@@ -333,7 +333,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-20T15:21:19.662Z",
-      "updatedAt": "2026-12-26T07:21:58.848Z",
+      "updatedAt": "2026-12-28T11:45:10.219Z",
       "completedAt": "2026-11-20T16:29:42.897Z"
     },
     {
@@ -374,7 +374,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-22T11:07:36.648Z",
-      "updatedAt": "2026-12-26T07:21:58.853Z",
+      "updatedAt": "2026-12-28T11:45:10.222Z",
       "completedAt": "2026-11-23T17:21:39.949Z"
     },
     {
@@ -415,7 +415,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-25T04:30:13.008Z",
-      "updatedAt": "2026-12-26T07:21:58.856Z",
+      "updatedAt": "2026-12-28T11:45:10.225Z",
       "completedAt": "2026-11-25T05:28:31.105Z"
     },
     {
@@ -462,7 +462,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-29T15:31:20.011Z",
-      "updatedAt": "2026-12-26T07:21:58.859Z",
+      "updatedAt": "2026-12-28T11:45:10.229Z",
       "completedAt": "2026-11-29T16:44:40.956Z"
     },
     {
@@ -509,7 +509,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-30T19:17:12.624Z",
-      "updatedAt": "2026-12-26T07:21:58.862Z",
+      "updatedAt": "2026-12-28T11:45:10.232Z",
       "completedAt": "2026-12-02T21:12:11.133Z"
     },
     {
@@ -556,7 +556,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-03T05:32:38.644Z",
-      "updatedAt": "2026-12-26T07:21:58.865Z",
+      "updatedAt": "2026-12-28T11:45:10.235Z",
       "completedAt": "2026-12-03T05:57:41.135Z"
     },
     {
@@ -597,7 +597,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-04T14:06:28.564Z",
-      "updatedAt": "2026-12-26T07:21:58.868Z",
+      "updatedAt": "2026-12-28T11:45:10.238Z",
       "completedAt": "2026-12-04T15:33:09.483Z"
     },
     {
@@ -638,7 +638,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-07T13:22:05.382Z",
-      "updatedAt": "2026-12-26T07:21:58.871Z",
+      "updatedAt": "2026-12-28T11:45:10.240Z",
       "completedAt": "2026-12-07T13:42:13.430Z"
     },
     {
@@ -685,7 +685,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T01:15:31.337Z",
-      "updatedAt": "2026-12-26T07:21:58.873Z",
+      "updatedAt": "2026-12-28T11:45:10.244Z",
       "completedAt": "2026-12-09T01:26:01.023Z"
     },
     {
@@ -732,7 +732,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T06:45:55.157Z",
-      "updatedAt": "2026-12-26T07:21:58.876Z",
+      "updatedAt": "2026-12-28T11:45:10.247Z",
       "completedAt": "2026-12-09T07:12:23.604Z"
     },
     {
@@ -779,7 +779,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-10T06:34:32.410Z",
-      "updatedAt": "2026-12-26T07:21:58.879Z",
+      "updatedAt": "2026-12-28T11:45:10.250Z",
       "completedAt": "2026-12-10T06:50:37.466Z"
     },
     {
@@ -826,7 +826,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T04:40:53.079Z",
-      "updatedAt": "2026-12-26T07:21:58.882Z",
+      "updatedAt": "2026-12-28T11:45:10.252Z",
       "completedAt": "2026-12-17T04:54:24.795Z"
     },
     {
@@ -873,7 +873,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T06:33:07.643Z",
-      "updatedAt": "2026-12-26T07:21:58.884Z",
+      "updatedAt": "2026-12-28T11:45:10.254Z",
       "completedAt": "2026-12-18T11:53:50.028Z"
     },
     {
@@ -914,7 +914,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-19T06:32:16.569Z",
-      "updatedAt": "2026-12-26T07:21:58.886Z",
+      "updatedAt": "2026-12-28T11:45:10.257Z",
       "completedAt": "2026-12-19T06:46:12.002Z"
     },
     {
@@ -955,7 +955,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-21T18:30:25Z",
-      "updatedAt": "2026-12-26T07:21:58.889Z",
+      "updatedAt": "2026-12-28T11:45:10.260Z",
       "completedAt": "2026-12-21T18:30:25Z"
     },
     {
@@ -996,7 +996,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-24T18:30:34Z",
-      "updatedAt": "2026-12-26T07:21:58.891Z",
+      "updatedAt": "2026-12-28T11:45:10.262Z",
       "completedAt": "2026-12-24T18:30:34Z"
     },
     {
@@ -1041,8 +1041,143 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T05:15:02.651Z",
-      "updatedAt": "2026-12-26T07:21:59.028Z",
+      "updatedAt": "2026-12-28T11:45:10.405Z",
       "completedAt": "2026-12-26T05:33:41.486Z"
+    },
+    {
+      "episodeId": "ep_2f5b3c6393f3",
+      "seriesId": "ser_a5ed2045a057",
+      "partNumber": 24,
+      "projectSlug": "money-management-part-24",
+      "episodeTitle": "The Two-Account Trick That Stops Overspending",
+      "centralTopic": "Two-checking-account cashflow firewall separating fixed bills from weekly guilt-free fun money",
+      "uniqueAngle": "The Locked Bill Box vs. The Snack Wallet: auto-split your paycheck so rent and bills live in an untouchable vault and fun money stops automatically at zero",
+      "hook": "Why do smart people still run out of rent money three days before payday—even when they earn enough?",
+      "mainTakeaway": "Separating bill money from spending money eliminates willpower failures because your fun card hits zero before your rent is ever touched.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/money-management-part-24",
+      "artifacts": {
+        "scriptPath": "videos/money-management-part-24/script/script.md",
+        "storyboardPath": "videos/money-management-part-24/storyboard/storyboard.md",
+        "retentionMapPath": "videos/money-management-part-24/retention_map.md",
+        "researchRecords": [
+          "videos/money-management-part-24/research/research_notes.md",
+          "videos/money-management-part-24/research/verified_calculations.json",
+          "videos/money-management-part-24/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/money-management-part-24/research/verified_calculations.json",
+        "voiceoverPath": "videos/money-management-part-24/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/money-management-part-24/renders/money_management_part_24_master.mp4",
+        "youtubeMetadataPath": "videos/money-management-part-24/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "1NsuUwvSjOA",
+        "url": "https://youtu.be/1NsuUwvSjOA",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-26T12:33:38.112Z",
+      "updatedAt": "2026-12-28T11:45:10.552Z",
+      "completedAt": "2026-12-26T13:06:04.942Z"
+    },
+    {
+      "episodeId": "ep_7a33ed23271e",
+      "seriesId": "ser_a5ed2045a057",
+      "partNumber": 25,
+      "projectSlug": "money-management-part-25",
+      "episodeTitle": "Why Bigger Boxes Often Cost More Per Ounce",
+      "centralTopic": "Grocery unit-price shelf labels and the family-size bulk trap: checking price per ounce reveals when two small boxes beat one big box and exposes sneaky box shrinkage",
+      "uniqueAngle": "Practical kitchen-table grocery trick comparing price per ounce instead of sticker price",
+      "hook": "Grabbing the giant family-size box can secretly charge you more for less food.",
+      "mainTakeaway": "Always scan the tiny unit-price corner sticker on the shelf—price per ounce exposes fake bulk deals.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/money-management-part-25",
+      "artifacts": {
+        "scriptPath": "videos/money-management-part-25/script/script.md",
+        "storyboardPath": "videos/money-management-part-25/storyboard/storyboard.md",
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/money-management-part-25/research/research_notes.md",
+          "videos/money-management-part-25/research/verified_calculations.json",
+          "videos/money-management-part-25/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/money-management-part-25/research/verified_calculations.json",
+        "voiceoverPath": "videos/money-management-part-25/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/money-management-part-25/renders/money_management_part_25_master.mp4",
+        "youtubeMetadataPath": "videos/money-management-part-25/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "IU-wBuDjRjQ",
+        "url": "https://youtu.be/IU-wBuDjRjQ",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-27T03:32:29.108Z",
+      "updatedAt": "2026-12-28T11:45:10.699Z",
+      "completedAt": "2026-12-27T03:49:47.985Z"
+    },
+    {
+      "episodeId": "ep_318b40e2287a",
+      "seriesId": "ser_a5ed2045a057",
+      "partNumber": 26,
+      "projectSlug": "money-management-part-26",
+      "episodeTitle": "Why Extended Warranties Are Almost Always a Bad Deal",
+      "centralTopic": "Extended warranty retail economics (50%+ store margins), manufacturer warranty overlap, and why self-insuring repairs in a small cash buffer beats buying store warranties",
+      "uniqueAngle": "",
+      "hook": "",
+      "mainTakeaway": "",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/money-management-part-26",
+      "artifacts": {
+        "scriptPath": "videos/money-management-part-26/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/money-management-part-26/research/research_notes.md",
+          "videos/money-management-part-26/research/verified_calculations.json",
+          "videos/money-management-part-26/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/money-management-part-26/research/verified_calculations.json",
+        "voiceoverPath": "videos/money-management-part-26/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/money-management-part-26/renders/money-management-part-26-master.mp4",
+        "youtubeMetadataPath": "videos/money-management-part-26/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "kUU2rZZl6HA",
+        "url": "https://youtu.be/kUU2rZZl6HA",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-28T11:28:19.863Z",
+      "updatedAt": "2026-12-28T12:28:08.751Z",
+      "completedAt": "2026-12-28T12:28:08.751Z"
     }
   ]
 }

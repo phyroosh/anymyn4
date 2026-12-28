@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_82ca5aeaf0e0",
+  "seriesSlug": "20-sec-money",
+  "seriesTitle": "20-Sec Money",
+  "episodeId": "ep_776c3e556847",
+  "partNumber": 4,
+  "projectSlug": "20-sec-money-part-4",
+  "episodeTitle": "Why Dividends Drop the Stock Price",
+  "centralTopic": "Ex-dividend date mechanics: paying a $2 dividend on a $100 share drops the share price to ~$98 at the open because cash left the company vault to enter your pocket (no free magic money)",
+  "uniqueAngle": "Fast 20-35s wallet mechanic showing why dividends move money between pockets rather than spawning free wealth",
+  "hook": "When a company pays you a two-dollar dividend, its stock price drops by two dollars.",
+  "mainTakeaway": "A dividend transfers cash from the company vault to your pocket—it never spawns free money out of thin air.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/20-sec-money-part-4",
+  "artifacts": {
+    "scriptPath": "videos/20-sec-money-part-4/script/script.md",
+    "storyboardPath": "videos/20-sec-money-part-4/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/20-sec-money-part-4/research/research_notes.md",
+      "videos/20-sec-money-part-4/research/verified_calculations.json",
+      "videos/20-sec-money-part-4/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/20-sec-money-part-4/research/verified_calculations.json",
+    "voiceoverPath": "videos/20-sec-money-part-4/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/20-sec-money-part-4/renders/20_sec_money_part_4_master.mp4",
+    "youtubeMetadataPath": "videos/20-sec-money-part-4/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "3POM38FXV6w",
+    "url": "https://youtu.be/3POM38FXV6w",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-27T03:32:29.081Z",
+  "updatedAt": "2026-12-28T11:45:11.579Z",
+  "completedAt": "2026-12-27T03:49:47.471Z"
+}

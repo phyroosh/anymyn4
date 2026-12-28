@@ -1,0 +1,30 @@
+{
+  "projectSlug": "hidden-privacy-traps-part-1",
+  "channelKey": "techthingsxd",
+  "voicePreset": "arlo_self_improvement",
+  "provider": "gemini-tts",
+  "modelId": "gemini-3.8-flash-tts",
+  "voiceId": "en-us-arlo",
+  "voiceName": "Arlo \u2014 Confident and clear, Deep pitch",
+  "style": "Speak in a grounded, sharp, and conversational tone\u2014like a smart tech creator decoding a secret behind your screen. Keep a brisk, tight, continuous pace with minimal pauses between sentences.",
+  "temperature": 2.0,
+  "languageCode": "en-US",
+  "mimeType": "audio/wav",
+  "chunkCount": 1,
+  "scriptSource": "videos/hidden-privacy-traps-part-1/voiceover/elevenlabs_script.txt",
+  "scriptFingerprint": "4d68ea8815baa629ad0484fc89316a7f053b780b788fe094c2b7e7d5091e6424",
+  "characterCount": 813,
+  "wordCount": 148,
+  "duration": 55.55,
+  "durationSec": 55.55,
+  "audioFormat": "mp3_44100_192",
+  "qc": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 55.55,
+    "sizeBytes": 1334796
+  },
+  "status": "ready",
+  "generatedAt": "2026-12-26T09:11:52.794697+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "source": "Delta Air Lines, Inc. FY2024 Form 10-K (SEC) + 2020 Loyalty Collateral Appraisals",
+  "currency": "USD",
+  "fy2024_millions": {
+    "total_operating_revenue": 61643,
+    "passenger_revenue": 54342,
+    "total_operating_expense": 55648,
+    "aircraft_fuel_and_taxes": 10758,
+    "salaries_and_related_costs": 16161,
+    "fuel_plus_crew": 26919,
+    "operating_income": 5995,
+    "net_income": 3457,
+    "amex_remuneration": 7400,
+    "amex_long_term_target": 10000
+  },
+  "ratios": {
+    "operating_margin_pct": 9.73,
+    "net_margin_pct": 5.61,
+    "fuel_plus_crew_pct_of_revenue": 43.67,
+    "amex_vs_net_income_multiple": 2.14,
+    "amex_vs_operating_income_multiple": 1.23,
+    "amex_pct_of_total_revenue": 12.0,
+    "amex_cash_per_day_millions": 20.22,
+    "net_income_per_day_millions": 9.45
+  },
+  "loyalty_2020_valuations_billions": {
+    "delta_skymiles_approx": 26.0,
+    "delta_pandemic_market_cap_approx": 20.0,
+    "american_aadvantage_high": 31.5
+  },
+  "caveat": "Amex remuneration ($7.4B) is gross cash inflows paid under the co-brand card agreement (including mile sales and marketing), not 100% pure net profit. Award flights represent ~10% of revenue miles flown, making incremental fulfillment cost low compared to core flying."
+}

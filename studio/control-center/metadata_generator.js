@@ -35,24 +35,52 @@ function formatTimestamp(seconds) {
 }
 
 /**
- * Loads GEMINI_API_KEY from process.env or ROOT_DIR/.env without logging secrets.
+ * Loads ordered unique Gemini API keys (GEMINI_API_KEY, GEMINI_API_KEY_2, ..., GEMINI_API_KEYS)
+ * from process.env or ROOT_DIR/.env without logging secrets.
  */
-function loadGeminiApiKey() {
-  if (process.env.GEMINI_API_KEY && process.env.GEMINI_API_KEY.trim()) {
-    return process.env.GEMINI_API_KEY.trim();
-  }
+function loadGeminiApiKeys() {
+  const merged = {};
   const envPath = path.join(ROOT_DIR, '.env');
-  if (!fs.existsSync(envPath)) return '';
-  try {
-    const raw = fs.readFileSync(envPath, 'utf8');
-    for (const line of raw.split(/\r?\n/)) {
-      const m = line.match(/^\s*GEMINI_API_KEY\s*=\s*(.+?)\s*$/);
-      if (m) {
-        return m[1].replace(/^['"]|['"]$/g, '').trim();
+  if (fs.existsSync(envPath)) {
+    try {
+      const raw = fs.readFileSync(envPath, 'utf8');
+      for (const line of raw.split(/\r?\n/)) {
+        const m = line.match(/^\s*(GEMINI_API_KEYS|GEMINI_API_KEY(?:_\d+)?)\s*=\s*(.+?)\s*$/);
+        if (m) {
+          merged[m[1]] = m[2].replace(/^['"]|['"]$/g, '').trim();
+        }
       }
+    } catch (_) {}
+  }
+  for (const [k, v] of Object.entries(process.env)) {
+    if ((k === 'GEMINI_API_KEYS' || /^GEMINI_API_KEY(?:_\d+)?$/.test(k)) && v && v.trim()) {
+      merged[k] = v.trim();
     }
-  } catch (_) {}
-  return '';
+  }
+
+  const out = [];
+  const seen = new Set();
+  const addKey = (label, val) => {
+    const clean = (val || '').trim();
+    if (!clean || clean === 'your_gemini_api_key_here' || seen.has(clean)) return;
+    seen.add(clean);
+    out.push({ label, key: clean });
+  };
+
+  if (merged.GEMINI_API_KEY) addKey('GEMINI_API_KEY', merged.GEMINI_API_KEY);
+  const numbered = Object.keys(merged)
+    .filter(k => /^GEMINI_API_KEY_\d+$/.test(k))
+    .sort((a, b) => Number(a.split('_').pop()) - Number(b.split('_').pop()));
+  for (const name of numbered) addKey(name, merged[name]);
+  if (merged.GEMINI_API_KEYS) {
+    merged.GEMINI_API_KEYS.split(',').forEach((item, idx) => addKey(`GEMINI_API_KEYS[${idx + 1}]`, item));
+  }
+  return out;
+}
+
+function loadGeminiApiKey() {
+  const keys = loadGeminiApiKeys();
+  return keys.length > 0 ? keys[0].key : '';
 }
 
 // Curated baseline profiles for legacy flagship slugs (all upgraded to <=60-char hook-first US/UK standard)
@@ -1220,8 +1248,8 @@ async function generateProjectMetadataAI(slug, options = {}) {
     return persistMetadataPayload(ctx, fallbackProfile);
   }
 
-  const apiKey = loadGeminiApiKey();
-  if (!apiKey || typeof fetch !== 'function') {
+  const apiKeys = loadGeminiApiKeys();
+  if (apiKeys.length === 0 || typeof fetch !== 'function') {
     return persistMetadataPayload(ctx, fallbackProfile);
   }
 
@@ -1278,34 +1306,43 @@ Return ONLY valid JSON matching this exact schema:
     let lastErr = null;
 
     for (const modelId of modelsToTry) {
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), options.timeoutMs || 45000);
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/${modelId}:generateContent?key=${encodeURIComponent(apiKey)}`;
-      try {
-        const resp = await fetch(url, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: {
-              responseMimeType: 'application/json',
-              temperature: 0.7
+      let modelSucceeded = false;
+      for (const { label, key: apiKey } of apiKeys) {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), options.timeoutMs || 45000);
+        const url = `https://generativelanguage.googleapis.com/v1beta/models/${modelId}:generateContent?key=${encodeURIComponent(apiKey)}`;
+        try {
+          const resp = await fetch(url, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              contents: [{ parts: [{ text: prompt }] }],
+              generationConfig: {
+                responseMimeType: 'application/json',
+                temperature: 0.7
+              }
+            }),
+            signal: controller.signal
+          });
+          clearTimeout(timer);
+          if (!resp.ok) {
+            lastErr = new Error(`Gemini API HTTP ${resp.status} (${modelId} via ${label})`);
+            if ([429, 401, 403].includes(resp.status)) {
+              console.warn(`[Metadata Generator] ${label} hit HTTP ${resp.status} on ${modelId}; trying next key...`);
+              continue;
             }
-          }),
-          signal: controller.signal
-        });
-        clearTimeout(timer);
-        if (!resp.ok) {
-          lastErr = new Error(`Gemini API HTTP ${resp.status} (${modelId})`);
-          continue;
+            break;
+          }
+          data = await resp.json();
+          usedModel = modelId;
+          modelSucceeded = true;
+          break;
+        } catch (fetchErr) {
+          clearTimeout(timer);
+          lastErr = fetchErr;
         }
-        data = await resp.json();
-        usedModel = modelId;
-        break;
-      } catch (fetchErr) {
-        clearTimeout(timer);
-        lastErr = fetchErr;
       }
+      if (modelSucceeded) break;
     }
 
     if (!data) {

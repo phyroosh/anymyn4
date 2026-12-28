@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_cabb8821f0f9",
+  "seriesSlug": "secret-business-models",
+  "seriesTitle": "Secret Business Models",
+  "episodeId": "ep_70debd261112",
+  "partNumber": 3,
+  "projectSlug": "secret-business-models-part-3",
+  "episodeTitle": "How Gyms Make Money From People Who Quit",
+  "centralTopic": "Gym breakage and overbooking economics (DellaVigna & Malmendier 2006): low-cost gyms sell far more memberships than treadmills, quietly profiting from monthly subscribers who stop walking through the door",
+  "uniqueAngle": "Inside-out business model reveal showing the empty-treadmill profit engine",
+  "hook": "Cheap gyms secretly hope most of their members never actually show up.",
+  "mainTakeaway": "Subscription gyms sell optimism and rely on forgetfulness—check your actual visits per dollar each month.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/secret-business-models-part-3",
+  "artifacts": {
+    "scriptPath": "videos/secret-business-models-part-3/script/script.md",
+    "storyboardPath": "videos/secret-business-models-part-3/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/secret-business-models-part-3/research/research_notes.md",
+      "videos/secret-business-models-part-3/research/verified_calculations.json",
+      "videos/secret-business-models-part-3/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/secret-business-models-part-3/research/verified_calculations.json",
+    "voiceoverPath": "videos/secret-business-models-part-3/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/secret-business-models-part-3/renders/secret_business_models_part_3_master.mp4",
+    "youtubeMetadataPath": "videos/secret-business-models-part-3/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "TjpHCDofqEg",
+    "url": "https://youtu.be/TjpHCDofqEg",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLSkHg6ozhAnE"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-27T03:32:29.183Z",
+  "updatedAt": "2026-12-28T11:45:07.119Z",
+  "completedAt": "2026-12-27T04:06:04.361Z"
+}

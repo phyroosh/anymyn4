@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_bf3b77798c57",
+  "seriesSlug": "what-if-physics",
+  "seriesTitle": "What If Physics",
+  "episodeId": "ep_d76d48276f60",
+  "partNumber": 2,
+  "projectSlug": "what-if-physics-part-2",
+  "episodeTitle": "What If You Fell Straight Through Earth?",
+  "centralTopic": "Gravity train thought experiment: falling through an idealized airless tunnel through Earth's center",
+  "uniqueAngle": "The Giant Gravity Swing: Earth's gravity pulls you super fast to the middle, then gently slows you down until you pop out on the far side and float back",
+  "hook": "Dig a straight tunnel all the way through Earth and jump in—do you fall forever or pop out the other side?",
+  "mainTakeaway": "Without air drag, gravity turns a tunnel through Earth into a giant pendulum that brings you out the opposite side in about thirty-eight to forty-two minutes.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/what-if-physics-part-2",
+  "artifacts": {
+    "scriptPath": "videos/what-if-physics-part-2/script/script.md",
+    "storyboardPath": "videos/what-if-physics-part-2/storyboard/storyboard.md",
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/what-if-physics-part-2/research/research_notes.md",
+      "videos/what-if-physics-part-2/research/verified_calculations.json",
+      "videos/what-if-physics-part-2/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/what-if-physics-part-2/research/verified_calculations.json",
+    "voiceoverPath": "videos/what-if-physics-part-2/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/what-if-physics-part-2/renders/what_if_physics_part_2_master.mp4",
+    "youtubeMetadataPath": "videos/what-if-physics-part-2/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "IcpaLT4c1tk",
+    "url": "https://youtu.be/IcpaLT4c1tk",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLT3ZhG1YIzws"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-26T14:19:33.158Z",
+  "updatedAt": "2026-12-28T11:45:08.294Z",
+  "completedAt": "2026-12-26T15:03:24.475Z"
+}

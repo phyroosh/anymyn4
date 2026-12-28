@@ -1,0 +1,23 @@
+{
+  "slug": "brand-pricing-tricks-part-3",
+  "unit_comparison": {
+    "round_price_usd": 10.0,
+    "charm_price_usd": 9.99,
+    "actual_difference_usd": 0.01,
+    "actual_difference_pct": 0.1,
+    "left_digit_round": 10,
+    "left_digit_charm": 9,
+    "left_digit_jump_usd": 1.0,
+    "anchor_gap_ratio": 100.0
+  },
+  "scale_example": {
+    "units_sold": 100000,
+    "revenue_given_up_per_100k_units_usd": 1000.0
+  },
+  "annual_habit_comparison": {
+    "items_per_year": 52,
+    "annual_spend_at_9_99_usd": 519.48,
+    "annual_spend_at_10_00_usd": 520.0,
+    "annual_savings_usd": 0.52
+  }
+}

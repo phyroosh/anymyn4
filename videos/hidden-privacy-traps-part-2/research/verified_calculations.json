@@ -1,0 +1,65 @@
+{
+  "verified": true,
+  "zero_invented_stats": true,
+  "cleared_local_items_count": 3,
+  "external_watchers_count": 3,
+  "estimated_duration_range_s": [
+    50.71,
+    54.62
+  ],
+  "topic": "Private / Incognito Browsing Visibility",
+  "sources": [
+    {
+      "name": "Google Chrome Help \u2014 How Incognito mode works",
+      "url": "https://support.google.com/chrome/answer/95464",
+      "key_facts": [
+        "Chrome does not save browsing history, cookies and site data, or information entered in forms after closing all Incognito windows.",
+        "Activity is NOT hidden from websites you visit, your employer or school, or your internet service provider.",
+        "Files you download and bookmarks you create are kept on your device."
+      ]
+    },
+    {
+      "name": "Mozilla Firefox Support \u2014 Private Browsing",
+      "url": "https://support.mozilla.org/en-US/kb/private-browsing-use-firefox-without-history",
+      "key_facts": [
+        "Private Browsing deletes cookies, temporary files, and browsing history when you close all Private windows.",
+        "It does not make you anonymous on the internet; your ISP, employer, or websites can still track visits."
+      ]
+    },
+    {
+      "name": "Apple Support \u2014 Use Private Browsing in Safari",
+      "url": "https://support.apple.com/guide/safari/browse-privately-ibrw1069/mac",
+      "key_facts": [
+        "Safari doesn't remember the pages you visit, search history, or AutoFill information in Private Browsing.",
+        "Network administrators and websites can still observe traffic from the network."
+      ]
+    },
+    {
+      "name": "Electronic Frontier Foundation (EFF) \u2014 Surveillance Self-Defense",
+      "url": "https://ssd.eff.org/",
+      "key_facts": [
+        "Private browsing modes only affect local device storage; they do not encrypt traffic beyond standard HTTPS or hide your IP address from websites or network operators."
+      ]
+    }
+  ],
+  "local_device_cleared_on_close": [
+    "Browsing history",
+    "Cookies & temporary site data",
+    "Form entries / saved logins entered in that session"
+  ],
+  "local_device_kept": [
+    "Downloaded files",
+    "Bookmarks"
+  ],
+  "external_watchers_still_visible_to": [
+    "Websites you visit (especially when signed in)",
+    "School or office Wi-Fi network owner",
+    "Internet service provider (ISP)"
+  ],
+  "script_word_count_target": {
+    "min": 135,
+    "max": 150
+  },
+  "duration_estimate_seconds_at_2_6_wps": 54.62,
+  "duration_estimate_seconds_at_2_8_wps": 50.71
+}

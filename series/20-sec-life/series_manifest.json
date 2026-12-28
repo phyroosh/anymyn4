@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 3,
-  "latestCompletedPart": 3,
-  "nextPartNumber": 4,
+  "producedCount": 6,
+  "latestCompletedPart": 6,
+  "nextPartNumber": 7,
   "youtubePlaylistId": null,
   "visualIdentityNotes": "Unified 3-luminance ANYMYN studio (Dark #080808 / Light #EBEBEB / Sapphire #1E4E79), ultra-fast kinetic typography, crisp single metaphor",
   "narrativeIdentityNotes": "Snappy 20-40s hook-to-payoff ELI10 psychology trick — zero fluff, zero professor citations on screen",
   "educationalRoadmap": [],
   "createdAt": "2026-12-26T05:23:36.123Z",
-  "updatedAt": "2026-12-26T07:21:58.825Z",
+  "updatedAt": "2026-12-28T12:28:11.139Z",
   "episodes": [
     {
       "episodeId": "ep_yt_odwcy0bth48",
@@ -62,7 +62,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-23T18:30:26Z",
-      "updatedAt": "2026-12-26T07:21:58.676Z",
+      "updatedAt": "2026-12-28T11:45:04.837Z",
       "completedAt": "2026-12-23T18:30:26Z"
     },
     {
@@ -103,7 +103,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-25T18:30:27Z",
-      "updatedAt": "2026-12-26T07:21:58.679Z",
+      "updatedAt": "2026-12-28T11:45:04.843Z",
       "completedAt": "2026-12-25T18:30:27Z"
     },
     {
@@ -148,8 +148,143 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T05:23:48.028Z",
-      "updatedAt": "2026-12-26T07:21:58.825Z",
+      "updatedAt": "2026-12-28T11:45:05.004Z",
       "completedAt": "2026-12-26T05:33:42.208Z"
+    },
+    {
+      "episodeId": "ep_d58ebf7df216",
+      "seriesId": "ser_cc16a5192724",
+      "partNumber": 4,
+      "projectSlug": "20-sec-life-part-4",
+      "episodeTitle": "Why Mirroring People Works in 10 Seconds",
+      "centralTopic": "Fast everyday psychology: the Chameleon Effect—how subtle matching of posture and pace creates instant rapport",
+      "uniqueAngle": "The Invisible Twin Trick: match someone's energy by thirty percent, never a robotic copy, and their brain quietly feels safe",
+      "hook": "Notice how best friends always lean back at the exact same second—without even trying?",
+      "mainTakeaway": "Subtle mirroring builds quick trust because brains like familiar rhythm—just keep it gentle so it stays natural.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/20-sec-life-part-4",
+      "artifacts": {
+        "scriptPath": "videos/20-sec-life-part-4/script/script.md",
+        "storyboardPath": "videos/20-sec-life-part-4/storyboard/storyboard.md",
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/20-sec-life-part-4/research/research_notes.md",
+          "videos/20-sec-life-part-4/research/verified_calculations.json",
+          "videos/20-sec-life-part-4/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/20-sec-life-part-4/research/verified_calculations.json",
+        "voiceoverPath": "videos/20-sec-life-part-4/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/20-sec-life-part-4/renders/20_sec_life_part_4_master.mp4",
+        "youtubeMetadataPath": "videos/20-sec-life-part-4/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "BrCYMItiEvA",
+        "url": "https://youtu.be/BrCYMItiEvA",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-26T13:06:43.228Z",
+      "updatedAt": "2026-12-28T11:45:05.175Z",
+      "completedAt": "2026-12-26T14:25:58.897Z"
+    },
+    {
+      "episodeId": "ep_69969074c16f",
+      "seriesId": "ser_cc16a5192724",
+      "partNumber": 5,
+      "projectSlug": "20-sec-life-part-5",
+      "episodeTitle": "Why First Numbers Secretly Control Deals",
+      "centralTopic": "The Anchoring Effect (Tversky & Kahneman 1974): how the very first number mentioned in a price tag or negotiation pulls every guess toward it, even when that first number is random",
+      "uniqueAngle": "Fast 28-36s everyday mind trick showing how first numbers act like a magnet on our guesses",
+      "hook": "The very first number you hear secretly rewrites what you think is a fair price.",
+      "mainTakeaway": "Spot the anchor first, mentally throw it out, and decide your real number before negotiating.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/20-sec-life-part-5",
+      "artifacts": {
+        "scriptPath": "videos/20-sec-life-part-5/script/script.md",
+        "storyboardPath": "videos/20-sec-life-part-5/storyboard/storyboard.md",
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/20-sec-life-part-5/research/research_notes.md",
+          "videos/20-sec-life-part-5/research/verified_calculations.json",
+          "videos/20-sec-life-part-5/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/20-sec-life-part-5/research/verified_calculations.json",
+        "voiceoverPath": "videos/20-sec-life-part-5/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/20-sec-life-part-5/renders/20_sec_life_part_5_master.mp4",
+        "youtubeMetadataPath": "videos/20-sec-life-part-5/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "wpg6FvWAHEY",
+        "url": "https://youtu.be/wpg6FvWAHEY",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-27T03:32:29.121Z",
+      "updatedAt": "2026-12-28T11:45:05.320Z",
+      "completedAt": "2026-12-27T03:47:25.459Z"
+    },
+    {
+      "episodeId": "ep_1da778fdb41d",
+      "seriesId": "ser_cc16a5192724",
+      "partNumber": 6,
+      "projectSlug": "20-sec-life-part-6",
+      "episodeTitle": "Why Expecting Less Makes People Do Worse",
+      "centralTopic": "The Pygmalion Effect (Rosenthal & Jacobson 1968): how higher expectations quietly shift attention, warmth, and feedback—lifting real performance like a self-fulfilling prophecy",
+      "uniqueAngle": "",
+      "hook": "",
+      "mainTakeaway": "",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/20-sec-life-part-6",
+      "artifacts": {
+        "scriptPath": "videos/20-sec-life-part-6/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/20-sec-life-part-6/research/research_notes.md",
+          "videos/20-sec-life-part-6/research/verified_calculations.json",
+          "videos/20-sec-life-part-6/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/20-sec-life-part-6/research/verified_calculations.json",
+        "voiceoverPath": "videos/20-sec-life-part-6/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/20-sec-life-part-6/renders/20-sec-life-part-6-master.mp4",
+        "youtubeMetadataPath": "videos/20-sec-life-part-6/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "hGr6hzS4gB0",
+        "url": "https://youtu.be/hGr6hzS4gB0",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-28T11:28:20.456Z",
+      "updatedAt": "2026-12-28T12:28:11.138Z",
+      "completedAt": "2026-12-28T12:28:11.138Z"
     }
   ]
 }
