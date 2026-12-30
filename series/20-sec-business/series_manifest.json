@@ -22,7 +22,7 @@
   "narrativeIdentityNotes": "0–1s shock claim, 1 crisp visual proof, instant loop payoff.",
   "educationalRoadmap": [],
   "createdAt": "2026-12-26T07:08:35.220Z",
-  "updatedAt": "2026-12-30T02:46:26.980Z",
+  "updatedAt": "2026-12-30T03:05:50.692Z",
   "episodes": [
     {
       "episodeId": "ep_4b424efbaae2",
@@ -66,7 +66,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T09:09:22.732Z",
-      "updatedAt": "2026-12-30T02:46:26.169Z",
+      "updatedAt": "2026-12-30T03:05:49.971Z",
       "completedAt": "2026-12-26T09:30:35.635Z"
     },
     {
@@ -111,7 +111,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T13:35:42.057Z",
-      "updatedAt": "2026-12-30T02:46:26.375Z",
+      "updatedAt": "2026-12-30T03:05:50.153Z",
       "completedAt": "2026-12-26T14:57:06.106Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.167Z",
-      "updatedAt": "2026-12-30T02:46:26.578Z",
+      "updatedAt": "2026-12-30T03:05:50.332Z",
       "completedAt": "2026-12-27T04:06:03.698Z"
     },
     {
@@ -201,7 +201,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:21.189Z",
-      "updatedAt": "2026-12-30T02:46:26.776Z",
+      "updatedAt": "2026-12-30T03:05:50.507Z",
       "completedAt": "2026-12-28T12:28:14.088Z"
     },
     {
@@ -246,7 +246,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-29T04:23:25.499Z",
-      "updatedAt": "2026-12-30T02:46:26.979Z",
+      "updatedAt": "2026-12-30T03:05:50.691Z",
       "completedAt": "2026-12-29T04:33:26.343Z"
     }
   ]

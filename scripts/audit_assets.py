@@ -23,7 +23,12 @@ def extract_manifest_json(ts_path: Path) -> dict:
     return json.loads(match.group(1))
 
 
-def audit_manifest(manifest_path: Path, repo_root: Path, allow_empty: bool = False) -> bool:
+def audit_manifest(
+    manifest_path: Path,
+    repo_root: Path,
+    allow_empty: bool = False,
+    min_assets: int = 1,
+) -> bool:
     """Verify every referenced asset in SCENE_ASSETS exists, loads, and has valid alpha if cutout."""
     data = extract_manifest_json(manifest_path)
     public_dir = repo_root / "public"
@@ -32,6 +37,11 @@ def audit_manifest(manifest_path: Path, repo_root: Path, allow_empty: bool = Fal
             print(f"[INFO] {manifest_path} contains 0 real-asset bundles (--allow-empty).")
             return True
         print(f"[FAIL] {manifest_path} contains 0 real-asset bundles (empty manifest).")
+        return False
+
+    total_bundles = len(data)
+    if not allow_empty and total_bundles < min_assets:
+        print(f"[FAIL] {manifest_path} has only {total_bundles} real-asset bundle(s); required >= {min_assets}.")
         return False
 
     all_ok = True
@@ -106,14 +116,28 @@ def audit_manifest(manifest_path: Path, repo_root: Path, allow_empty: bool = Fal
 
 
 def main() -> int:
-    args = [a for a in sys.argv[1:] if a != "--allow-empty"]
-    allow_empty = "--allow-empty" in sys.argv[1:]
+    raw_args = sys.argv[1:]
+    allow_empty = "--allow-empty" in raw_args
+    min_assets = 1
+    args: list[str] = []
+    i = 0
+    while i < len(raw_args):
+        tok = raw_args[i]
+        if tok == "--allow-empty":
+            i += 1
+            continue
+        if tok == "--min-assets" and i + 1 < len(raw_args):
+            min_assets = max(1, int(raw_args[i + 1]))
+            i += 2
+            continue
+        args.append(tok)
+        i += 1
     if not args:
-        print("Usage: python3 scripts/audit_assets.py <path/to/assetManifest.ts> [--allow-empty]")
+        print("Usage: python3 scripts/audit_assets.py <path/to/assetManifest.ts> [--min-assets N] [--allow-empty]")
         return 2
     manifest_path = Path(args[0]).resolve()
     repo_root = Path(__file__).resolve().parent.parent
-    ok = audit_manifest(manifest_path, repo_root, allow_empty=allow_empty)
+    ok = audit_manifest(manifest_path, repo_root, allow_empty=allow_empty, min_assets=min_assets)
     return 0 if ok else 1
 
 

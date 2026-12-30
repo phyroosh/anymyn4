@@ -139,9 +139,10 @@ anymyn4/
 
 ## End-to-End Video Production Pipeline
 
-### 1. Check channels & register/inspect a series episode
+### 1. Check channels & prevent cross-channel topic collisions
 ```bash
 node studio/control-center/series_cli.js channels --json
+node studio/control-center/series_cli.js check-topic "<topic idea>" --channel <channel-key>
 ```
 
 ### 2. Audit the spoken script (ELI10 + US/UK + duration + CTA)
@@ -169,16 +170,28 @@ python3 scripts/extract_whisper_alignment.py \
 ```
 Clamps timestamps monotonically, prevents Whisper hallucination loops (`condition_on_previous_text=False`), and emits `captions.srt` which `youtube.js` uploads automatically via `youtube.captions.insert`.
 
-### 5. Optional: Source real-world photo cutouts (`scripts/media/`)
+### 4b. Master audio (`-13.5 LUFS`, shared pipeline)
+```bash
+python3 scripts/build_episode_audio.py --slug <video-slug>
+```
+Reads lossless `voiceover_gemini_raw.wav` first (no double-MP3 encode), trims runaway silence tails, layers a niche-tuned ducked music bed, places transition/impact SFX on a separate stem, and masters to **`-13.5 LUFS`**.
+
+### 5. Source real-world photo cutouts (`scripts/media/`, mandatory for new episodes)
 ```bash
 uv run --project scripts/media python -m media.cli resolve \
   --brief scripts/<topic>_visual_brief.json \
   --topic <topic> \
   --out-manifest src/<topic>/assetManifest.ts
 
-python3 scripts/audit_assets.py src/<topic>/assetManifest.ts
+python3 scripts/audit_assets.py src/<topic>/assetManifest.ts --min-assets 2
 ```
 Non-200 HTTP errors and request failures log directly to `stderr` across Unsplash, Pexels, Wikimedia, Openverse, and AI fallback providers.
+
+### 5b. Weekly closed-loop US/UK analytics report
+```bash
+node analytics/weekly_report.js --days 28
+```
+Ranks every channel and Short strictly by **US/UK/CA/AU share**, **median APV**, and **subs per 1,000 views** (`WINNER` / `PROMISING` / `STEADY` / `WEAK`).
 
 ### 6. Typecheck & render at 60 FPS
 ```bash

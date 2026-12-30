@@ -319,7 +319,65 @@ function main() {
       return;
     }
 
-    throw new Error(`Unknown command "${cmd}". Available: sync, list, detect, inspect, create-series, start-episode, update-episode, resume-episode, fail-episode, set-series-status, localization-profile, audit-localization`);
+    if (cmd === 'check-topic') {
+      const idea = args.slice(1).join(' ') || flags.topic || flags.title || '';
+      if (!idea.trim()) throw new Error('Usage: series_cli.js check-topic "<topic idea>" [--channel <channelKey>] [--json]');
+      const stop = new Set([
+        'the', 'a', 'an', 'of', 'to', 'in', 'on', 'for', 'and', 'or', 'is', 'are', 'was',
+        'with', 'how', 'why', 'what', 'when', 'your', 'you', 'this', 'that', 'from', 'it',
+        'actually', 'really', 'secret', 'secretly', 'hidden', 'never', 'always', 'stop',
+        'part', 'sec', 'explained', 'rules', 'tricks', 'trap', 'traps'
+      ]);
+      const tokenize = (str) => new Set(
+        String(str || '')
+          .toLowerCase()
+          .replace(/[^a-z0-9\s]+/g, ' ')
+          .split(/\s+/)
+          .filter((w) => w.length >= 3 && !stop.has(w))
+      );
+      const ideaTokens = tokenize(idea);
+      const allSeries = listAllSeries({ sync: false });
+      const hits = [];
+      for (const s of allSeries) {
+        const chKey = s.channelKey || 'anymyn-finance';
+        for (const ep of (s.episodes || [])) {
+          const hay = [ep.episodeTitle, ep.centralTopic, ep.hook, ...(ep.topicsCovered || [])].filter(Boolean).join(' ');
+          const epTokens = tokenize(hay);
+          const overlap = [...ideaTokens].filter((t) => epTokens.has(t));
+          if (overlap.length === 0) continue;
+          const denom = Math.max(1, Math.min(ideaTokens.size, epTokens.size));
+          const score = Number((overlap.length / denom).toFixed(2));
+          if (overlap.length >= 2 || score >= 0.5) {
+            hits.push({
+              channelKey: chKey,
+              sameChannel: flags.channel ? chKey === flags.channel : false,
+              seriesSlug: s.slug,
+              seriesTitle: s.canonicalTitle,
+              partNumber: ep.partNumber,
+              episodeTitle: ep.episodeTitle,
+              projectSlug: ep.projectSlug,
+              overlapTerms: overlap,
+              similarity: score
+            });
+          }
+        }
+      }
+      hits.sort((a, b) => b.similarity - a.similarity || b.overlapTerms.length - a.overlapTerms.length);
+      const blocked = hits.some((h) => h.similarity >= 0.65 && h.overlapTerms.length >= 2);
+      if (asJson) return printJson({ success: true, idea, blocked, collisionCount: hits.length, matches: hits.slice(0, 10) });
+      if (!hits.length) {
+        console.log(`✅ CLEAN: No topic collisions found across all 5 channels for "${idea}".`);
+      } else {
+        console.log(`${blocked ? '⚠️  COLLISION RISK' : 'ℹ️  SIMILAR TOPICS'} for "${idea}" (${hits.length} match${hits.length === 1 ? '' : 'es'}):`);
+        hits.slice(0, 8).forEach((h) => {
+          const scope = h.sameChannel ? 'SAME CHANNEL' : `CROSS-CHANNEL (${h.channelKey})`;
+          console.log(`  - [${scope}] ${h.seriesSlug} #${h.partNumber}: "${h.episodeTitle}" (score=${h.similarity}, terms=${h.overlapTerms.join(', ')})`);
+        });
+      }
+      return;
+    }
+
+    throw new Error(`Unknown command "${cmd}". Available: sync, list, detect, inspect, check-topic, create-series, start-episode, update-episode, resume-episode, fail-episode, set-series-status, localization-profile, audit-localization`);
   } catch (err) {
     if (asJson) {
       printJson({ success: false, error: err.message });

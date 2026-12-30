@@ -22,7 +22,7 @@
   "narrativeIdentityNotes": "Start with a tiny everyday object, double/zoom step by step with escalating counters, end with a jaw-dropping cosmic landing.",
   "educationalRoadmap": [],
   "createdAt": "2026-12-26T07:21:29.469Z",
-  "updatedAt": "2026-12-30T02:46:25.953Z",
+  "updatedAt": "2026-12-30T03:05:51.701Z",
   "episodes": [
     {
       "episodeId": "ep_06adb325da48",
@@ -66,7 +66,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T09:09:23.075Z",
-      "updatedAt": "2026-12-30T02:46:25.134Z",
+      "updatedAt": "2026-12-30T03:05:50.905Z",
       "completedAt": "2026-12-26T10:03:24.450Z"
     },
     {
@@ -111,7 +111,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T14:19:33.039Z",
-      "updatedAt": "2026-12-30T02:46:25.341Z",
+      "updatedAt": "2026-12-30T03:05:51.110Z",
       "completedAt": "2026-12-26T15:06:58.973Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.204Z",
-      "updatedAt": "2026-12-30T02:46:25.555Z",
+      "updatedAt": "2026-12-30T03:05:51.299Z",
       "completedAt": "2026-12-28T11:23:50.614Z"
     },
     {
@@ -201,7 +201,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:21.318Z",
-      "updatedAt": "2026-12-30T02:46:25.752Z",
+      "updatedAt": "2026-12-30T03:05:51.512Z",
       "completedAt": "2026-12-28T12:28:14.568Z"
     },
     {
@@ -246,7 +246,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-29T04:34:47.071Z",
-      "updatedAt": "2026-12-30T02:46:25.949Z",
+      "updatedAt": "2026-12-30T03:05:51.701Z",
       "completedAt": "2026-12-29T04:47:24.309Z"
     }
   ]

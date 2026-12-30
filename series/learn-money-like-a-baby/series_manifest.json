@@ -22,7 +22,7 @@
   "narrativeIdentityNotes": "Explain-Like-I-m-10 (ELI10) storytelling: toy-first analogies, zero textbook attribution, 3-number diet, kitchen-table spoken English, scripts/audit_script.py PASS",
   "educationalRoadmap": [],
   "createdAt": "2026-12-05T10:40:28.875Z",
-  "updatedAt": "2026-12-30T02:46:35.271Z",
+  "updatedAt": "2026-12-30T03:05:43.224Z",
   "episodes": [
     {
       "episodeId": "ep_8a52fcb6fa89",
@@ -68,7 +68,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-05T10:40:29.151Z",
-      "updatedAt": "2026-12-30T02:46:34.225Z",
+      "updatedAt": "2026-12-30T03:05:41.195Z",
       "completedAt": "2026-12-05T11:59:15.810Z"
     },
     {
@@ -115,7 +115,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-07T11:30:17.440Z",
-      "updatedAt": "2026-12-30T02:46:34.229Z",
+      "updatedAt": "2026-12-30T03:05:41.199Z",
       "completedAt": "2026-12-07T12:19:00.966Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-08T07:00:17.755Z",
-      "updatedAt": "2026-12-30T02:46:34.233Z",
+      "updatedAt": "2026-12-30T03:05:41.203Z",
       "completedAt": "2026-12-08T07:30:04.379Z"
     },
     {
@@ -197,7 +197,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T05:40:59.834Z",
-      "updatedAt": "2026-12-30T02:46:34.236Z",
+      "updatedAt": "2026-12-30T03:05:41.207Z",
       "completedAt": "2026-12-09T07:05:09.211Z"
     },
     {
@@ -238,7 +238,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-22T18:30:22Z",
-      "updatedAt": "2026-12-30T02:46:34.239Z",
+      "updatedAt": "2026-12-30T03:05:41.210Z",
       "completedAt": "2026-12-22T18:30:22Z"
     },
     {
@@ -279,7 +279,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-25T18:30:01Z",
-      "updatedAt": "2026-12-30T02:46:34.242Z",
+      "updatedAt": "2026-12-30T03:05:41.214Z",
       "completedAt": "2026-12-25T18:30:01Z"
     },
     {
@@ -324,7 +324,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T05:14:48.263Z",
-      "updatedAt": "2026-12-30T02:46:34.442Z",
+      "updatedAt": "2026-12-30T03:05:41.596Z",
       "completedAt": "2026-12-26T05:23:12.231Z"
     },
     {
@@ -369,7 +369,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T12:33:24.662Z",
-      "updatedAt": "2026-12-30T02:46:34.643Z",
+      "updatedAt": "2026-12-30T03:05:41.994Z",
       "completedAt": "2026-12-26T12:54:09.497Z"
     },
     {
@@ -414,7 +414,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.098Z",
-      "updatedAt": "2026-12-30T02:46:34.850Z",
+      "updatedAt": "2026-12-30T03:05:42.445Z",
       "completedAt": "2026-12-27T03:49:47.732Z"
     },
     {
@@ -459,7 +459,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:19.990Z",
-      "updatedAt": "2026-12-30T02:46:35.050Z",
+      "updatedAt": "2026-12-30T03:05:42.834Z",
       "completedAt": "2026-12-28T12:28:09.248Z"
     },
     {
@@ -504,7 +504,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-29T03:32:28.143Z",
-      "updatedAt": "2026-12-30T02:46:35.271Z",
+      "updatedAt": "2026-12-30T03:05:43.223Z",
       "completedAt": "2026-12-29T03:42:09.868Z"
     }
   ]

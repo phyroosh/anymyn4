@@ -22,7 +22,10 @@ Follow this exact architecture for every new video:
 - Use **`UnifiedSceneRenderer`** from `src/kit/scene/UnifiedSceneRenderer.tsx` (Shorts) or `LongformSceneRenderer` / `HybridSceneRenderer` (Long-Form)
 - **Luminance Pendulum** — alternate `dark` / `light` / `accent` across consecutive scenes (never repeat the same canvas back-to-back)
 - **4-Typeface Engine** — combine `authority`, `prestige`, `human`, and `monument` spans with `emphasisTier: "ambient" | "anchor" | "peak"`, underlines, and kinetic `slam` triggers
-- **Audio** — generate narration with `python3 scripts/generate_gemini_tts.py`, align scene timing to real spoken audio (`extract_whisper_alignment.py` or `ffprobe` + Whisper), and keep zero blank frames (`localFrame = 0` visible)
+- **Audio** — generate narration with `python3 scripts/generate_gemini_tts.py`, align scene timing and `.srt` captions with `extract_whisper_alignment.py --out-srt`, and master via the single shared pipeline **`python3 scripts/build_episode_audio.py --slug <slug>`** (never copy-paste per-episode sine-pad scripts).
+- **Real-World Visual Assets (Mandatory for New Episodes)** — source **2–3 real-world photo cutouts/plates** via `uv run --project scripts/media python -m media.cli resolve` and verify with `python3 scripts/audit_assets.py src/<topic>/assetManifest.ts --min-assets 2` instead of shipping 100% vector clipart.
+- **No Cross-Channel Topic Collisions** — always run `node studio/control-center/series_cli.js check-topic "<idea>" --channel <channelKey>` before scripting a new episode.
+- **Closed-Loop Analytics** — run `node analytics/weekly_report.js` weekly to rank Shorts by **US/UK/CA/AU share**, **APV**, and **subs/1k views**, doubling down on winners.
 - **Verify** — register in `src/Root.tsx`, run `npx tsc --noEmit`, render with `npx remotion render`, and inspect key rendered frames visually before declaring done.
 
 ## Studio & YouTube

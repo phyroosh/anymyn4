@@ -86,7 +86,23 @@ US_LOCALIZATION_RULES: list[tuple[str, str]] = [
 # Spoken CTA / loop cue check (warning only)
 CTA_LOOP_RE = re.compile(
     r"\b(?:comment|tell me|would you|what would you|drop a|let me know|subscribe|follow|"
-    r"which one|have you ever|part\s+\d+|next part|watch again|that'?s why)\b",
+    r"which one|have you ever|part\s+\d+|next part|watch again|that'?s why|which is why|"
+    r"so next time|before you|pick the|try this)\b",
+    re.IGNORECASE,
+)
+
+# Weak / slow hook openers that lose US/UK Shorts viewers in the first 1.2s
+WEAK_HOOK_OPENER_RE = re.compile(
+    r"^\s*(?:today\s+we(?:'re|\s+are)|in\s+this\s+video|hey\s+guys|welcome\s+back|"
+    r"have\s+you\s+ever\s+wondered|did\s+you\s+know\s+that|let(?:'s|\s+us)\s+talk\s+about|"
+    r"most\s+people\s+don'?t\s+know\s+this\s+about)\b",
+    re.IGNORECASE,
+)
+
+# Strong hook curiosity / conflict / payoff tokens
+STRONG_HOOK_RE = re.compile(
+    r"(\$\d|\d+|never|stop|quietly|secret(?:ly)?|trick|trap|wrong|actually|free|"
+    r"cost(?:s|ing)?|lose|steal|fake|hidden|zero|double|half|worst|lie|really|\?)",
     re.IGNORECASE,
 )
 
@@ -640,17 +656,28 @@ def audit_spoken_text(
             )
             score -= 15
 
-    # 11. Series duration / word-budget check (Short format)
+    # 11. Series duration / word-budget check (Short format) + estimated duration @ 175 WPM
     slug_l = (source_slug or "").lower()
+    estimated_duration_sec = round((word_count / 175.0) * 60.0, 1) if word_count else 0.0
     if format_kind == "short" and word_count > 0:
         if "20-sec-" in slug_l or slug_l.startswith("20-sec"):
-            if word_count > 68:
+            if word_count > 75:
+                findings.append(
+                    AuditFinding(
+                        severity="error",
+                        category="duration_drift",
+                        match=f"{word_count} words (~{estimated_duration_sec}s) for 20-sec Short",
+                        suggestion="20-sec Shorts MUST stay under 75 words (target 48–64 words / 16–22s at 175 WPM).",
+                    )
+                )
+                score -= 12
+            elif word_count > 65:
                 findings.append(
                     AuditFinding(
                         severity="warning",
                         category="duration_drift",
-                        match=f"{word_count} words for 20-sec Short",
-                        suggestion="20-sec Shorts target 50–65 words (~18–24s at 175 WPM). Tighten filler beats.",
+                        match=f"{word_count} words (~{estimated_duration_sec}s) for 20-sec Short",
+                        suggestion="20-sec Shorts perform best at 48–64 words (~16–22s) so replays push APV >100%.",
                     )
                 )
                 score -= 6
@@ -659,25 +686,65 @@ def audit_spoken_text(
                 AuditFinding(
                     severity="warning",
                     category="duration_drift",
-                    match=f"{word_count} words for standard Short",
-                    suggestion="Standard Shorts perform best at 135–195 words (~48–62s at 175 WPM).",
+                    match=f"{word_count} words (~{estimated_duration_sec}s) for standard Short",
+                    suggestion="Standard Shorts perform best at 135–190 words (~46–64s at 175 WPM).",
                 )
             )
             score -= 5
 
-    # 12. Spoken engagement / loop cue check (Short format)
-    if format_kind == "short" and not CTA_LOOP_RE.search(spoken_text):
+    # 12. 1.2-second Hook punchiness check (first sentence)
+    hook_sentence = sentences[0].strip() if sentences else ""
+    hook_words = len(re.findall(r"[A-Za-z0-9']+(?:-[A-Za-z0-9']+)*", hook_sentence))
+    hook_score = 100
+    if format_kind == "short" and hook_sentence:
+        if WEAK_HOOK_OPENER_RE.search(hook_sentence):
+            findings.append(
+                AuditFinding(
+                    severity="warning",
+                    category="weak_hook",
+                    match=f'Slow opener: "{hook_sentence[:60]}"',
+                    suggestion="Cut throat-clearing intros — open directly on the conflict, surprise, or dollar stakes in word 1.",
+                )
+            )
+            hook_score -= 30
+            score -= 6
+        if hook_words > 14:
+            findings.append(
+                AuditFinding(
+                    severity="warning",
+                    category="weak_hook",
+                    match=f"Hook is {hook_words} words",
+                    suggestion="Tighten line 1 to <= 12 words so the hook lands cleanly inside the first 1.2–3.5 seconds.",
+                )
+            )
+            hook_score -= 20
+            score -= 4
+        if not STRONG_HOOK_RE.search(hook_sentence):
+            findings.append(
+                AuditFinding(
+                    severity="warning",
+                    category="weak_hook",
+                    match="Hook lacks stakes/tension word",
+                    suggestion="Add a concrete number, contradiction, or stakes word (e.g., 'quietly costs', 'trap', 'free', 'never').",
+                )
+            )
+            hook_score -= 20
+            score -= 4
+
+    # 13. Spoken engagement / loop cue check (Short format — inspect last 2 sentences)
+    outro_tail = " ".join(sentences[-2:]) if sentences else spoken_text
+    if format_kind == "short" and not CTA_LOOP_RE.search(outro_tail):
         findings.append(
             AuditFinding(
                 severity="warning",
                 category="missing_cta_loop",
-                match="No spoken question/CTA/loop cue",
-                suggestion="Close with a crisp question or seamless loop phrase (e.g., 'Would you take the cash?', 'And that's why...').",
+                match="No closing question/CTA/loop cue",
+                suggestion="Close the last line with a sharp question ('Would you take the cash?') or seamless loop back to frame 0 ('And that's why...').",
             )
         )
         score -= 4
 
-    # 13. Optional TTS file hygiene check
+    # 14. Optional TTS file hygiene check
     if tts_raw_text is not None:
         tts_findings = check_tts_hygiene(tts_raw_text)
         findings.extend(tts_findings)
@@ -703,6 +770,9 @@ def audit_spoken_text(
         "metrics": {
             "format": format_kind,
             "wordCount": word_count,
+            "estimatedDurationSec": estimated_duration_sec,
+            "hookWords": hook_words,
+            "hookScore": max(0, hook_score),
             "sentenceCount": len(sentences),
             "avgSentenceWords": avg_sentence_words,
             "maxSentenceWords": max_sentence_words,

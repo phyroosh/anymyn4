@@ -22,7 +22,7 @@
   "narrativeIdentityNotes": "Lead with a concrete everyday phone habit or shock cost (e.g., why free VPN apps cost more than paid ones), show the hidden data flow, end with a 1-tap fix.",
   "educationalRoadmap": [],
   "createdAt": "2026-12-26T06:56:20.340Z",
-  "updatedAt": "2026-12-30T02:46:32.126Z",
+  "updatedAt": "2026-12-30T03:05:45.040Z",
   "episodes": [
     {
       "episodeId": "ep_97265636ab93",
@@ -66,7 +66,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T09:09:21.027Z",
-      "updatedAt": "2026-12-30T02:46:31.310Z",
+      "updatedAt": "2026-12-30T03:05:43.582Z",
       "completedAt": "2026-12-26T09:22:40.827Z"
     },
     {
@@ -111,7 +111,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T13:29:59.519Z",
-      "updatedAt": "2026-12-30T02:46:31.505Z",
+      "updatedAt": "2026-12-30T03:05:43.931Z",
       "completedAt": "2026-12-26T14:34:03.085Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.160Z",
-      "updatedAt": "2026-12-30T02:46:31.699Z",
+      "updatedAt": "2026-12-30T03:05:44.295Z",
       "completedAt": "2026-12-27T04:08:10.478Z"
     },
     {
@@ -201,7 +201,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:20.589Z",
-      "updatedAt": "2026-12-30T02:46:31.916Z",
+      "updatedAt": "2026-12-30T03:05:44.733Z",
       "completedAt": "2026-12-28T12:28:11.610Z"
     },
     {
@@ -246,7 +246,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-29T04:14:08.324Z",
-      "updatedAt": "2026-12-30T02:46:32.125Z",
+      "updatedAt": "2026-12-30T03:05:45.039Z",
       "completedAt": "2026-12-29T04:20:56.942Z"
     }
   ]

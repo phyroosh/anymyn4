@@ -22,7 +22,7 @@
   "narrativeIdentityNotes": "Open with the impossible-sounding question, break the physics into 2–3 visual steps, deliver the surprising truth.",
   "educationalRoadmap": [],
   "createdAt": "2026-12-26T07:21:30.415Z",
-  "updatedAt": "2026-12-30T02:46:24.921Z",
+  "updatedAt": "2026-12-30T03:05:52.894Z",
   "episodes": [
     {
       "episodeId": "ep_6fecd45fd252",
@@ -66,7 +66,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T09:09:23.424Z",
-      "updatedAt": "2026-12-30T02:46:24.080Z",
+      "updatedAt": "2026-12-30T03:05:51.919Z",
       "completedAt": "2026-12-26T10:03:24.717Z"
     },
     {
@@ -111,7 +111,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T14:19:33.158Z",
-      "updatedAt": "2026-12-30T02:46:24.298Z",
+      "updatedAt": "2026-12-30T03:05:52.124Z",
       "completedAt": "2026-12-26T15:03:24.475Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.198Z",
-      "updatedAt": "2026-12-30T02:46:24.504Z",
+      "updatedAt": "2026-12-30T03:05:52.334Z",
       "completedAt": "2026-12-28T11:23:49.857Z"
     },
     {
@@ -201,7 +201,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:21.440Z",
-      "updatedAt": "2026-12-30T02:46:24.710Z",
+      "updatedAt": "2026-12-30T03:05:52.662Z",
       "completedAt": "2026-12-28T12:28:15.050Z"
     },
     {
@@ -246,7 +246,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-29T04:34:47.204Z",
-      "updatedAt": "2026-12-30T02:46:24.920Z",
+      "updatedAt": "2026-12-30T03:05:52.893Z",
       "completedAt": "2026-12-29T04:47:24.568Z"
     }
   ]

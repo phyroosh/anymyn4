@@ -422,22 +422,20 @@ def smart_mix_stems(
 
         # Read back the mastered array
         final_master, _ = sf.read(final_mastered_wav)
-    final_peak = float(np.max(np.abs(final_master)))
-    final_peak_dbfs = linear_to_db(final_peak)
-    measured_lufs = measure_integrated_lufs(final_mastered_wav)
-    
-    # 10. MP3 Export
-    if output_mp3_path:
-        os.makedirs(os.path.dirname(os.path.abspath(output_mp3_path)), exist_ok=True)
-        cmd_mp3 = [
-            "ffmpeg", "-y", "-i", final_mastered_wav,
-            "-b:a", "256k", output_mp3_path
-        ]
-        subprocess.run(cmd_mp3, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
-        
-    if not output_wav_path and os.path.exists(final_mastered_wav):
-        os.remove(final_mastered_wav)
-        
+        final_peak = float(np.max(np.abs(final_master)))
+        final_peak_dbfs = linear_to_db(final_peak)
+        measured_lufs = measure_integrated_lufs(final_mastered_wav)
+
+        # 10. MP3 Export
+        if output_mp3_path:
+            os.makedirs(os.path.dirname(os.path.abspath(output_mp3_path)), exist_ok=True)
+            cmd_mp3 = [
+                "ffmpeg", "-y", "-i", final_mastered_wav,
+                "-b:a", "256k", output_mp3_path
+            ]
+            subprocess.run(cmd_mp3, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
+
+    loudness_pass = (measured_lufs is not None) and (-14.5 <= measured_lufs <= -12.5)
     telemetry = {
         "voice": v_metrics,
         "music": m_metrics,
@@ -450,7 +448,7 @@ def smart_mix_stems(
             "voice_to_music_ratio_db": voice_to_music_ratio_db,
             "voice_to_sfx_ratio_db": voice_to_sfx_ratio_db,
             "speech_intelligibility_pass": voice_to_music_ratio_db >= 14.0 and voice_to_sfx_ratio_db >= 10.0,
-            "loudness_pass": -14.5 <= measured_lufs <= -12.5
+            "loudness_pass": loudness_pass
         }
     }
     return final_master, telemetry
