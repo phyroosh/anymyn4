@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 24,
-  "latestCompletedPart": 26,
-  "nextPartNumber": 27,
-  "youtubePlaylistId": null,
+  "producedCount": 25,
+  "latestCompletedPart": 27,
+  "nextPartNumber": 28,
+  "youtubePlaylistId": "PLTLLp-9GSAVc",
   "visualIdentityNotes": "Unified Ivory Grid Studio (#F3EFE5 / #FAF7F0 / #E9DFC9), tactile physical metaphors, zero dark dashboard cards",
   "narrativeIdentityNotes": "Curious 10-Year-Old standard, spoken delivery, retention-engineered open loops",
   "educationalRoadmap": [],
   "createdAt": "2026-11-11T16:26:52.111Z",
-  "updatedAt": "2026-12-28T12:28:08.756Z",
+  "updatedAt": "2026-12-30T02:46:22.815Z",
   "episodes": [
     {
       "episodeId": "ep_816b93818ab0",
@@ -68,7 +68,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-11T16:26:52.311Z",
-      "updatedAt": "2026-12-28T11:45:10.205Z",
+      "updatedAt": "2026-12-30T02:46:21.277Z",
       "completedAt": "2026-11-11T16:32:11.270Z"
     },
     {
@@ -115,7 +115,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-12T03:34:19.794Z",
-      "updatedAt": "2026-12-28T11:45:10.208Z",
+      "updatedAt": "2026-12-30T02:46:21.282Z",
       "completedAt": "2026-11-12T04:04:16.725Z"
     },
     {
@@ -251,7 +251,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-17T09:01:44.873Z",
-      "updatedAt": "2026-12-28T11:45:10.212Z",
+      "updatedAt": "2026-12-30T02:46:21.287Z",
       "completedAt": "2026-11-17T13:34:40.269Z"
     },
     {
@@ -292,7 +292,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-19T07:13:29.429Z",
-      "updatedAt": "2026-12-28T11:45:10.216Z",
+      "updatedAt": "2026-12-30T02:46:21.293Z",
       "completedAt": "2026-11-19T08:10:24.655Z"
     },
     {
@@ -333,7 +333,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-20T15:21:19.662Z",
-      "updatedAt": "2026-12-28T11:45:10.219Z",
+      "updatedAt": "2026-12-30T02:46:21.299Z",
       "completedAt": "2026-11-20T16:29:42.897Z"
     },
     {
@@ -374,7 +374,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-22T11:07:36.648Z",
-      "updatedAt": "2026-12-28T11:45:10.222Z",
+      "updatedAt": "2026-12-30T02:46:21.304Z",
       "completedAt": "2026-11-23T17:21:39.949Z"
     },
     {
@@ -415,7 +415,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-25T04:30:13.008Z",
-      "updatedAt": "2026-12-28T11:45:10.225Z",
+      "updatedAt": "2026-12-30T02:46:21.309Z",
       "completedAt": "2026-11-25T05:28:31.105Z"
     },
     {
@@ -462,7 +462,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-29T15:31:20.011Z",
-      "updatedAt": "2026-12-28T11:45:10.229Z",
+      "updatedAt": "2026-12-30T02:46:21.314Z",
       "completedAt": "2026-11-29T16:44:40.956Z"
     },
     {
@@ -509,7 +509,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-11-30T19:17:12.624Z",
-      "updatedAt": "2026-12-28T11:45:10.232Z",
+      "updatedAt": "2026-12-30T02:46:21.410Z",
       "completedAt": "2026-12-02T21:12:11.133Z"
     },
     {
@@ -556,7 +556,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-03T05:32:38.644Z",
-      "updatedAt": "2026-12-28T11:45:10.235Z",
+      "updatedAt": "2026-12-30T02:46:21.414Z",
       "completedAt": "2026-12-03T05:57:41.135Z"
     },
     {
@@ -597,7 +597,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-04T14:06:28.564Z",
-      "updatedAt": "2026-12-28T11:45:10.238Z",
+      "updatedAt": "2026-12-30T02:46:21.419Z",
       "completedAt": "2026-12-04T15:33:09.483Z"
     },
     {
@@ -638,7 +638,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-07T13:22:05.382Z",
-      "updatedAt": "2026-12-28T11:45:10.240Z",
+      "updatedAt": "2026-12-30T02:46:21.424Z",
       "completedAt": "2026-12-07T13:42:13.430Z"
     },
     {
@@ -685,7 +685,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T01:15:31.337Z",
-      "updatedAt": "2026-12-28T11:45:10.244Z",
+      "updatedAt": "2026-12-30T02:46:21.428Z",
       "completedAt": "2026-12-09T01:26:01.023Z"
     },
     {
@@ -732,7 +732,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T06:45:55.157Z",
-      "updatedAt": "2026-12-28T11:45:10.247Z",
+      "updatedAt": "2026-12-30T02:46:21.435Z",
       "completedAt": "2026-12-09T07:12:23.604Z"
     },
     {
@@ -779,7 +779,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-10T06:34:32.410Z",
-      "updatedAt": "2026-12-28T11:45:10.250Z",
+      "updatedAt": "2026-12-30T02:46:21.438Z",
       "completedAt": "2026-12-10T06:50:37.466Z"
     },
     {
@@ -826,7 +826,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T04:40:53.079Z",
-      "updatedAt": "2026-12-28T11:45:10.252Z",
+      "updatedAt": "2026-12-30T02:46:21.443Z",
       "completedAt": "2026-12-17T04:54:24.795Z"
     },
     {
@@ -873,7 +873,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T06:33:07.643Z",
-      "updatedAt": "2026-12-28T11:45:10.254Z",
+      "updatedAt": "2026-12-30T02:46:21.446Z",
       "completedAt": "2026-12-18T11:53:50.028Z"
     },
     {
@@ -914,7 +914,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-19T06:32:16.569Z",
-      "updatedAt": "2026-12-28T11:45:10.257Z",
+      "updatedAt": "2026-12-30T02:46:21.450Z",
       "completedAt": "2026-12-19T06:46:12.002Z"
     },
     {
@@ -955,7 +955,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-21T18:30:25Z",
-      "updatedAt": "2026-12-28T11:45:10.260Z",
+      "updatedAt": "2026-12-30T02:46:21.454Z",
       "completedAt": "2026-12-21T18:30:25Z"
     },
     {
@@ -996,7 +996,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-24T18:30:34Z",
-      "updatedAt": "2026-12-28T11:45:10.262Z",
+      "updatedAt": "2026-12-30T02:46:21.458Z",
       "completedAt": "2026-12-24T18:30:34Z"
     },
     {
@@ -1041,7 +1041,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T05:15:02.651Z",
-      "updatedAt": "2026-12-28T11:45:10.405Z",
+      "updatedAt": "2026-12-30T02:46:21.772Z",
       "completedAt": "2026-12-26T05:33:41.486Z"
     },
     {
@@ -1086,7 +1086,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T12:33:38.112Z",
-      "updatedAt": "2026-12-28T11:45:10.552Z",
+      "updatedAt": "2026-12-30T02:46:22.068Z",
       "completedAt": "2026-12-26T13:06:04.942Z"
     },
     {
@@ -1131,7 +1131,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.108Z",
-      "updatedAt": "2026-12-28T11:45:10.699Z",
+      "updatedAt": "2026-12-30T02:46:22.327Z",
       "completedAt": "2026-12-27T03:49:47.985Z"
     },
     {
@@ -1176,8 +1176,53 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:19.863Z",
-      "updatedAt": "2026-12-28T12:28:08.751Z",
+      "updatedAt": "2026-12-30T02:46:22.576Z",
       "completedAt": "2026-12-28T12:28:08.751Z"
+    },
+    {
+      "episodeId": "ep_ce1643435113",
+      "seriesId": "ser_a5ed2045a057",
+      "partNumber": 27,
+      "projectSlug": "money-management-part-27",
+      "episodeTitle": "Why 0% Financing Still Costs You Extra",
+      "centralTopic": "Hidden price markups baked into 0% APR financing deals vs cash rebate plus standard loan",
+      "uniqueAngle": "Zero percent financing often costs more because you give up the cash rebate",
+      "hook": "A zero percent loan can quietly charge you thousands extra.",
+      "mainTakeaway": "Always compare the cash price with rebates against the 0% total price.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/money-management-part-27",
+      "artifacts": {
+        "scriptPath": "videos/money-management-part-27/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/money-management-part-27/research/research_notes.md",
+          "videos/money-management-part-27/research/verified_calculations.json",
+          "videos/money-management-part-27/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/money-management-part-27/research/verified_calculations.json",
+        "voiceoverPath": "videos/money-management-part-27/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/money-management-part-27/renders/money_management_part_27_master.mp4",
+        "youtubeMetadataPath": "videos/money-management-part-27/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "pjMnlpZ0Yvg",
+        "url": "https://youtu.be/pjMnlpZ0Yvg",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-29T03:32:28.004Z",
+      "updatedAt": "2026-12-30T02:46:22.814Z",
+      "completedAt": "2026-12-29T03:42:09.593Z"
     }
   ]
 }

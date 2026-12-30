@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 4,
-  "latestCompletedPart": 4,
-  "nextPartNumber": 5,
+  "producedCount": 5,
+  "latestCompletedPart": 5,
+  "nextPartNumber": 6,
   "youtubePlaylistId": "PLebmR30v83Qg",
   "visualIdentityNotes": "Bold single-number reveals, minimal orbital rings, clean high-contrast 20s kinetic pacing.",
   "narrativeIdentityNotes": "0–1s jaw-drop hook, 1 visual scale proof, seamless loop ending.",
   "educationalRoadmap": [],
   "createdAt": "2026-12-26T07:21:31.268Z",
-  "updatedAt": "2026-12-28T12:28:15.476Z",
+  "updatedAt": "2026-12-30T02:46:23.851Z",
   "episodes": [
     {
       "episodeId": "ep_6485d22aafbe",
@@ -66,7 +66,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T09:09:23.766Z",
-      "updatedAt": "2026-12-28T11:45:08.593Z",
+      "updatedAt": "2026-12-30T02:46:23.030Z",
       "completedAt": "2026-12-26T10:03:24.978Z"
     },
     {
@@ -111,7 +111,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T14:19:33.293Z",
-      "updatedAt": "2026-12-28T11:45:08.732Z",
+      "updatedAt": "2026-12-30T02:46:23.223Z",
       "completedAt": "2026-12-26T15:05:04.034Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.191Z",
-      "updatedAt": "2026-12-28T11:45:08.872Z",
+      "updatedAt": "2026-12-30T02:46:23.431Z",
       "completedAt": "2026-12-28T11:23:49.042Z"
     },
     {
@@ -201,8 +201,53 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:21.561Z",
-      "updatedAt": "2026-12-28T12:28:15.475Z",
+      "updatedAt": "2026-12-30T02:46:23.644Z",
       "completedAt": "2026-12-28T12:28:15.475Z"
+    },
+    {
+      "episodeId": "ep_aedea2bfedab",
+      "seriesId": "ser_a1e46ef58693",
+      "partNumber": 5,
+      "projectSlug": "20-sec-space-part-5",
+      "episodeTitle": "Neptune Just Finished Its First Year in 2011",
+      "centralTopic": "Neptune completed its first full orbit since discovery in 1846 on July 12, 2011 (~165 Earth years)",
+      "uniqueAngle": "Fast cosmic clock comparison showing Neptune's 165-year orbit, 30x distance, and slow speed vs Earth",
+      "hook": "Neptune was found in 1846. It just finished its very first lap in 2011.",
+      "mainTakeaway": "At ~30 times Earth's distance from the Sun and ~12,150 mph, one Neptune year takes 165 Earth years.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/20-sec-space-part-5",
+      "artifacts": {
+        "scriptPath": "videos/20-sec-space-part-5/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/20-sec-space-part-5/research/research_notes.md",
+          "videos/20-sec-space-part-5/research/verified_calculations.json",
+          "videos/20-sec-space-part-5/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/20-sec-space-part-5/research/verified_calculations.json",
+        "voiceoverPath": "videos/20-sec-space-part-5/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/20-sec-space-part-5/renders/20_sec_space_part_5_master.mp4",
+        "youtubeMetadataPath": "videos/20-sec-space-part-5/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "alVDQUo05fw",
+        "url": "https://youtu.be/alVDQUo05fw",
+        "publicationStatus": "scheduled",
+        "playlistId": "PLebmR30v83Qg"
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-29T04:34:47.336Z",
+      "updatedAt": "2026-12-30T02:46:23.850Z",
+      "completedAt": "2026-12-29T04:47:24.820Z"
     }
   ]
 }

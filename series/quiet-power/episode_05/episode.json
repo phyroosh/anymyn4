@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_92d753529c11",
+  "seriesSlug": "quiet-power",
+  "seriesTitle": "Quiet Power",
+  "episodeId": "ep_b14c3d839a11",
+  "partNumber": 5,
+  "projectSlug": "quiet-power-part-5",
+  "episodeTitle": "Stop Giving Excuses When You Say No",
+  "centralTopic": "Boundary communication: why over-explaining excuses when saying no hands the other person handles to argue with, vs one calm kind line",
+  "uniqueAngle": "Direct practical word-for-word boundary script contrasted with excuse handles",
+  "hook": "Every excuse you add to a no is a handle they can grab.",
+  "mainTakeaway": "Say: Thanks for asking — I can't make it this time. Then let it breathe.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/quiet-power-part-5",
+  "artifacts": {
+    "scriptPath": "videos/quiet-power-part-5/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/quiet-power-part-5/research/research_notes.md",
+      "videos/quiet-power-part-5/research/verified_calculations.json",
+      "videos/quiet-power-part-5/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/quiet-power-part-5/research/verified_calculations.json",
+    "voiceoverPath": "videos/quiet-power-part-5/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/quiet-power-part-5/renders/quiet_power_part_5_master.mp4",
+    "youtubeMetadataPath": "videos/quiet-power-part-5/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "9gBUOTZnFOM",
+    "url": "https://youtu.be/9gBUOTZnFOM",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-29T03:42:52.261Z",
+  "updatedAt": "2026-12-30T02:46:19.324Z",
+  "completedAt": "2026-12-29T04:12:31.568Z"
+}

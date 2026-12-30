@@ -1,0 +1,75 @@
+{
+  "slug": "20-sec-money-part-6",
+  "channelKey": "anymyn-finance",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-29T03:35:00.000Z",
+  "updatedAt": "2026-12-29T03:35:00.000Z",
+  "title": "The 3-Second Math Trick That Doubles Money",
+  "recommendedTitle": "The 3-Second Math Trick That Doubles Money",
+  "alternativeTitles": [
+    "The Rule of 72 Explained in 22 Seconds",
+    "How Fast Will Your Money Double? (72 ÷ Rate)",
+    "Divide 72 by Your Return to See Your Future",
+    "Why 8% Doubles Your Money in 9 Years"
+  ],
+  "thumbnailHook": "72 ÷ RATE = 2X",
+  "engagementPrompt": "Quick question: What rate do you mentally plug into 72 first?",
+  "description": "Want to know when your money doubles in three seconds? Use the Rule of 72: divide 72 by your yearly return rate.\n\n• 2% → 36 yrs (exact: 35.00 yrs)\n• 6% → 12 yrs (exact: 11.90 yrs)\n• 8% → 9 yrs (exact: 9.01 yrs — $1,000 hits $1,999!)\n• 12% → 6 yrs (exact: 6.12 yrs)\n\n💬 Quick question: What rate do you mentally plug into 72 first?\n\nSERIES: 20-Sec Money — Part 6\nPrevious Episode (Part 5): Why a 50% Loss Needs a 100% Gain to Break Even\nUp Next: Part 7 in the 20-Sec Money series\n\nTIMESTAMPS:\n00:00 Double in 3 Seconds\n00:03 The Formula: 72 ÷ Rate\n00:06 8% = 9 Years Flat\n00:12 6% vs 12% Proof\n00:17 The Rule of 72 Cheat Sheet\n\nRESEARCH & DATA SOURCES:\n• U.S. Securities and Exchange Commission (Investor.gov) — Compound Interest & Rule of 72\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.\n\n#PersonalFinance #MoneyManagement #FinancialLiteracy #ANYMYN",
+  "chapters": [
+    { "time": "00:00", "title": "Double in 3 Seconds", "sec": 0 },
+    { "time": "00:03", "title": "The Formula: 72 ÷ Rate", "sec": 3 },
+    { "time": "00:06", "title": "8% = 9 Years Flat", "sec": 6 },
+    { "time": "00:12", "title": "6% vs 12% Proof", "sec": 12 },
+    { "time": "00:17", "title": "The Rule of 72 Cheat Sheet", "sec": 17 }
+  ],
+  "tags": [
+    "rule of 72",
+    "how fast does money double",
+    "compound interest trick",
+    "20 sec money",
+    "mental math investing",
+    "8 percent 9 years",
+    "personal finance",
+    "money management",
+    "financial literacy",
+    "shorts"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#PersonalFinance",
+    "#MoneyManagement",
+    "#FinancialLiteracy",
+    "#ANYMYN"
+  ],
+  "sources": [
+    "U.S. Securities and Exchange Commission (Investor.gov) — Compound Interest & Rule of 72"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.",
+  "isSynthetic": true,
+  "generatorMode": "agent_v2",
+  "series": {
+    "seriesId": "ser_82ca5aeaf0e0",
+    "seriesSlug": "20-sec-money",
+    "seriesTitle": "20-Sec Money",
+    "episodeId": "ep_c5542a00617e",
+    "partNumber": 6,
+    "youtubePlaylistId": null
+  },
+  "scheduledIst": "Thu, Dec 31, 2026, 8:30 AM IST",
+  "qualityAudit": {
+    "passed": true,
+    "score": 98,
+    "issues": [],
+    "warnings": []
+  }
+}

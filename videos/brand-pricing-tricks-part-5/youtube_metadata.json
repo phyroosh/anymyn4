@@ -1,0 +1,112 @@
+{
+  "slug": "brand-pricing-tricks-part-5",
+  "channelKey": "businessthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-29T04:27:00.000Z",
+  "updatedAt": "2026-12-29T04:27:00.000Z",
+  "title": "Why Fancy Menus Hide the Dollar Sign",
+  "recommendedTitle": "Why Fancy Menus Hide the Dollar Sign",
+  "alternativeTitles": [
+    "Why Upscale Restaurants Delete the $ Sign",
+    "The Tiny Menu Trick That Adds 8% to Your Bill",
+    "No Dollar Sign? You Just Spent More",
+    "How Fancy Menus Quiet Your Price Alarm"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Fancy Menus Hide the Dollar Sign",
+      "charCount": 36,
+      "thumbnailHook": "NO $ SIGN",
+      "rationale": "Instantly flags a familiar upscale dining detail most diners overlook."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "The Tiny Menu Trick That Adds 8% to Your Bill",
+      "charCount": 45,
+      "thumbnailHook": "+8% BILL",
+      "rationale": "Anchors the visual omission to the ~8% spend lift reported in hospitality research."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Why Upscale Restaurants Delete the $ Sign",
+      "charCount": 41,
+      "thumbnailHook": "DELETED $",
+      "rationale": "Frames menu typography as intentional pricing psychology, not minimalism."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "No Dollar Sign? You Just Spent More",
+      "charCount": 35,
+      "thumbnailHook": "$100 -> $108",
+      "rationale": "Triggers instant loss-aversion recognition on the very next dinner out."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "How Fancy Menus Quiet Your Price Alarm",
+      "charCount": 38,
+      "thumbnailHook": "ALARM OFF",
+      "rationale": "Mirrors the video's buzzing brain-alarm visual metaphor."
+    }
+  ],
+  "thumbnailHook": "NO $ SIGN",
+  "engagementPrompt": "Quick question: Do you notice when a restaurant drops the dollar sign—or does it sneak right past you?",
+  "description": "Ever look at a fancy dinner menu and notice the dollar sign is completely missing?\n\nDeleting the $ symbol softens the sting of spending money so your brain treats prices more like scores—and quietly nudges your bill higher.\n\nQuick question: Do you notice when a restaurant drops the dollar sign—or does it sneak right past you?\n\nSERIES: Brand Pricing Tricks — Part 5\nPlaylist: https://www.youtube.com/playlist?list=PLNYd5nOqhEvw\n\nTIMESTAMPS:\n00:00 The Missing Dollar Sign\n00:05 Your Brain's Price Alarm\n00:13 Erasing the $ Symbol\n00:27 How $100 Turns Into $108\n00:33 Spot the Trick Next Time\n\nRESEARCH & DATA SOURCES:\n• Yang, S. S., Kimes, S. E., & Sessarego, M. M. (2009). Menu price presentation influences on consumer purchase behavior in restaurants. International Journal of Hospitality Management, 28(1), 157-160 (Cornell Hospitality).\n• Prelec, D., & Loewenstein, G. (1998). The Red and the Black: Mental Accounting of Savings and Debt. Marketing Science, 17(1), 4-28.\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only and does not constitute financial or business advice.\n\n#BusinessModels #MarketingPsychology #Economics #BusinessThings #Shorts",
+  "chapters": [
+    { "time": "00:00", "title": "The Missing Dollar Sign", "sec": 0 },
+    { "time": "00:05", "title": "Your Brain's Price Alarm", "sec": 5 },
+    { "time": "00:13", "title": "Erasing the $ Symbol", "sec": 13 },
+    { "time": "00:27", "title": "How $100 Turns Into $108", "sec": 27 },
+    { "time": "00:33", "title": "Spot the Trick Next Time", "sec": 33 }
+  ],
+  "tags": [
+    "why menus hide dollar sign",
+    "restaurant pricing psychology",
+    "pain of paying",
+    "brand pricing tricks",
+    "menu design psychology",
+    "marketing psychology",
+    "business models",
+    "business things",
+    "consumer psychology",
+    "business shorts"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#BusinessModels",
+    "#MarketingPsychology",
+    "#Economics",
+    "#BusinessThings",
+    "#Shorts"
+  ],
+  "sources": [
+    "Yang, S. S., Kimes, S. E., & Sessarego, M. M. (2009). Menu price presentation influences on consumer purchase behavior in restaurants. International Journal of Hospitality Management, 28(1), 157-160.",
+    "Prelec, D., & Loewenstein, G. (1998). The Red and the Black: Mental Accounting of Savings and Debt. Marketing Science, 17(1), 4-28."
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only and does not constitute financial or business advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_8e9b221da50b",
+    "seriesSlug": "brand-pricing-tricks",
+    "seriesTitle": "Brand Pricing Tricks",
+    "partNumber": 5,
+    "youtubePlaylistId": "PLNYd5nOqhEvw"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": []
+  }
+}

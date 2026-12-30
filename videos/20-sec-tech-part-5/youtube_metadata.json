@@ -1,0 +1,66 @@
+{
+  "slug": "20-sec-tech-part-5",
+  "channelKey": "techthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "title": "Why Deleting a File Doesn't Erase It",
+  "recommendedTitle": "Why Deleting a File Doesn't Erase It",
+  "alternativeTitles": [
+    "What Actually Happens When You Hit Delete",
+    "Deleted Files Stay Inside Your Phone?",
+    "HDD vs SSD: Where Deleted Files Really Go",
+    "The Table of Contents Delete Trick"
+  ],
+  "thumbnailHook": "NOT ERASED",
+  "engagementPrompt": "Quick question: Did you know hitting delete only removes the pointer—not the page?",
+  "description": "Deleting a file doesn't erase it right away. Imagine a big book: hitting delete just rips one line out of the table of contents while the pages stay sitting inside.\n\nYour phone or computer simply marks that spot as free space. On older spinning drives (HDDs), those bits sit there until new files overwrite them. On modern flash drives (SSDs), a command called TRIM helps clear freed blocks out later.\n\n💬 Quick question: Did you know hitting delete only removes the pointer—not the page?\n\nSERIES: 20-Sec Tech — Part 5\nPrevious Episode (Part 4): Why Force-Closing Apps Actually Drains Battery\nUp Next: Part 6 in the 20-Sec Tech series\n\nTIMESTAMPS:\n00:00 Delete Doesn't Erase It\n00:04 Rips One Line Out\n00:08 Pages Stay Inside\n00:14 HDD vs SSD TRIM\n00:22 Hides the Path\n\nRESEARCH & DATA SOURCES:\n• NIST Special Publication 800-88 Rev. 1 — Guidelines for Media Sanitization\n• NVM Express / ATA TRIM Specification (SSD block clearing)\n• CISA Storage Hygiene Guidance\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only and does not constitute professional security or legal advice.\n\n#TechExplained #DigitalPrivacy #AI #TechThings",
+  "chapters": [
+    { "time": "00:00", "title": "Delete Doesn't Erase It", "sec": 0 },
+    { "time": "00:04", "title": "Rips One Line Out", "sec": 4 },
+    { "time": "00:08", "title": "Pages Stay Inside", "sec": 8 },
+    { "time": "00:14", "title": "HDD vs SSD TRIM", "sec": 14 },
+    { "time": "00:22", "title": "Hides the Path", "sec": 22 }
+  ],
+  "tags": [
+    "what happens when you delete a file",
+    "deleting a file doesn't erase it",
+    "ssd trim explained",
+    "data recovery basics",
+    "20 sec tech",
+    "hdd vs ssd deletion",
+    "tech facts shorts",
+    "computer basics",
+    "tech things"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#TechExplained",
+    "#DigitalPrivacy",
+    "#AI",
+    "#TechThings"
+  ],
+  "sources": [
+    "NIST Special Publication 800-88 Rev. 1 — Guidelines for Media Sanitization",
+    "NVM Express / ATA TRIM Specification (SSD block clearing)",
+    "CISA Storage Hygiene Guidance"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only and does not constitute professional security or legal advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_5360d7ff77e2",
+    "seriesSlug": "20-sec-tech",
+    "seriesTitle": "20-Sec Tech",
+    "partNumber": 5,
+    "youtubePlaylistId": "PLYysugSX-eQ0"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "20-sec-business-part-5",
+  "channelKey": "businessthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-29T04:27:00.000Z",
+  "updatedAt": "2026-12-29T04:27:00.000Z",
+  "title": "Why Casinos Never Put Clocks on the Wall",
+  "recommendedTitle": "Why Casinos Never Put Clocks on the Wall",
+  "alternativeTitles": [
+    "Why You Lose Track of Time Inside Casinos",
+    "No Clocks, No Windows: The Casino Design Trick",
+    "How Casinos Turn 2 Hours Into 4 Hours",
+    "The Cozy Cave Trick Behind Casino Floors"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Casinos Never Put Clocks on the Wall",
+      "charCount": 40,
+      "thumbnailHook": "NO CLOCKS",
+      "rationale": "Instantly sparks recognition of an iconic real-world business design rule."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "How Casinos Turn 2 Hours Into 4 Hours",
+      "charCount": 37,
+      "thumbnailHook": "2 HR -> 4 HR",
+      "rationale": "Shows the direct time-stretching payoff in five punchy words."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "No Clocks, No Windows: The Casino Design Trick",
+      "charCount": 46,
+      "thumbnailHook": "TIME TRAP",
+      "rationale": "Connects architecture directly to consumer spending behavior."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "Why You Lose Track of Time Inside Casinos",
+      "charCount": 41,
+      "thumbnailHook": "SUN FROZEN",
+      "rationale": "Frames time-blindness as an engineered trap guests rarely notice."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "The Cozy Cave Trick Behind Casino Floors",
+      "charCount": 40,
+      "thumbnailHook": "NO SUNLIGHT",
+      "rationale": "Uses the video's memorable cozy-cave metaphor."
+    }
+  ],
+  "thumbnailHook": "NO CLOCKS",
+  "engagementPrompt": "Quick question: What's the longest you've ever stayed somewhere before realizing what time it was?",
+  "description": "Walk into a giant casino and try to find one clock on the wall—you won't.\n\nNo clocks, no windows, and the exact same warm glow day and night build a timeless bubble where two quick hours stretch right into four—and more time inside means more money spent.\n\nQuick question: What's the longest you've ever stayed somewhere before realizing what time it was?\n\nSERIES: 20-Sec Business — Part 5\nPlaylist: https://www.youtube.com/playlist?list=PLRmGj6Y2T21A\n\nTIMESTAMPS:\n00:00 Zero Clocks on the Wall\n00:05 No Windows, Same Warm Glow\n00:10 The Timeless Cozy Cave\n00:17 Turning 2 Hours Into 4\n00:25 Check Your Watch\n\nRESEARCH & DATA SOURCES:\n• Schüll, N. D. (2012). Addiction by Design: Machine Gaming in Las Vegas. Princeton University Press.\n• Friedman, B. (2000). Designing Casinos to Dominate the Competition. University of Nevada Press.\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only and does not constitute financial or business advice.\n\n#BusinessModels #MarketingPsychology #Economics #BusinessThings #Shorts",
+  "chapters": [
+    { "time": "00:00", "title": "Zero Clocks on the Wall", "sec": 0 },
+    { "time": "00:05", "title": "No Windows, Same Warm Glow", "sec": 5 },
+    { "time": "00:10", "title": "The Timeless Cozy Cave", "sec": 10 },
+    { "time": "00:17", "title": "Turning 2 Hours Into 4", "sec": 17 },
+    { "time": "00:25", "title": "Check Your Watch", "sec": 25 }
+  ],
+  "tags": [
+    "why casinos have no clocks",
+    "casino design psychology",
+    "no windows casinos",
+    "20 sec business",
+    "time blindness marketing",
+    "business psychology",
+    "business models",
+    "business things",
+    "economics shorts",
+    "las vegas design"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#BusinessModels",
+    "#MarketingPsychology",
+    "#Economics",
+    "#BusinessThings",
+    "#Shorts"
+  ],
+  "sources": [
+    "Schüll, N. D. (2012). Addiction by Design: Machine Gaming in Las Vegas. Princeton University Press.",
+    "Friedman, B. (2000). Designing Casinos to Dominate the Competition. University of Nevada Press."
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only and does not constitute financial or business advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_6461be570f4d",
+    "seriesSlug": "20-sec-business",
+    "seriesTitle": "20-Sec Business",
+    "partNumber": 5,
+    "youtubePlaylistId": "PLRmGj6Y2T21A"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": []
+  }
+}

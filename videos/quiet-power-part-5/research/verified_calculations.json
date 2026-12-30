@@ -1,0 +1,22 @@
+{
+  "slug": "quiet-power-part-5",
+  "concept": "Brief, polite boundary statement without debateable excuses",
+  "comparison": {
+    "over_explained_words": 24,
+    "clean_boundary_words": 9,
+    "excuse_handles_given": 3,
+    "excuse_handles_clean": 0,
+    "words_saved": 15
+  },
+  "script_line": "Thanks for asking. I can't make it this time.",
+  "distinct_from_prior_parts": [
+    "3-second pause",
+    "stop saying sorry",
+    "repeat last 3 words",
+    "interruption line"
+  ],
+  "sources": [
+    "American Psychological Association (APA) \u2014 Healthy boundaries & assertive communication guidance",
+    "Manuel J. Smith (1975) \u2014 When I Say No, I Feel Guilty (brief, calm assertiveness principles)"
+  ]
+}

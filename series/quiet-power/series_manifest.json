@@ -14,10 +14,10 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 4,
-  "latestCompletedPart": 4,
-  "nextPartNumber": 5,
-  "youtubePlaylistId": null,
+  "producedCount": 5,
+  "latestCompletedPart": 5,
+  "nextPartNumber": 6,
+  "youtubePlaylistId": "PLZqflsKOwndM",
   "visualIdentityNotes": "Unified 3-luminance ANYMYN studio (Dark #080808 / Light #EBEBEB / Sapphire #1E4E79), split-screen \"bad line vs smart line\" cards, crisp pulse/calm meters, zero clutter",
   "narrativeIdentityNotes": "ELI10 ~45–55s Shorts — scenario hook first, exact usable word-for-word script second, crisp takeaway last; zero academic jargon in spoken lines",
   "educationalRoadmap": [
@@ -26,7 +26,7 @@
     "Starter idea 3: How to ask someone to repeat a rude comment without sounding angry"
   ],
   "createdAt": "2026-12-26T05:43:45.078Z",
-  "updatedAt": "2026-12-28T12:28:10.675Z",
+  "updatedAt": "2026-12-30T02:46:19.325Z",
   "episodes": [
     {
       "episodeId": "ep_7dccd19c57cf",
@@ -70,7 +70,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T09:09:20.687Z",
-      "updatedAt": "2026-12-28T11:45:05.473Z",
+      "updatedAt": "2026-12-30T02:46:17.850Z",
       "completedAt": "2026-12-26T09:21:16.134Z"
     },
     {
@@ -115,7 +115,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T13:06:43.118Z",
-      "updatedAt": "2026-12-28T11:45:05.613Z",
+      "updatedAt": "2026-12-30T02:46:18.209Z",
       "completedAt": "2026-12-26T14:20:25.620Z"
     },
     {
@@ -160,7 +160,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.128Z",
-      "updatedAt": "2026-12-28T11:45:05.749Z",
+      "updatedAt": "2026-12-30T02:46:18.579Z",
       "completedAt": "2026-12-27T03:47:25.792Z"
     },
     {
@@ -205,8 +205,53 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:20.341Z",
-      "updatedAt": "2026-12-28T12:28:10.675Z",
+      "updatedAt": "2026-12-30T02:46:18.923Z",
       "completedAt": "2026-12-28T12:28:10.674Z"
+    },
+    {
+      "episodeId": "ep_b14c3d839a11",
+      "seriesId": "ser_92d753529c11",
+      "partNumber": 5,
+      "projectSlug": "quiet-power-part-5",
+      "episodeTitle": "Stop Giving Excuses When You Say No",
+      "centralTopic": "Boundary communication: why over-explaining excuses when saying no hands the other person handles to argue with, vs one calm kind line",
+      "uniqueAngle": "Direct practical word-for-word boundary script contrasted with excuse handles",
+      "hook": "Every excuse you add to a no is a handle they can grab.",
+      "mainTakeaway": "Say: Thanks for asking — I can't make it this time. Then let it breathe.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/quiet-power-part-5",
+      "artifacts": {
+        "scriptPath": "videos/quiet-power-part-5/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/quiet-power-part-5/research/research_notes.md",
+          "videos/quiet-power-part-5/research/verified_calculations.json",
+          "videos/quiet-power-part-5/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/quiet-power-part-5/research/verified_calculations.json",
+        "voiceoverPath": "videos/quiet-power-part-5/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/quiet-power-part-5/renders/quiet_power_part_5_master.mp4",
+        "youtubeMetadataPath": "videos/quiet-power-part-5/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "9gBUOTZnFOM",
+        "url": "https://youtu.be/9gBUOTZnFOM",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-29T03:42:52.261Z",
+      "updatedAt": "2026-12-30T02:46:19.324Z",
+      "completedAt": "2026-12-29T04:12:31.568Z"
     }
   ]
 }

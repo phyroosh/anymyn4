@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_64b4274f5024",
+  "seriesSlug": "how-ai-actually-works",
+  "seriesTitle": "How AI Actually Works",
+  "episodeId": "ep_adb2f2580bec",
+  "partNumber": 5,
+  "projectSlug": "how-ai-actually-works-part-5",
+  "episodeTitle": "How AI Turns Every Word Into a Map Spot",
+  "centralTopic": "Word embeddings explained from zero as coordinates on a map",
+  "uniqueAngle": "Pinning words onto a giant neighborhood map to measure distance",
+  "hook": "AI cannot read words, so it turns every word into a map spot.",
+  "mainTakeaway": "AI guesses meaning by checking how close two word spots sit",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/how-ai-actually-works-part-5",
+  "artifacts": {
+    "scriptPath": "videos/how-ai-actually-works-part-5/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/how-ai-actually-works-part-5/research/research_notes.md",
+      "videos/how-ai-actually-works-part-5/research/verified_calculations.json",
+      "videos/how-ai-actually-works-part-5/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/how-ai-actually-works-part-5/research/verified_calculations.json",
+    "voiceoverPath": "videos/how-ai-actually-works-part-5/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/how-ai-actually-works-part-5/renders/how_ai_actually_works_part_5_master.mp4",
+    "youtubeMetadataPath": "videos/how-ai-actually-works-part-5/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "UbIWFtuef4s",
+    "url": "https://youtu.be/UbIWFtuef4s",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLAjzJm5ZtxnM"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-29T04:14:08.437Z",
+  "updatedAt": "2026-12-30T02:46:31.102Z",
+  "completedAt": "2026-12-29T04:20:57.177Z"
+}

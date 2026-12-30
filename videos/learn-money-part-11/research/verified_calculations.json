@@ -1,0 +1,47 @@
+{
+  "episode": "learn-money-part-11",
+  "title": "How One Number Measures a Whole Country",
+  "currency": "USD",
+  "toyTownReceipt": {
+    "finalNewGoodsAndServices": [
+      {
+        "item": "Fresh lemonade",
+        "qty": 100,
+        "unitPriceUsd": 2,
+        "countedUsd": 200.0
+      },
+      {
+        "item": "Haircuts",
+        "qty": 20,
+        "unitPriceUsd": 15,
+        "countedUsd": 300.0
+      },
+      {
+        "item": "Brand-new bikes",
+        "qty": 5,
+        "unitPriceUsd": 100,
+        "countedUsd": 500.0
+      }
+    ],
+    "excludedTransactions": [
+      {
+        "item": "Lemons and sugar (ingredients)",
+        "amountUsd": 40.0,
+        "reason": "Intermediate good \u2014 already inside lemonade price"
+      },
+      {
+        "item": "Used bike resale",
+        "amountUsd": 60.0,
+        "reason": "Secondhand \u2014 already counted when brand new"
+      }
+    ],
+    "townGdpUsd": 1000.0,
+    "naiveDoubleCountedTotalUsd": 1100.0,
+    "overcountErrorUsd": 100.0
+  },
+  "usContext": {
+    "nominalGdpBallparkUsdTrillions": 29,
+    "source": "U.S. Bureau of Economic Analysis (BEA) / Federal Reserve Economic Data (FRED)"
+  },
+  "mathVerification": "PASS"
+}

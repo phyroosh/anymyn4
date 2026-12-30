@@ -1,0 +1,113 @@
+{
+  "slug": "secret-business-models-part-5",
+  "channelKey": "businessthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-29T04:27:00.000Z",
+  "updatedAt": "2026-12-29T04:27:00.000Z",
+  "title": "How Car Dealers Profit Most From Your Loan",
+  "recommendedTitle": "How Car Dealers Profit Most From Your Loan",
+  "alternativeTitles": [
+    "Why Car Dealers Really Push In-House Loans",
+    "The $1,700 Interest Markup Hiding in Car Deals",
+    "Car Lots Don't Make Most Money on the Car",
+    "What Happens Inside the Dealer Back Office"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "How Car Dealers Profit Most From Your Loan",
+      "charCount": 42,
+      "thumbnailHook": "NOT THE CAR",
+      "rationale": "Flips the viewer's assumption about how US auto dealerships make money."
+    },
+    {
+      "angle": "Extreme Specificity",
+      "title": "The $1,700 Interest Markup Hiding in Car Deals",
+      "charCount": 46,
+      "thumbnailHook": "+$1,700 APR",
+      "rationale": "Uses verified 6% vs 8% APR math on a $30,000, 60-month loan."
+    },
+    {
+      "angle": "Contrarian / Secret",
+      "title": "Why Car Dealers Really Push In-House Loans",
+      "charCount": 42,
+      "thumbnailHook": "6% -> 8%",
+      "rationale": "Reveals dealer reserve markups in plain everyday language."
+    },
+    {
+      "angle": "Negativity Bias",
+      "title": "Car Lots Don't Make Most Money on the Car",
+      "charCount": 41,
+      "thumbnailHook": "HIDDEN FEE",
+      "rationale": "Directly challenges expectations to earn the tap."
+    },
+    {
+      "angle": "High-Stakes Challenge",
+      "title": "What Happens Inside the Dealer Back Office",
+      "charCount": 42,
+      "thumbnailHook": "F&I SECRET",
+      "rationale": "Spotlights the F&I desk where major profit actually lands."
+    }
+  ],
+  "thumbnailHook": "NOT THE CAR",
+  "engagementPrompt": "Quick question: Have you ever walked into a dealership pre-approved from your bank or credit union?",
+  "description": "Most car dealers don't make their biggest profit from selling you the car—they make it in the back office on your loan.\n\nThink of a lemonade stand making pennies on the cup and big bucks renting you the straw. When a bank approves 6% APR on a $30,000 five-year loan and the dealer quotes 8%, that two-point bump adds nearly $1,700 in extra interest over the life of the loan.\n\nQuick question: Have you ever walked into a dealership pre-approved from your bank or credit union?\n\nSERIES: Secret Business Models — Part 5\nPlaylist: https://www.youtube.com/playlist?list=PLSkHg6ozhAnE\n\nTIMESTAMPS:\n00:00 The Car Loan Secret\n00:05 The Lemonade Stand Analogy\n00:14 Inside the Back Office\n00:17 6% Bank Rate vs 8% Dealer Quote\n00:28 The $1,700 Five-Year Gap\n00:33 Bring Your Own Loan\n\nRESEARCH & DATA SOURCES:\n• Consumer Financial Protection Bureau (CFPB). Auto Loans: Indirect Auto Lending and Dealer Interest Rate Markups.\n• National Automobile Dealers Association (NADA). NADA Data: Annual Financial Profile of America's Franchised New-Car Dealerships.\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only and does not constitute financial or business advice.\n\n#BusinessModels #MarketingPsychology #Economics #BusinessThings #Shorts",
+  "chapters": [
+    { "time": "00:00", "title": "The Car Loan Secret", "sec": 0 },
+    { "time": "00:05", "title": "The Lemonade Stand Analogy", "sec": 5 },
+    { "time": "00:14", "title": "Inside the Back Office", "sec": 14 },
+    { "time": "00:17", "title": "6% Bank Rate vs 8% Dealer Quote", "sec": 17 },
+    { "time": "00:28", "title": "The $1,700 Five-Year Gap", "sec": 28 },
+    { "time": "00:33", "title": "Bring Your Own Loan", "sec": 33 }
+  ],
+  "tags": [
+    "how car dealers make money",
+    "auto loan dealer markup",
+    "car dealership f&i profit",
+    "secret business models",
+    "dealer reserve explained",
+    "car buying tips usa",
+    "business models",
+    "business things",
+    "economics shorts",
+    "personal finance"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#BusinessModels",
+    "#MarketingPsychology",
+    "#Economics",
+    "#BusinessThings",
+    "#Shorts"
+  ],
+  "sources": [
+    "Consumer Financial Protection Bureau (CFPB). Auto Loans: Indirect Auto Lending and Dealer Interest Rate Markups.",
+    "National Automobile Dealers Association (NADA). NADA Data: Annual Financial Profile of America's Franchised New-Car Dealerships."
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only and does not constitute financial or business advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_cabb8821f0f9",
+    "seriesSlug": "secret-business-models",
+    "seriesTitle": "Secret Business Models",
+    "partNumber": 5,
+    "youtubePlaylistId": "PLSkHg6ozhAnE"
+  },
+  "qualityAudit": {
+    "passed": true,
+    "score": 100,
+    "issues": [],
+    "warnings": []
+  }
+}

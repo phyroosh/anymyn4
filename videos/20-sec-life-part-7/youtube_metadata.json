@@ -1,0 +1,79 @@
+{
+  "slug": "20-sec-life-part-7",
+  "channelKey": "lifethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "title": "Why One Tiny Yes Leads to a Huge One",
+  "recommendedTitle": "Why One Tiny Yes Leads to a Huge One",
+  "alternativeTitles": [
+    "The 17% vs 76% Tiny-Favor Psychology Trick",
+    "How One Small Card Flipped a Whole Neighborhood",
+    "Don't Ask for the Big Favor First",
+    "The Tiny Yes Trick That Changes Your Story"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why One Tiny Yes Leads to a Huge One",
+      "charCount": 36,
+      "thumbnailHook": "TINY YES",
+      "rationale": "Hook-first everyday phrasing that stays crisp in Shorts feeds."
+    },
+    {
+      "angle": "Numbers Contrast",
+      "title": "The 17% vs 76% Tiny-Favor Psychology Trick",
+      "charCount": 42,
+      "thumbnailHook": "17% -> 76%",
+      "rationale": "Anchors the classic lawn-sign jump visually."
+    }
+  ],
+  "thumbnailHook": "TINY YES",
+  "engagementPrompt": "Quick question: Have you ever said yes to a tiny ask and ended up doing something way bigger?",
+  "description": "Want someone to say yes to a huge favor? Don't ask for it first.\n\nIn a classic neighborhood test (the Foot-in-the-Door technique), only ~17% of homeowners agreed directly to a giant lawn sign — but 76% said yes after agreeing to a tiny window card two weeks earlier.\n\nQuick question: Have you ever said yes to a tiny ask and ended up doing something way bigger?\n\nSERIES: 20-Sec Life — Part 7\n\nTIMESTAMPS:\n00:00 The Hook\n00:04 Giant Lawn Sign (17%)\n00:12 Tiny Window Card\n00:19 Two Weeks Later (76%)\n00:24 Why It Flips the Score\n00:32 Wear the Badge\n\nRESEARCH & DATA SOURCES:\n• Freedman & Fraser (1966), Journal of Personality and Social Psychology, 4(2), 195-202, Experiment 2 — Compliance without Pressure (16.7% control vs 76.0% small-request-first)\n\nDISCLAIMER:\nThis video is for educational and personal development purposes only and does not replace professional psychological or medical advice.\n\n#SelfImprovement #Mindset #Habits #Lifethingsxd",
+  "chapters": [
+    { "time": "00:00", "title": "The Hook", "sec": 0 },
+    { "time": "00:04", "title": "Giant Lawn Sign (17%)", "sec": 4 },
+    { "time": "00:12", "title": "Tiny Window Card", "sec": 12 },
+    { "time": "00:19", "title": "Two Weeks Later (76%)", "sec": 19 },
+    { "time": "00:24", "title": "Why It Flips the Score", "sec": 24 },
+    { "time": "00:32", "title": "Wear the Badge", "sec": 32 }
+  ],
+  "tags": [
+    "foot in the door technique",
+    "psychology tricks",
+    "why tiny yes leads to big yes",
+    "20 sec life",
+    "self improvement",
+    "mindset",
+    "habits",
+    "lifethingsxd"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#SelfImprovement",
+    "#Mindset",
+    "#Habits",
+    "#Lifethingsxd"
+  ],
+  "sources": [
+    "Freedman & Fraser (1966), Journal of Personality and Social Psychology, 4(2), 195-202, Experiment 2"
+  ],
+  "disclaimer": "This video is for educational and personal development purposes only and does not replace professional psychological or medical advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesSlug": "20-sec-life",
+    "seriesTitle": "20-Sec Life",
+    "partNumber": 7,
+    "youtubePlaylistId": null
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "quiet-power-part-5",
+  "channelKey": "lifethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "title": "Stop Giving Excuses When You Say No",
+  "recommendedTitle": "Stop Giving Excuses When You Say No",
+  "alternativeTitles": [
+    "The One Calm Line That Ends Pushy Favors",
+    "Why Over-Explaining Ruins Your Boundaries",
+    "Never Give a Handle When You Say No",
+    "Say This Instead of Making Excuses"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Direct Command",
+      "title": "Stop Giving Excuses When You Say No",
+      "charCount": 35,
+      "thumbnailHook": "NO EXCUSES",
+      "rationale": "Sharp, immediately actionable boundary rule."
+    },
+    {
+      "angle": "Exact Script",
+      "title": "The One Calm Line That Ends Pushy Favors",
+      "charCount": 40,
+      "thumbnailHook": "SAY THIS LINE",
+      "rationale": "Promises a ready-to-use word-for-word sentence."
+    }
+  ],
+  "thumbnailHook": "NO EXCUSES",
+  "engagementPrompt": "Quick question: What's the hardest excuse habit to break when someone asks for a favor?",
+  "description": "Every excuse you add to a \"no\" is a handle someone can grab and debate.\n\nInstead of arguing over your own calendar, try one calm, kind, complete line: \"Thanks for asking — I can't make it this time.\" Then let it breathe.\n\nQuick question: What's the hardest excuse habit to break when someone asks for a favor?\n\nSERIES: Quiet Power — Part 5\n\nTIMESTAMPS:\n00:00 The Excuse Handle Trap\n00:04 Tired & Errands Examples\n00:16 Debating Your Own Calendar\n00:23 The Exact Calm Line\n00:28 Zero Handles\n00:32 Warm, Clear, Final\n\nRESEARCH & DATA SOURCES:\n• American Psychological Association (APA) — Healthy boundaries and assertive communication guidance\n• Manuel J. Smith (1975) — When I Say No, I Feel Guilty (brief, calm assertiveness principles)\n\nDISCLAIMER:\nThis video is for educational and personal development purposes only and does not replace professional psychological or medical advice.\n\n#SelfImprovement #Mindset #Habits #Lifethingsxd",
+  "chapters": [
+    { "time": "00:00", "title": "The Excuse Handle Trap", "sec": 0 },
+    { "time": "00:04", "title": "Tired & Errands Examples", "sec": 4 },
+    { "time": "00:16", "title": "Debating Your Own Calendar", "sec": 16 },
+    { "time": "00:23", "title": "The Exact Calm Line", "sec": 23 },
+    { "time": "00:28", "title": "Zero Handles", "sec": 28 },
+    { "time": "00:32", "title": "Warm, Clear, Final", "sec": 32 }
+  ],
+  "tags": [
+    "how to say no",
+    "stop making excuses",
+    "healthy boundaries",
+    "quiet power",
+    "assertive communication",
+    "self improvement",
+    "mindset",
+    "habits",
+    "lifethingsxd"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#SelfImprovement",
+    "#Mindset",
+    "#Habits",
+    "#Lifethingsxd"
+  ],
+  "sources": [
+    "American Psychological Association (APA) — Healthy boundaries and assertive communication guidance",
+    "Manuel J. Smith (1975) — When I Say No, I Feel Guilty"
+  ],
+  "disclaimer": "This video is for educational and personal development purposes only and does not replace professional psychological or medical advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesSlug": "quiet-power",
+    "seriesTitle": "Quiet Power",
+    "partNumber": 5,
+    "youtubePlaylistId": null
+  }
+}

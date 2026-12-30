@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_bf3b77798c57",
+  "seriesSlug": "what-if-physics",
+  "seriesTitle": "What If Physics",
+  "episodeId": "ep_2f9d8fbf6f4d",
+  "partNumber": 5,
+  "projectSlug": "what-if-physics-part-5",
+  "episodeTitle": "Can Jumping Save You in a Falling Elevator?",
+  "centralTopic": "Momentum and relative speed thought experiment: jumping at the last second in a falling elevator barely reduces impact speed",
+  "uniqueAngle": "ELI10 speed subtraction math showing why a strong jump only shaves a tiny fraction off a falling elevator impact",
+  "hook": "If an elevator snaps, can you just jump right before it hits? Nope. And the math shows why.",
+  "mainTakeaway": "Jumping only subtracts ~5 to 7 mph from a ~50 mph fall, leaving a ~43 to 45 mph crash—and you cannot even see when to jump.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/what-if-physics-part-5",
+  "artifacts": {
+    "scriptPath": "videos/what-if-physics-part-5/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/what-if-physics-part-5/research/research_notes.md",
+      "videos/what-if-physics-part-5/research/verified_calculations.json",
+      "videos/what-if-physics-part-5/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/what-if-physics-part-5/research/verified_calculations.json",
+    "voiceoverPath": "videos/what-if-physics-part-5/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/what-if-physics-part-5/renders/what_if_physics_part_5_master.mp4",
+    "youtubeMetadataPath": "videos/what-if-physics-part-5/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "aC0mrgn-7HA",
+    "url": "https://youtu.be/aC0mrgn-7HA",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLT3ZhG1YIzws"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-29T04:34:47.204Z",
+  "updatedAt": "2026-12-30T02:46:24.920Z",
+  "completedAt": "2026-12-29T04:47:24.568Z"
+}

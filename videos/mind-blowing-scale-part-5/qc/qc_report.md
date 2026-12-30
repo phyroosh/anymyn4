@@ -1,0 +1,20 @@
+# QC Report — mind-blowing-scale-part-5
+- **Status:** PASS
+- **Title:** All 7 Planets Fit Between Earth and Moon
+- **Episode ID:** `ep_21585f73bb8e`
+- **Channel:** `spacethingsxd` (Space Things)
+- **Resolution / FPS:** `1080x1920` @ `60/1` fps (`h264` + `aac`)
+- **Duration:** `54.400s` (`3264` frames; VO `53.910s` + `0.490s` tail)
+- **Integrated Loudness:** `-13.8 LUFS`
+- **True Peak:** `-1.2 dBFS`
+- **File Size:** `9,328,743` bytes
+- **Script Audit:** PASS (100/100, Grade 2.1 / TTS 3.71)
+- **Localization Audit:** PASS (0 errors, 0 warnings)
+- **Visual Check:** PASS (inspected `videos/mind-blowing-scale-part-5/qc/qc_sheet.png`: zero blank frame at f=0, crisp SVG planets & bar chart, clean luminance alternation, zero clipping/overlap)
+- **Render Paths:**
+  - `out/mind-blowing-scale-part-5-master.mp4`
+  - `videos/mind-blowing-scale-part-5/renders/mind_blowing_scale_part_5_master.mp4`
+  - `studio/renders/mind_blowing_scale_part_5_master.mp4`
+- **YouTube Video ID:** 7-MTnovR8uw
+- **Scheduled IST:** Wed, Dec 30, 2026, 10:50 PM IST
+- **Upload Status:** scheduled

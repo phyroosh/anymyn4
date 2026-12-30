@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 4,
-  "latestCompletedPart": 4,
-  "nextPartNumber": 5,
+  "producedCount": 5,
+  "latestCompletedPart": 5,
+  "nextPartNumber": 6,
   "youtubePlaylistId": "PLNYd5nOqhEvw",
   "visualIdentityNotes": "Clean price-tag UI cards, before/after comparison bars, Burgundy (#881337) accent highlights, warm cream & dark studio pendulum.",
   "narrativeIdentityNotes": "Start with a familiar purchase the viewer made recently, flip the curtain on the math, give the 1-second spotter rule.",
   "educationalRoadmap": [],
   "createdAt": "2026-12-26T07:08:34.448Z",
-  "updatedAt": "2026-12-28T12:28:13.078Z",
+  "updatedAt": "2026-12-30T02:46:29.088Z",
   "episodes": [
     {
       "episodeId": "ep_c0103d968bd8",
@@ -66,7 +66,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T09:09:22.392Z",
-      "updatedAt": "2026-12-28T11:45:06.394Z",
+      "updatedAt": "2026-12-30T02:46:28.293Z",
       "completedAt": "2026-12-26T09:33:03.782Z"
     },
     {
@@ -111,7 +111,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T13:35:41.765Z",
-      "updatedAt": "2026-12-28T11:45:06.532Z",
+      "updatedAt": "2026-12-30T02:46:28.498Z",
       "completedAt": "2026-12-26T14:53:48.622Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.176Z",
-      "updatedAt": "2026-12-28T11:45:06.674Z",
+      "updatedAt": "2026-12-30T02:46:28.694Z",
       "completedAt": "2026-12-27T04:06:04.025Z"
     },
     {
@@ -201,8 +201,53 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:20.945Z",
-      "updatedAt": "2026-12-28T12:28:13.077Z",
+      "updatedAt": "2026-12-30T02:46:28.893Z",
       "completedAt": "2026-12-28T12:28:13.077Z"
+    },
+    {
+      "episodeId": "ep_f2bc802fa035",
+      "seriesId": "ser_8e9b221da50b",
+      "partNumber": 5,
+      "projectSlug": "brand-pricing-tricks-part-5",
+      "episodeTitle": "Why Fancy Menus Hide the Dollar Sign",
+      "centralTopic": "Pain-of-paying psychology on restaurant menus when removing the dollar sign",
+      "uniqueAngle": "Removing the dollar sign turns off the tiny price alarm in your brain so guests order more",
+      "hook": "Look at a fancy dinner menu and you will notice one tiny symbol is missing.",
+      "mainTakeaway": "When you do not see the dollar sign, spending feels lighter and your bill grows quietly.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/brand-pricing-tricks-part-5",
+      "artifacts": {
+        "scriptPath": "videos/brand-pricing-tricks-part-5/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/brand-pricing-tricks-part-5/research/research_notes.md",
+          "videos/brand-pricing-tricks-part-5/research/verified_calculations.json",
+          "videos/brand-pricing-tricks-part-5/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/brand-pricing-tricks-part-5/research/verified_calculations.json",
+        "voiceoverPath": "videos/brand-pricing-tricks-part-5/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/brand-pricing-tricks-part-5/renders/brand_pricing_tricks_part_5_master.mp4",
+        "youtubeMetadataPath": "videos/brand-pricing-tricks-part-5/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "El10-BWzPiM",
+        "url": "https://youtu.be/El10-BWzPiM",
+        "publicationStatus": "scheduled",
+        "playlistId": "PLNYd5nOqhEvw"
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-29T04:23:25.265Z",
+      "updatedAt": "2026-12-30T02:46:29.088Z",
+      "completedAt": "2026-12-29T04:33:25.766Z"
     }
   ]
 }

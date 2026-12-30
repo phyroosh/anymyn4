@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 10,
-  "latestCompletedPart": 10,
-  "nextPartNumber": 11,
+  "producedCount": 11,
+  "latestCompletedPart": 11,
+  "nextPartNumber": 12,
   "youtubePlaylistId": "PLFs56zZTGMT0",
   "visualIdentityNotes": "Unified 3-luminance studio (Dark #080808 / Light #EBEBEB / Channel Accent), tactile toy-first physical metaphors, zero clutter",
   "narrativeIdentityNotes": "Explain-Like-I-m-10 (ELI10) storytelling: toy-first analogies, zero textbook attribution, 3-number diet, kitchen-table spoken English, scripts/audit_script.py PASS",
   "educationalRoadmap": [],
   "createdAt": "2026-12-05T10:40:28.875Z",
-  "updatedAt": "2026-12-28T12:28:09.249Z",
+  "updatedAt": "2026-12-30T02:46:35.271Z",
   "episodes": [
     {
       "episodeId": "ep_8a52fcb6fa89",
@@ -68,7 +68,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-05T10:40:29.151Z",
-      "updatedAt": "2026-12-28T11:45:10.716Z",
+      "updatedAt": "2026-12-30T02:46:34.225Z",
       "completedAt": "2026-12-05T11:59:15.810Z"
     },
     {
@@ -115,7 +115,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-07T11:30:17.440Z",
-      "updatedAt": "2026-12-28T11:45:10.718Z",
+      "updatedAt": "2026-12-30T02:46:34.229Z",
       "completedAt": "2026-12-07T12:19:00.966Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-08T07:00:17.755Z",
-      "updatedAt": "2026-12-28T11:45:10.721Z",
+      "updatedAt": "2026-12-30T02:46:34.233Z",
       "completedAt": "2026-12-08T07:30:04.379Z"
     },
     {
@@ -197,7 +197,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T05:40:59.834Z",
-      "updatedAt": "2026-12-28T11:45:10.723Z",
+      "updatedAt": "2026-12-30T02:46:34.236Z",
       "completedAt": "2026-12-09T07:05:09.211Z"
     },
     {
@@ -238,7 +238,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-22T18:30:22Z",
-      "updatedAt": "2026-12-28T11:45:10.726Z",
+      "updatedAt": "2026-12-30T02:46:34.239Z",
       "completedAt": "2026-12-22T18:30:22Z"
     },
     {
@@ -279,7 +279,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-25T18:30:01Z",
-      "updatedAt": "2026-12-28T11:45:10.729Z",
+      "updatedAt": "2026-12-30T02:46:34.242Z",
       "completedAt": "2026-12-25T18:30:01Z"
     },
     {
@@ -324,7 +324,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T05:14:48.263Z",
-      "updatedAt": "2026-12-28T11:45:10.872Z",
+      "updatedAt": "2026-12-30T02:46:34.442Z",
       "completedAt": "2026-12-26T05:23:12.231Z"
     },
     {
@@ -369,7 +369,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T12:33:24.662Z",
-      "updatedAt": "2026-12-28T11:45:11.008Z",
+      "updatedAt": "2026-12-30T02:46:34.643Z",
       "completedAt": "2026-12-26T12:54:09.497Z"
     },
     {
@@ -414,7 +414,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.098Z",
-      "updatedAt": "2026-12-28T11:45:11.146Z",
+      "updatedAt": "2026-12-30T02:46:34.850Z",
       "completedAt": "2026-12-27T03:49:47.732Z"
     },
     {
@@ -459,8 +459,53 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:19.990Z",
-      "updatedAt": "2026-12-28T12:28:09.248Z",
+      "updatedAt": "2026-12-30T02:46:35.050Z",
       "completedAt": "2026-12-28T12:28:09.248Z"
+    },
+    {
+      "episodeId": "ep_1d18e6518b74",
+      "seriesId": "ser_d9c14b45546d",
+      "partNumber": 11,
+      "projectSlug": "learn-money-part-11",
+      "episodeTitle": "How One Number Measures a Whole Country",
+      "centralTopic": "GDP explained from zero with a toy-town giant receipt analogy counting only new final goods sold in one year",
+      "uniqueAngle": "GDP is simply a giant yearly receipt for brand-new things a country makes and sells",
+      "hook": "One giant receipt measures a whole country's economy.",
+      "mainTakeaway": "GDP counts new final goods and services sold in one year—no used resales or double counting.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/learn-money-part-11",
+      "artifacts": {
+        "scriptPath": "videos/learn-money-part-11/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/learn-money-part-11/research/research_notes.md",
+          "videos/learn-money-part-11/research/verified_calculations.json",
+          "videos/learn-money-part-11/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/learn-money-part-11/research/verified_calculations.json",
+        "voiceoverPath": "videos/learn-money-part-11/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/learn-money-part-11/renders/learn_money_part_11_master.mp4",
+        "youtubeMetadataPath": "videos/learn-money-part-11/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "TZxq5SJarNQ",
+        "url": "https://youtu.be/TZxq5SJarNQ",
+        "publicationStatus": "scheduled",
+        "playlistId": "PLFs56zZTGMT0"
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-29T03:32:28.143Z",
+      "updatedAt": "2026-12-30T02:46:35.271Z",
+      "completedAt": "2026-12-29T03:42:09.868Z"
     }
   ]
 }

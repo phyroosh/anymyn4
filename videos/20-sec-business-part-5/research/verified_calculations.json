@@ -1,0 +1,21 @@
+{
+  "episode": "20-sec-business-part-5",
+  "title": "Why Casinos Never Put Clocks on the Wall",
+  "illustrative_time_blindness_math": {
+    "avg_spend_per_hour_usd": "40.00",
+    "planned_stay_hours": 2,
+    "planned_spend_usd": "80.00",
+    "actual_stay_hours": 4,
+    "actual_spend_usd": "160.00",
+    "extra_hours": 2,
+    "extra_spend_per_guest_usd": "80.00",
+    "guests_per_night": 1000,
+    "extra_revenue_per_night_usd": "80000.00"
+  },
+  "design_elements": [
+    "No wall clocks anywhere on the gaming floor",
+    "No outdoor windows showing sunrise or sunset",
+    "Constant warm lighting day and night",
+    "Curved carpet aisles that hide the exit doors"
+  ]
+}

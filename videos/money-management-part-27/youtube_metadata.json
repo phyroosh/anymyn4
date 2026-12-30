@@ -1,0 +1,76 @@
+{
+  "slug": "money-management-part-27",
+  "channelKey": "anymyn-finance",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-29T03:35:00.000Z",
+  "updatedAt": "2026-12-29T03:35:00.000Z",
+  "title": "Why 0% Financing Still Costs You Extra",
+  "recommendedTitle": "Why 0% Financing Still Costs You Extra",
+  "alternativeTitles": [
+    "The Hidden Interest Inside 0% Car Loans",
+    "Why \"0% APR\" Is Rarely Free",
+    "The $3,000 Cash Rebate Trap Explained",
+    "Always Ask This Before Taking 0% Financing"
+  ],
+  "thumbnailHook": "0% IS NOT FREE",
+  "engagementPrompt": "Quick question: Have you ever taken a 0% financing deal—or checked the cash rebate first?",
+  "description": "A \"0% APR\" loan can quietly cost you $3,000 extra.\n\nOn a $30,000 sticker price, giving up a $3,000 cash rebate means the true cash price was $27,000. Over 60 months, paying $500/month works out to a real 4.23% effective APR—not zero. Taking the rebate with a 3% bank loan saves $891.\n\n💬 Quick question: Have you ever taken a 0% financing deal—or checked the cash rebate first?\n\nSERIES: Money Management Skills You Need to Know — Part 27\nPrevious Episode (Part 26): Why Extended Warranties Are Almost Always a Bad Deal\nUp Next: Part 28 in the Money Management Skills You Need to Know series\n\nTIMESTAMPS:\n00:00 The $3,000 Hidden Cost\n00:03 The $30,000 Sticker\n00:11 The Lost Cash Rebate\n00:22 Real 4.23% APR Math\n00:31 Ask for the Cash Price\n\nRESEARCH & DATA SOURCES:\n• Consumer Financial Protection Bureau (CFPB) — Auto Loan Financing Basics\n• U.S. Federal Trade Commission (FTC) — Financing a Car\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.\n\n#PersonalFinance #MoneyManagement #FinancialLiteracy #ANYMYN",
+  "chapters": [
+    { "time": "00:00", "title": "The $3,000 Hidden Cost", "sec": 0 },
+    { "time": "00:03", "title": "The $30,000 Sticker", "sec": 3 },
+    { "time": "00:11", "title": "The Lost Cash Rebate", "sec": 11 },
+    { "time": "00:22", "title": "Real 4.23% APR Math", "sec": 22 },
+    { "time": "00:31", "title": "Ask for the Cash Price", "sec": 31 }
+  ],
+  "tags": [
+    "0 percent financing catch",
+    "0 apr car loan trap",
+    "cash rebate vs 0 financing",
+    "hidden cost of 0 apr",
+    "car loan tips",
+    "how dealers hide interest",
+    "personal finance",
+    "money management",
+    "financial literacy",
+    "shorts"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#PersonalFinance",
+    "#MoneyManagement",
+    "#FinancialLiteracy",
+    "#ANYMYN"
+  ],
+  "sources": [
+    "Consumer Financial Protection Bureau (CFPB) — Auto Loan Financing Basics",
+    "U.S. Federal Trade Commission (FTC) — Financing a Car"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.",
+  "isSynthetic": true,
+  "generatorMode": "agent_v2",
+  "series": {
+    "seriesId": "ser_a5ed2045a057",
+    "seriesSlug": "money-management-skills-you-need-to-know",
+    "seriesTitle": "Money Management Skills You Need to Know",
+    "episodeId": "ep_ce1643435113",
+    "partNumber": 27,
+    "youtubePlaylistId": null
+  },
+  "scheduledIst": "Wed, Dec 30, 2026, 10:30 PM IST",
+  "qualityAudit": {
+    "passed": true,
+    "score": 98,
+    "issues": [],
+    "warnings": []
+  }
+}

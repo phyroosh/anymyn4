@@ -1,0 +1,76 @@
+{
+  "slug": "learn-money-part-11",
+  "channelKey": "anymyn-finance",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "generatedAt": "2026-12-29T03:35:00.000Z",
+  "updatedAt": "2026-12-29T03:35:00.000Z",
+  "title": "How One Number Measures a Whole Country",
+  "recommendedTitle": "How One Number Measures a Whole Country",
+  "alternativeTitles": [
+    "GDP Explained Like You're 10 Years Old",
+    "The Giant Receipt That Measures America",
+    "Why Used Stuff Never Counts in GDP",
+    "What GDP Actually Means in 40 Seconds"
+  ],
+  "thumbnailHook": "ONE GIANT RECEIPT",
+  "engagementPrompt": "Quick question: What's the easiest everyday example you use to explain GDP?",
+  "description": "One giant receipt can measure an entire country's economy—it's called GDP.\n\nImagine shrinking America to one tiny town for a year: $200 in lemonade, $300 in haircuts, and $500 in brand-new bikes equals $1,000 in GDP. Ingredients and used resales get skipped so nothing counts twice. Across the United States, that yearly receipt tops roughly $30 trillion (BEA/FRED: $29.38T in 2024, $30.86T in 2025).\n\n💬 Quick question: What's the easiest everyday example you use to explain GDP?\n\nSERIES: Learn Money Like a Baby — Part 11\nPrevious Episode (Part 10): How Taxes Actually Work (The Neighborhood Road Jar Trick)\nUp Next: Part 12 in the Learn Money Like a Baby series\n\nTIMESTAMPS:\n00:00 One Giant Yearly Receipt\n00:03 The Tiny Town Model\n00:10 Counting Final New Sales\n00:19 Skipping Ingredients & Used Bikes\n00:31 Meet GDP (~$30T U.S.)\n\nRESEARCH & DATA SOURCES:\n• U.S. Bureau of Economic Analysis (BEA) — Gross Domestic Product (NIPA Table 1.1.5)\n• Federal Reserve Economic Data (FRED), St. Louis Fed — Nominal GDP\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.\n\n#PersonalFinance #MoneyManagement #FinancialLiteracy #ANYMYN",
+  "chapters": [
+    { "time": "00:00", "title": "One Giant Yearly Receipt", "sec": 0 },
+    { "time": "00:03", "title": "The Tiny Town Model", "sec": 3 },
+    { "time": "00:10", "title": "Counting Final New Sales", "sec": 10 },
+    { "time": "00:19", "title": "Skipping Ingredients & Used Bikes", "sec": 19 },
+    { "time": "00:31", "title": "Meet GDP (~$30T U.S.)", "sec": 31 }
+  ],
+  "tags": [
+    "gdp explained simply",
+    "what is gdp",
+    "gross domestic product eli10",
+    "learn money like a baby",
+    "us gdp 30 trillion",
+    "economics for beginners",
+    "personal finance",
+    "money management",
+    "financial literacy",
+    "shorts"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#PersonalFinance",
+    "#MoneyManagement",
+    "#FinancialLiteracy",
+    "#ANYMYN"
+  ],
+  "sources": [
+    "U.S. Bureau of Economic Analysis (BEA) — Gross Domestic Product (NIPA Table 1.1.5)",
+    "Federal Reserve Economic Data (FRED), St. Louis Fed — Nominal GDP"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only. It does not constitute individual financial, investment, or tax advice.",
+  "isSynthetic": true,
+  "generatorMode": "agent_v2",
+  "series": {
+    "seriesId": "ser_d9c14b45546d",
+    "seriesSlug": "learn-money-like-a-baby",
+    "seriesTitle": "Learn Money Like a Baby",
+    "episodeId": "ep_1d18e6518b74",
+    "partNumber": 11,
+    "youtubePlaylistId": "PLFs56zZTGMT0"
+  },
+  "scheduledIst": "Thu, Dec 31, 2026, 4:30 AM IST",
+  "qualityAudit": {
+    "passed": true,
+    "score": 98,
+    "issues": [],
+    "warnings": []
+  }
+}

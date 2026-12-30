@@ -1,0 +1,37 @@
+{
+  "episode": "20-sec-money-part-6",
+  "title": "The 3-Second Math Trick That Doubles Money",
+  "currency": "USD",
+  "startingExampleUsd": 1000,
+  "comparisons": [
+    {
+      "annualRatePct": 2,
+      "ruleOf72Years": 36.0,
+      "exactDoublingYears": 35.0,
+      "errorYears": 1.0,
+      "thousandAtRule72IntYearsUsd": 2039.89
+    },
+    {
+      "annualRatePct": 6,
+      "ruleOf72Years": 12.0,
+      "exactDoublingYears": 11.9,
+      "errorYears": 0.1,
+      "thousandAtRule72IntYearsUsd": 2012.2
+    },
+    {
+      "annualRatePct": 8,
+      "ruleOf72Years": 9.0,
+      "exactDoublingYears": 9.01,
+      "errorYears": -0.01,
+      "thousandAtRule72IntYearsUsd": 1999.0
+    },
+    {
+      "annualRatePct": 12,
+      "ruleOf72Years": 6.0,
+      "exactDoublingYears": 6.12,
+      "errorYears": -0.12,
+      "thousandAtRule72IntYearsUsd": 1973.82
+    }
+  ],
+  "mathVerification": "PASS"
+}

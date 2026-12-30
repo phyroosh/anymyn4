@@ -1,0 +1,20 @@
+# QC Report — what-if-physics-part-5
+- **Status:** PASS
+- **Title:** Can Jumping Save You in a Falling Elevator?
+- **Episode ID:** `ep_2f9d8fbf6f4d`
+- **Channel:** `spacethingsxd` (Space Things)
+- **Resolution / FPS:** `1080x1920` @ `60/1` fps (`h264` + `aac`)
+- **Duration:** `50.005s` (`3000` frames; VO `49.510s` + `0.490s` tail)
+- **Integrated Loudness:** `-13.9 LUFS`
+- **True Peak:** `-1.2 dBFS`
+- **File Size:** `7,770,190` bytes
+- **Script Audit:** PASS (100/100, Grade 0.89 / TTS 1.71)
+- **Localization Audit:** PASS (0 errors, 0 warnings)
+- **Visual Check:** PASS (inspected `videos/what-if-physics-part-5/qc/qc_sheet.png`: zero blank frame at f=0, vivid deep-violet accent canvas, crisp subtraction bar, clean lie-flat closing icon, zero clipping/overlap)
+- **Render Paths:**
+  - `out/what-if-physics-part-5-master.mp4`
+  - `videos/what-if-physics-part-5/renders/what_if_physics_part_5_master.mp4`
+  - `studio/renders/what_if_physics_part_5_master.mp4`
+- **YouTube Video ID:** aC0mrgn-7HA
+- **Scheduled IST:** Thu, Dec 31, 2026, 4:50 AM IST
+- **Upload Status:** scheduled

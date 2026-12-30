@@ -1,0 +1,22 @@
+{
+  "gravity_ms2": 9.80665,
+  "ten_story_100ft_impact_mph": 54.7,
+  "ten_story_fall_time_s": 2.49,
+  "height_for_50_mph_ft": 83.6,
+  "time_for_50_mph_s": 2.28,
+  "avg_jump_speed_mph": 5.0,
+  "strong_jump_speed_mph": 7.0,
+  "standing_jump_height_5mph_in": 10.0,
+  "net_impact_from_50_avg_jump_mph": 45.0,
+  "net_impact_from_50_strong_jump_mph": 43.0,
+  "ke_remaining_from_50_after_5mph_jump_pct": 81.0,
+  "ke_reduction_from_50_after_5mph_jump_pct": 19.0,
+  "ke_remaining_from_50_after_7mph_jump_pct": 74.0,
+  "ke_reduction_from_50_after_7mph_jump_pct": 26.0,
+  "eq_fall_height_after_5mph_jump_from_100ft": 82.6,
+  "eq_fall_height_after_7mph_jump_from_100ft": 76.0,
+  "sources": [
+    "Standard Newtonian kinematics: v = sqrt(2gh), KE = 1/2 mv^2",
+    "Scientific American / Physics of falling elevators (Otis safety brakes & lie-flat note)"
+  ]
+}

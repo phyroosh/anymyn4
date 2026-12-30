@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 15,
-  "latestCompletedPart": 15,
-  "nextPartNumber": 16,
-  "youtubePlaylistId": null,
+  "producedCount": 16,
+  "latestCompletedPart": 16,
+  "nextPartNumber": 17,
+  "youtubePlaylistId": "PLX6UCmcS3wdQ",
   "visualIdentityNotes": "Unified 3-luminance studio (Dark #080808 / Light #EBEBEB / Channel Accent), tactile physical metaphors, zero clutter",
   "narrativeIdentityNotes": "Curious 10-Year-Old standard, spoken delivery, retention-engineered open loops",
   "educationalRoadmap": [],
   "createdAt": "2026-12-03T08:22:00.896Z",
-  "updatedAt": "2026-12-28T12:28:10.198Z",
+  "updatedAt": "2026-12-30T02:46:21.260Z",
   "episodes": [
     {
       "episodeId": "ep_ad2d4ecd2c27",
@@ -67,7 +67,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-03T08:22:01.035Z",
-      "updatedAt": "2026-12-28T11:45:05.761Z",
+      "updatedAt": "2026-12-30T02:46:19.369Z",
       "completedAt": "2026-12-03T08:36:25.555Z"
     },
     {
@@ -108,7 +108,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-04T15:46:42.685Z",
-      "updatedAt": "2026-12-28T11:45:05.764Z",
+      "updatedAt": "2026-12-30T02:46:19.374Z",
       "completedAt": "2026-12-04T16:16:58.575Z"
     },
     {
@@ -149,7 +149,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-04T20:04:32.530Z",
-      "updatedAt": "2026-12-28T11:45:05.768Z",
+      "updatedAt": "2026-12-30T02:46:19.379Z",
       "completedAt": "2026-12-04T20:43:22.120Z"
     },
     {
@@ -190,7 +190,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-07T13:23:20.119Z",
-      "updatedAt": "2026-12-28T11:45:05.770Z",
+      "updatedAt": "2026-12-30T02:46:19.383Z",
       "completedAt": "2026-12-07T13:42:52.993Z"
     },
     {
@@ -231,7 +231,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-08T07:47:15.223Z",
-      "updatedAt": "2026-12-28T11:45:05.773Z",
+      "updatedAt": "2026-12-30T02:46:19.388Z",
       "completedAt": "2026-12-08T08:27:19.899Z"
     },
     {
@@ -278,7 +278,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T01:27:01.108Z",
-      "updatedAt": "2026-12-28T11:45:05.778Z",
+      "updatedAt": "2026-12-30T02:46:19.392Z",
       "completedAt": "2026-12-09T01:35:59.698Z"
     },
     {
@@ -325,7 +325,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-09T07:16:46.732Z",
-      "updatedAt": "2026-12-28T11:45:05.780Z",
+      "updatedAt": "2026-12-30T02:46:19.396Z",
       "completedAt": "2026-12-09T07:33:22.394Z"
     },
     {
@@ -372,7 +372,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T05:22:50.333Z",
-      "updatedAt": "2026-12-28T11:45:05.783Z",
+      "updatedAt": "2026-12-30T02:46:19.400Z",
       "completedAt": "2026-12-17T05:41:53.747Z"
     },
     {
@@ -419,7 +419,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T06:42:37.416Z",
-      "updatedAt": "2026-12-28T11:45:05.785Z",
+      "updatedAt": "2026-12-30T02:46:19.407Z",
       "completedAt": "2026-12-18T13:22:28.131Z"
     },
     {
@@ -460,7 +460,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-19T06:38:00.029Z",
-      "updatedAt": "2026-12-28T11:45:05.787Z",
+      "updatedAt": "2026-12-30T02:46:19.411Z",
       "completedAt": "2026-12-19T06:56:01.303Z"
     },
     {
@@ -501,7 +501,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-21T18:30:35Z",
-      "updatedAt": "2026-12-28T11:45:05.790Z",
+      "updatedAt": "2026-12-30T02:46:19.424Z",
       "completedAt": "2026-12-21T18:30:35Z"
     },
     {
@@ -546,7 +546,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T05:15:02.889Z",
-      "updatedAt": "2026-12-28T11:45:05.931Z",
+      "updatedAt": "2026-12-30T02:46:19.778Z",
       "completedAt": "2026-12-26T05:33:41.974Z"
     },
     {
@@ -591,7 +591,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T13:06:43.002Z",
-      "updatedAt": "2026-12-28T11:45:06.076Z",
+      "updatedAt": "2026-12-30T02:46:20.140Z",
       "completedAt": "2026-12-26T13:30:50.617Z"
     },
     {
@@ -636,7 +636,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.136Z",
-      "updatedAt": "2026-12-28T11:45:06.217Z",
+      "updatedAt": "2026-12-30T02:46:20.569Z",
       "completedAt": "2026-12-27T03:47:26.125Z"
     },
     {
@@ -681,8 +681,53 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:20.224Z",
-      "updatedAt": "2026-12-28T12:28:10.196Z",
+      "updatedAt": "2026-12-30T02:46:20.920Z",
       "completedAt": "2026-12-28T12:28:10.196Z"
+    },
+    {
+      "episodeId": "ep_57beded22b2a",
+      "seriesId": "ser_951b2db673fb",
+      "partNumber": 16,
+      "projectSlug": "lifethings-part-16",
+      "episodeTitle": "Why Beginners Feel Like Experts on Day 1",
+      "centralTopic": "Dunning-Kruger Effect with honest nuance: beginners lack the skill-check tools to spot their own mistakes yet, so confidence peaks early before the learning dip",
+      "uniqueAngle": "Toy-first guitar and drawing metaphor contrasting Day 1 excitement with Day 10 awareness",
+      "hook": "Ever pick up a guitar on Day One and feel like a rock star?",
+      "mainTakeaway": "Early confidence just means you can't spot the hidden details yet — the dip means you're actually leveling up.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/lifethings-part-16",
+      "artifacts": {
+        "scriptPath": "videos/lifethings-part-16/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/lifethings-part-16/research/research_notes.md",
+          "videos/lifethings-part-16/research/verified_calculations.json",
+          "videos/lifethings-part-16/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/lifethings-part-16/research/verified_calculations.json",
+        "voiceoverPath": "videos/lifethings-part-16/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/lifethings-part-16/renders/lifethings_part_16_master.mp4",
+        "youtubeMetadataPath": "videos/lifethings-part-16/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "8h_yiokvXzY",
+        "url": "https://youtu.be/8h_yiokvXzY",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-29T03:42:52.138Z",
+      "updatedAt": "2026-12-30T02:46:21.259Z",
+      "completedAt": "2026-12-29T04:12:31.319Z"
     }
   ]
 }

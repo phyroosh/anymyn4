@@ -1,0 +1,66 @@
+{
+  "slug": "hidden-privacy-traps-part-5",
+  "channelKey": "techthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "title": "Why Simple Apps Secretly Ask for Contacts",
+  "recommendedTitle": "Why Simple Apps Secretly Ask for Contacts",
+  "alternativeTitles": [
+    "Why Does a Flashlight Want Your Contacts?",
+    "Stop Giving Simple Apps Your Whole Key Ring",
+    "The Hidden Price Behind Free Utility Apps",
+    "One Tap That Protects Your Phone Privacy"
+  ],
+  "thumbnailHook": "WHY CONTACTS?",
+  "engagementPrompt": "Quick question: What's the weirdest permission a simple app has ever asked you for?",
+  "description": "Why does a free flashlight app want your whole contact list? It's like handing a store clerk your entire house key ring just to borrow one pen.\n\nMany simple apps ask for extra permissions like contacts, location, or call logs because that data is worth real money to advertisers and data brokers. Tap \"Don't allow\" on extras and check your phone's permission settings once a month.\n\n💬 Quick question: What's the weirdest permission a simple app has ever asked you for?\n\nSERIES: Hidden Privacy Traps — Part 5\nPrevious Episode (Part 4): Why Random QR Codes Can Hijack Your Phone\nUp Next: Part 6 in the Hidden Privacy Traps series\n\nTIMESTAMPS:\n00:00 Flashlight Wants Contacts?\n00:08 The House Key Ring Metaphor\n00:15 Why Apps Beg for Data\n00:26 Tap Don't Allow\n00:33 One App, One Key\n\nRESEARCH & DATA SOURCES:\n• Android Developers — App Permissions Overview (runtime permission model)\n• Apple Platform Security — Controlling App Access to Data in iOS\n• US Federal Trade Commission (FTC) — Mobile App Privacy & Brightest Flashlight Enforcement\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only and does not constitute professional security or legal advice.\n\n#TechExplained #DigitalPrivacy #AI #TechThings",
+  "chapters": [
+    { "time": "00:00", "title": "Flashlight Wants Contacts?", "sec": 0 },
+    { "time": "00:08", "title": "The House Key Ring Metaphor", "sec": 8 },
+    { "time": "00:15", "title": "Why Apps Beg for Data", "sec": 15 },
+    { "time": "00:26", "title": "Tap Don't Allow", "sec": 26 },
+    { "time": "00:33", "title": "One App, One Key", "sec": 33 }
+  ],
+  "tags": [
+    "app permissions privacy",
+    "flashlight app contacts",
+    "why apps ask for contacts",
+    "phone privacy tips",
+    "hidden privacy traps",
+    "data brokers free apps",
+    "ios android permissions",
+    "tech shorts",
+    "tech things"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#TechExplained",
+    "#DigitalPrivacy",
+    "#AI",
+    "#TechThings"
+  ],
+  "sources": [
+    "Android Developers — App Permissions Overview (runtime permission model)",
+    "Apple Platform Security — Controlling App Access to Data in iOS",
+    "US Federal Trade Commission (FTC) — Mobile App Privacy & Brightest Flashlight Enforcement"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only and does not constitute professional security or legal advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_8454e312fc2e",
+    "seriesSlug": "hidden-privacy-traps",
+    "seriesTitle": "Hidden Privacy Traps",
+    "partNumber": 5,
+    "youtubePlaylistId": "PLJY8w6ajZ_TI"
+  }
+}

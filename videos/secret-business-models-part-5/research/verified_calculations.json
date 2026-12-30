@@ -1,0 +1,35 @@
+{
+  "episode": "secret-business-models-part-5",
+  "title": "How Car Dealers Profit Most From Your Loan",
+  "loan_inputs": {
+    "principal_usd": "30000",
+    "term_months": 60,
+    "bank_buy_rate_apr": "6.0%",
+    "dealer_quoted_apr": "8.0%",
+    "rate_markup_points": "2.0%"
+  },
+  "amortization_results": {
+    "at_6_pct_monthly": "579.98",
+    "at_6_pct_total_paid": "34798.80",
+    "at_6_pct_total_interest": "4798.80",
+    "at_8_pct_monthly": "608.29",
+    "at_8_pct_total_paid": "36497.40",
+    "at_8_pct_total_interest": "6497.40",
+    "extra_per_month": "28.31",
+    "extra_interest_total": "1698.60"
+  },
+  "illustrative_dealer_reserve_share": {
+    "at_50_pct_split": "849.30",
+    "at_75_pct_split": "1273.95"
+  },
+  "spoken_safe_numbers": {
+    "loan_amount": "$30,000",
+    "term_years": "5 years",
+    "buy_rate": "6%",
+    "quoted_rate": "8%",
+    "extra_per_month_approx": "$28 a month",
+    "extra_total_approx": "about $1,700 more",
+    "exact_extra_monthly": "28.31",
+    "exact_extra_total": "1698.60"
+  }
+}

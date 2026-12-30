@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 5,
-  "latestCompletedPart": 5,
-  "nextPartNumber": 6,
+  "producedCount": 6,
+  "latestCompletedPart": 6,
+  "nextPartNumber": 7,
   "youtubePlaylistId": null,
   "visualIdentityNotes": "Unified 3-luminance ANYMYN studio (Dark #080808 / Light #EBEBEB / Emerald #085B3A), ultra-fast kinetic typography, crisp single metaphor",
   "narrativeIdentityNotes": "Snappy 20-35s hook-to-payoff ELI10 money punchline — zero fluff, zero intros, immediate curiosity gap",
   "educationalRoadmap": [],
   "createdAt": "2026-12-26T05:23:36.109Z",
-  "updatedAt": "2026-12-28T12:28:09.718Z",
+  "updatedAt": "2026-12-30T02:46:34.213Z",
   "episodes": [
     {
       "episodeId": "ep_yt_i7euq3ih9l0",
@@ -62,7 +62,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-23T18:30:21Z",
-      "updatedAt": "2026-12-28T11:45:11.156Z",
+      "updatedAt": "2026-12-30T02:46:33.215Z",
       "completedAt": "2026-12-23T18:30:21Z"
     },
     {
@@ -107,7 +107,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T05:23:47.792Z",
-      "updatedAt": "2026-12-28T11:45:11.301Z",
+      "updatedAt": "2026-12-30T02:46:33.421Z",
       "completedAt": "2026-12-26T05:33:41.726Z"
     },
     {
@@ -152,7 +152,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T12:33:38.268Z",
-      "updatedAt": "2026-12-28T11:45:11.440Z",
+      "updatedAt": "2026-12-30T02:46:33.614Z",
       "completedAt": "2026-12-26T13:25:35.915Z"
     },
     {
@@ -197,7 +197,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.081Z",
-      "updatedAt": "2026-12-28T11:45:11.579Z",
+      "updatedAt": "2026-12-30T02:46:33.819Z",
       "completedAt": "2026-12-27T03:49:47.471Z"
     },
     {
@@ -242,8 +242,53 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:20.103Z",
-      "updatedAt": "2026-12-28T12:28:09.718Z",
+      "updatedAt": "2026-12-30T02:46:34.015Z",
       "completedAt": "2026-12-28T12:28:09.717Z"
+    },
+    {
+      "episodeId": "ep_c5542a00617e",
+      "seriesId": "ser_82ca5aeaf0e0",
+      "partNumber": 6,
+      "projectSlug": "20-sec-money-part-6",
+      "episodeTitle": "The 3-Second Math Trick That Doubles Money",
+      "centralTopic": "Rule of 72 doubling-time mental math shortcut verified against exact compound interest",
+      "uniqueAngle": "Divide 72 by your yearly return rate to find how fast your money doubles",
+      "hook": "You can see when your money doubles in three seconds.",
+      "mainTakeaway": "Divide 72 by your yearly return rate for a quick doubling-time estimate.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/20-sec-money-part-6",
+      "artifacts": {
+        "scriptPath": "videos/20-sec-money-part-6/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/20-sec-money-part-6/research/research_notes.md",
+          "videos/20-sec-money-part-6/research/verified_calculations.json",
+          "videos/20-sec-money-part-6/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/20-sec-money-part-6/research/verified_calculations.json",
+        "voiceoverPath": "videos/20-sec-money-part-6/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/20-sec-money-part-6/renders/20_sec_money_part_6_master.mp4",
+        "youtubeMetadataPath": "videos/20-sec-money-part-6/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "P4xwpy9p95Q",
+        "url": "https://youtu.be/P4xwpy9p95Q",
+        "publicationStatus": "scheduled",
+        "playlistId": null
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-29T03:32:28.276Z",
+      "updatedAt": "2026-12-30T02:46:34.212Z",
+      "completedAt": "2026-12-29T03:42:10.145Z"
     }
   ]
 }

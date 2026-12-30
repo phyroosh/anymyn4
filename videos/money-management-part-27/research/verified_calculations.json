@@ -1,0 +1,65 @@
+{
+  "episode": "money-management-part-27",
+  "title": "Why 0% Financing Still Costs You Extra",
+  "currency": "USD",
+  "primaryExample": {
+    "stickerPriceUsd": 30000.0,
+    "rebateUsd": 3000.0,
+    "cashPriceAfterRebateUsd": 27000.0,
+    "termMonths": 60,
+    "zeroAprMonthlyPaymentUsd": 500.0,
+    "zeroAprTotalPaidUsd": 30000.0,
+    "impliedEffectiveAprPct": 4.23,
+    "compareAt3PctApr": {
+      "monthlyPaymentUsd": 485.15,
+      "totalPaidUsd": 29109.28,
+      "netSavingsOverZeroAprUsd": 890.72
+    },
+    "compareAt4PctApr": {
+      "monthlyPaymentUsd": 497.25,
+      "totalPaidUsd": 29834.77,
+      "netSavingsOverZeroAprUsd": 165.23
+    }
+  },
+  "allScenarios": [
+    {
+      "stickerPriceUsd": 30000.0,
+      "rebateUsd": 2500.0,
+      "cashPriceAfterRebateUsd": 27500.0,
+      "termMonths": 60,
+      "zeroAprMonthlyPaymentUsd": 500.0,
+      "zeroAprTotalPaidUsd": 30000.0,
+      "impliedEffectiveAprPct": 3.48,
+      "compareAt3PctApr": {
+        "monthlyPaymentUsd": 494.14,
+        "totalPaidUsd": 29648.34,
+        "netSavingsOverZeroAprUsd": 351.66
+      },
+      "compareAt4PctApr": {
+        "monthlyPaymentUsd": 506.45,
+        "totalPaidUsd": 30387.26,
+        "netSavingsOverZeroAprUsd": -387.26
+      }
+    },
+    {
+      "stickerPriceUsd": 30000.0,
+      "rebateUsd": 3000.0,
+      "cashPriceAfterRebateUsd": 27000.0,
+      "termMonths": 60,
+      "zeroAprMonthlyPaymentUsd": 500.0,
+      "zeroAprTotalPaidUsd": 30000.0,
+      "impliedEffectiveAprPct": 4.23,
+      "compareAt3PctApr": {
+        "monthlyPaymentUsd": 485.15,
+        "totalPaidUsd": 29109.28,
+        "netSavingsOverZeroAprUsd": 890.72
+      },
+      "compareAt4PctApr": {
+        "monthlyPaymentUsd": 497.25,
+        "totalPaidUsd": 29834.77,
+        "netSavingsOverZeroAprUsd": 165.23
+      }
+    }
+  ],
+  "mathVerification": "PASS"
+}

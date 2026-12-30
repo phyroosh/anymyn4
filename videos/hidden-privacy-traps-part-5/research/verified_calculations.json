@@ -1,0 +1,32 @@
+{
+  "slug": "hidden-privacy-traps-part-5",
+  "channel": "techthingsxd",
+  "verified_facts": [
+    {
+      "claim": "Android and iOS runtime permissions prompt apps to request access to sensitive data such as Contacts, Location, and Call Logs separately from installing the app.",
+      "source": "Android Developers (App Permissions Overview) & Apple Platform Security (Controlling App Access to Data in iOS)",
+      "verified": true
+    },
+    {
+      "claim": "FTC enforcement and mobile privacy guidance warn that free utility apps (such as flashlight apps) have historically requested unnecessary permissions to collect and monetize user data.",
+      "source": "US Federal Trade Commission (FTC) Consumer Advice \u2014 Mobile App Privacy & Brightest Flashlight settlement (2013)",
+      "verified": true
+    },
+    {
+      "claim": "Users can revoke unnecessary permissions anytime in iOS Settings -> Privacy & Security or Android Settings -> Apps -> Permissions without breaking core utility features.",
+      "source": "FTC / Google Android Help / Apple Support (US primary documentation)",
+      "verified": true
+    }
+  ],
+  "eli10_toy_first": {
+    "concept": "Over-permissioned utility apps",
+    "metaphor": "Handing a store clerk your whole house key ring just to borrow a pen",
+    "core_rule": "Least privilege: give an app only the one permission its core job needs"
+  },
+  "script_target_duration_sec": [
+    36,
+    48
+  ],
+  "estimated_words": 112,
+  "estimated_duration_at_2_7_wps": 41.5
+}

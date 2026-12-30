@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 4,
-  "latestCompletedPart": 4,
-  "nextPartNumber": 5,
+  "producedCount": 5,
+  "latestCompletedPart": 5,
+  "nextPartNumber": 6,
   "youtubePlaylistId": "PLJY8w6ajZ_TI",
   "visualIdentityNotes": "Sleek dark-mode UI boxes, Indigo (#3730A3) single accent, lock icons, animated data arrows, phone screen mockups, crisp 60 FPS motion graphics.",
   "narrativeIdentityNotes": "Lead with a concrete everyday phone habit or shock cost (e.g., why free VPN apps cost more than paid ones), show the hidden data flow, end with a 1-tap fix.",
   "educationalRoadmap": [],
   "createdAt": "2026-12-26T06:56:20.340Z",
-  "updatedAt": "2026-12-28T12:28:11.611Z",
+  "updatedAt": "2026-12-30T02:46:32.126Z",
   "episodes": [
     {
       "episodeId": "ep_97265636ab93",
@@ -66,7 +66,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T09:09:21.027Z",
-      "updatedAt": "2026-12-28T11:45:09.022Z",
+      "updatedAt": "2026-12-30T02:46:31.310Z",
       "completedAt": "2026-12-26T09:22:40.827Z"
     },
     {
@@ -111,7 +111,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T13:29:59.519Z",
-      "updatedAt": "2026-12-28T11:45:09.165Z",
+      "updatedAt": "2026-12-30T02:46:31.505Z",
       "completedAt": "2026-12-26T14:34:03.085Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.160Z",
-      "updatedAt": "2026-12-28T11:45:09.307Z",
+      "updatedAt": "2026-12-30T02:46:31.699Z",
       "completedAt": "2026-12-27T04:08:10.478Z"
     },
     {
@@ -201,8 +201,53 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:20.589Z",
-      "updatedAt": "2026-12-28T12:28:11.610Z",
+      "updatedAt": "2026-12-30T02:46:31.916Z",
       "completedAt": "2026-12-28T12:28:11.610Z"
+    },
+    {
+      "episodeId": "ep_474be35727a5",
+      "seriesId": "ser_8454e312fc2e",
+      "partNumber": 5,
+      "projectSlug": "hidden-privacy-traps-part-5",
+      "episodeTitle": "Why Simple Apps Secretly Ask for Contacts",
+      "centralTopic": "Over-permissioned utility apps asking for contacts, location, or call logs",
+      "uniqueAngle": "Toy-first house key ring metaphor for borrowing a pen",
+      "hook": "Why does a simple flashlight app want your whole contact list?",
+      "mainTakeaway": "Tap Don't allow and trim app permissions in Settings",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/hidden-privacy-traps-part-5",
+      "artifacts": {
+        "scriptPath": "videos/hidden-privacy-traps-part-5/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/hidden-privacy-traps-part-5/research/research_notes.md",
+          "videos/hidden-privacy-traps-part-5/research/verified_calculations.json",
+          "videos/hidden-privacy-traps-part-5/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/hidden-privacy-traps-part-5/research/verified_calculations.json",
+        "voiceoverPath": "videos/hidden-privacy-traps-part-5/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/hidden-privacy-traps-part-5/renders/hidden_privacy_traps_part_5_master.mp4",
+        "youtubeMetadataPath": "videos/hidden-privacy-traps-part-5/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "FgLUtb6bEx4",
+        "url": "https://youtu.be/FgLUtb6bEx4",
+        "publicationStatus": "scheduled",
+        "playlistId": "PLJY8w6ajZ_TI"
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-29T04:14:08.324Z",
+      "updatedAt": "2026-12-30T02:46:32.125Z",
+      "completedAt": "2026-12-29T04:20:56.942Z"
     }
   ]
 }

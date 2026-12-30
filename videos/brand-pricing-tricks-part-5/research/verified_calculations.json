@@ -1,0 +1,29 @@
+{
+  "episode": "brand-pricing-tricks-part-5",
+  "title": "Why Fancy Menus Hide the Dollar Sign",
+  "illustrative_100_dollar_check": {
+    "with_dollar_sign": "$100.00",
+    "without_dollar_sign_8pct_lift": "$108.00",
+    "extra_per_table": "$8.00",
+    "tables_per_night": 50,
+    "extra_per_night": "$400.00",
+    "extra_per_year": "$146000.00"
+  },
+  "published_benchmark_note": {
+    "source": "Yang, Kimes & Sessarego (2009), Cornell Hospitality / Int. J. Hospitality Mgmt.",
+    "reported_effect": "Guests with numeral-only menus spent roughly 8% more on average than guests with dollar signs.",
+    "example_check_ratio_note": "~8% spend lift illustrated using $100.00 -> $108.00; avoid quoting unverified per-guest raw averages in VO."
+  },
+  "spoken_safe_numbers": {
+    "eight_percent_more": "8%",
+    "one_hundred_to_one_hundred_eight": "$100 -> $108",
+    "fifty_tables_a_night": "50 tables",
+    "four_hundred_extra_a_night": "$400/night",
+    "over_140k_a_year": "$146,000/year"
+  },
+  "sanity_check_exact_arithmetic": {
+    "extra_per_night_calc": "50 * 8 = 400",
+    "extra_per_year_calc": "400 * 365 = 146000",
+    "ratio_sample_pct": "8.2%"
+  }
+}

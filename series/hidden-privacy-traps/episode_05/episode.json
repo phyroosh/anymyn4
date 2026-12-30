@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_8454e312fc2e",
+  "seriesSlug": "hidden-privacy-traps",
+  "seriesTitle": "Hidden Privacy Traps",
+  "episodeId": "ep_474be35727a5",
+  "partNumber": 5,
+  "projectSlug": "hidden-privacy-traps-part-5",
+  "episodeTitle": "Why Simple Apps Secretly Ask for Contacts",
+  "centralTopic": "Over-permissioned utility apps asking for contacts, location, or call logs",
+  "uniqueAngle": "Toy-first house key ring metaphor for borrowing a pen",
+  "hook": "Why does a simple flashlight app want your whole contact list?",
+  "mainTakeaway": "Tap Don't allow and trim app permissions in Settings",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/hidden-privacy-traps-part-5",
+  "artifacts": {
+    "scriptPath": "videos/hidden-privacy-traps-part-5/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/hidden-privacy-traps-part-5/research/research_notes.md",
+      "videos/hidden-privacy-traps-part-5/research/verified_calculations.json",
+      "videos/hidden-privacy-traps-part-5/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/hidden-privacy-traps-part-5/research/verified_calculations.json",
+    "voiceoverPath": "videos/hidden-privacy-traps-part-5/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/hidden-privacy-traps-part-5/renders/hidden_privacy_traps_part_5_master.mp4",
+    "youtubeMetadataPath": "videos/hidden-privacy-traps-part-5/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "FgLUtb6bEx4",
+    "url": "https://youtu.be/FgLUtb6bEx4",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLJY8w6ajZ_TI"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-29T04:14:08.324Z",
+  "updatedAt": "2026-12-30T02:46:32.125Z",
+  "completedAt": "2026-12-29T04:20:56.942Z"
+}

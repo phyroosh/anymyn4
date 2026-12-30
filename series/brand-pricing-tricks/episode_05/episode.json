@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_8e9b221da50b",
+  "seriesSlug": "brand-pricing-tricks",
+  "seriesTitle": "Brand Pricing Tricks",
+  "episodeId": "ep_f2bc802fa035",
+  "partNumber": 5,
+  "projectSlug": "brand-pricing-tricks-part-5",
+  "episodeTitle": "Why Fancy Menus Hide the Dollar Sign",
+  "centralTopic": "Pain-of-paying psychology on restaurant menus when removing the dollar sign",
+  "uniqueAngle": "Removing the dollar sign turns off the tiny price alarm in your brain so guests order more",
+  "hook": "Look at a fancy dinner menu and you will notice one tiny symbol is missing.",
+  "mainTakeaway": "When you do not see the dollar sign, spending feels lighter and your bill grows quietly.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/brand-pricing-tricks-part-5",
+  "artifacts": {
+    "scriptPath": "videos/brand-pricing-tricks-part-5/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/brand-pricing-tricks-part-5/research/research_notes.md",
+      "videos/brand-pricing-tricks-part-5/research/verified_calculations.json",
+      "videos/brand-pricing-tricks-part-5/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/brand-pricing-tricks-part-5/research/verified_calculations.json",
+    "voiceoverPath": "videos/brand-pricing-tricks-part-5/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/brand-pricing-tricks-part-5/renders/brand_pricing_tricks_part_5_master.mp4",
+    "youtubeMetadataPath": "videos/brand-pricing-tricks-part-5/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "El10-BWzPiM",
+    "url": "https://youtu.be/El10-BWzPiM",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLNYd5nOqhEvw"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-29T04:23:25.265Z",
+  "updatedAt": "2026-12-30T02:46:29.088Z",
+  "completedAt": "2026-12-29T04:33:25.766Z"
+}

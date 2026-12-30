@@ -1,0 +1,30 @@
+{
+  "slug": "lifethings-part-16",
+  "concept": "Dunning-Kruger Effect (dual burden of competence and self-evaluation)",
+  "source": "Kruger & Dunning (1999), Journal of Personality and Social Psychology, 77(6), 1121-1134",
+  "nuance_note": "The viral 'Mount Stupid' chart is a pop-culture illustration, not raw 1999 data. The actual finding shows beginners often lack the yardstick needed to spot their own mistakes, while statistical regression-to-the-mean debates (Krueger & Mueller, 2002) advise against exaggerating exact numbers.",
+  "verified_reference_data": {
+    "study_2_logical_reasoning_bottom_quartile": {
+      "actual_percentile_mean": 12.0,
+      "estimated_percentile_mean": 68.0,
+      "overestimation_gap_pts": 56.0
+    },
+    "study_3_grammar_bottom_quartile": {
+      "actual_percentile_mean": 10.0,
+      "estimated_percentile_mean": 67.0,
+      "overestimation_gap_pts": 57.0
+    },
+    "top_quartile_note": {
+      "pattern": "Top performers tend to slightly underestimate their percentile rank because they assume others find the task just as clear."
+    }
+  },
+  "toy_first_metaphor": {
+    "day_1_visible_skills": 3,
+    "day_10_visible_skills": 30,
+    "awareness_multiplier": 10.0,
+    "day_1_confidence_label": "HIGH",
+    "day_10_confidence_label": "DIP (REAL LEARNING)",
+    "pro_confidence_label": "STEADY & EARNED"
+  },
+  "spoken_numeric_claims": "none (qualitative Day 1 vs Day 10 story)"
+}

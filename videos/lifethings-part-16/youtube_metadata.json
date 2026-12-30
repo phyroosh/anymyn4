@@ -1,0 +1,80 @@
+{
+  "slug": "lifethings-part-16",
+  "channelKey": "lifethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "title": "Why Beginners Feel Like Experts on Day 1",
+  "recommendedTitle": "Why Beginners Feel Like Experts on Day 1",
+  "alternativeTitles": [
+    "Why Day 10 Feels Worse Than Day 1",
+    "The Guitar Trick Behind Beginner Confidence",
+    "The Learning Dip Means You Got Smarter",
+    "Why Feeling Bad at Something Is Good News"
+  ],
+  "titleAngles": [
+    {
+      "angle": "Curiosity Gap",
+      "title": "Why Beginners Feel Like Experts on Day 1",
+      "charCount": 40,
+      "thumbnailHook": "DAY 1 TRAP",
+      "rationale": "Front-loads the everyday paradox cleanly under 50 characters."
+    },
+    {
+      "angle": "Everyday Proof",
+      "title": "Why Day 10 Feels Worse Than Day 1",
+      "charCount": 33,
+      "thumbnailHook": "DAY 10 DIP",
+      "rationale": "Every learner recognizes the sudden awareness slump."
+    }
+  ],
+  "thumbnailHook": "DAY 1 TRAP",
+  "engagementPrompt": "Quick question: What skill made you feel like a genius on Day 1 and totally humbled you by Day 10?",
+  "description": "Ever pick up a guitar on Day 1 and feel like a rock star — only to hear every mistake by Day 10?\n\nYou didn't get worse. You finally gained the skill-check tools to spot details you couldn't see on Day 1 (the Dunning-Kruger Effect).\n\nQuick question: What skill made you feel like a genius on Day 1 and totally humbled you by Day 10?\n\nSERIES: The Hidden Rules of How Life Actually Works — Part 16\nPrevious Episode (Part 15): Why You Suddenly See New Words Everywhere\n\nTIMESTAMPS:\n00:00 Guitar on Day 1\n00:07 Day 10 Reality Hits\n00:13 Did You Get Worse?\n00:17 Tiny Door vs Huge House\n00:25 The Messy Dip\n00:32 Flip It Around\n00:38 The Dip Is Proof\n\nRESEARCH & DATA SOURCES:\n• Kruger & Dunning (1999), Journal of Personality and Social Psychology, 77(6), 1121-1134\n• Krueger & Mueller (2002); Gignac & Zajenkowski (2020) — methodological nuance on regression-to-the-mean vs metacognitive blind spots\n\nDISCLAIMER:\nThis video is for educational and personal development purposes only and does not replace professional psychological or medical advice.\n\n#SelfImprovement #Mindset #Habits #Lifethingsxd",
+  "chapters": [
+    { "time": "00:00", "title": "Guitar on Day 1", "sec": 0 },
+    { "time": "00:07", "title": "Day 10 Reality Hits", "sec": 7 },
+    { "time": "00:13", "title": "Did You Get Worse?", "sec": 13 },
+    { "time": "00:17", "title": "Tiny Door vs Huge House", "sec": 17 },
+    { "time": "00:25", "title": "The Messy Dip", "sec": 25 },
+    { "time": "00:32", "title": "Flip It Around", "sec": 32 },
+    { "time": "00:38", "title": "The Dip Is Proof", "sec": 38 }
+  ],
+  "tags": [
+    "dunning kruger effect",
+    "why beginners feel like experts",
+    "learning curve dip",
+    "self improvement",
+    "mindset",
+    "habits",
+    "lifethingsxd"
+  ],
+  "category": "27",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#SelfImprovement",
+    "#Mindset",
+    "#Habits",
+    "#Lifethingsxd"
+  ],
+  "sources": [
+    "Kruger & Dunning (1999), Journal of Personality and Social Psychology, 77(6), 1121-1134",
+    "Krueger & Mueller (2002); Gignac & Zajenkowski (2020) — methodological nuance on self-assessment gaps"
+  ],
+  "disclaimer": "This video is for educational and personal development purposes only and does not replace professional psychological or medical advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesSlug": "the-hidden-rules-of-how-life-actually-works",
+    "seriesTitle": "The Hidden Rules of How Life Actually Works",
+    "partNumber": 16,
+    "youtubePlaylistId": null
+  }
+}

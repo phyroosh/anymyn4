@@ -1,0 +1,31 @@
+{
+  "projectSlug": "mind-blowing-scale-part-5",
+  "channelKey": "spacethingsxd",
+  "voicePreset": "arlo_self_improvement",
+  "provider": "gemini-tts",
+  "modelId": "gemini-3.8-flash-tts",
+  "apiKeySlot": "GEMINI_API_KEY_4",
+  "voiceId": "en-us-arlo",
+  "voiceName": "Arlo \u2014 Confident and clear, Deep pitch",
+  "style": "Speak in a grounded, curious, and wonder-filled tone\u2014like showing a friend a mind-bending space fact that makes them pause. Keep a brisk, tight, continuous flow.",
+  "temperature": 2.0,
+  "languageCode": "en-US",
+  "mimeType": "audio/wav",
+  "chunkCount": 1,
+  "scriptSource": "videos/mind-blowing-scale-part-5/voiceover/elevenlabs_script.txt",
+  "scriptFingerprint": "4824a696445371f4895e103170040d16dc55e31bd6cba7fbb77384b2b36f9ed2",
+  "characterCount": 821,
+  "wordCount": 141,
+  "duration": 53.91,
+  "durationSec": 53.91,
+  "audioFormat": "mp3_44100_192",
+  "qc": {
+    "codec": "mp3",
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 53.91,
+    "sizeBytes": 1295299
+  },
+  "status": "ready",
+  "generatedAt": "2026-12-29T04:36:34.757788+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_cabb8821f0f9",
+  "seriesSlug": "secret-business-models",
+  "seriesTitle": "Secret Business Models",
+  "episodeId": "ep_a29a5df0511b",
+  "partNumber": 5,
+  "projectSlug": "secret-business-models-part-5",
+  "episodeTitle": "How Car Dealers Profit Most From Your Loan",
+  "centralTopic": "Auto dealership F&I economics and financing rate markups vs thin sticker margins",
+  "uniqueAngle": "A car dealer works like a lemonade stand that makes pennies on the cup and dollars on the straw",
+  "hook": "Most car dealers do not make their biggest profit when you drive off the lot.",
+  "mainTakeaway": "The real payday hides inside the interest rate markup and add-ons on your loan.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/secret-business-models-part-5",
+  "artifacts": {
+    "scriptPath": "videos/secret-business-models-part-5/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/secret-business-models-part-5/research/research_notes.md",
+      "videos/secret-business-models-part-5/research/verified_calculations.json",
+      "videos/secret-business-models-part-5/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/secret-business-models-part-5/research/verified_calculations.json",
+    "voiceoverPath": "videos/secret-business-models-part-5/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/secret-business-models-part-5/renders/secret_business_models_part_5_master.mp4",
+    "youtubeMetadataPath": "videos/secret-business-models-part-5/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "4fqL9K4EBJw",
+    "url": "https://youtu.be/4fqL9K4EBJw",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLSkHg6ozhAnE"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-29T04:23:25.380Z",
+  "updatedAt": "2026-12-30T02:46:28.084Z",
+  "completedAt": "2026-12-29T04:33:26.051Z"
+}

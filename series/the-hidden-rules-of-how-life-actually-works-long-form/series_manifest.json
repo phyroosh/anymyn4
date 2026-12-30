@@ -17,12 +17,12 @@
   "producedCount": 2,
   "latestCompletedPart": 2,
   "nextPartNumber": 3,
-  "youtubePlaylistId": null,
+  "youtubePlaylistId": "PLf6Iugg6ZrsQ",
   "visualIdentityNotes": "Unified 3-luminance studio (Dark #080808 / Light #EBEBEB / Channel Accent), tactile toy-first physical metaphors, zero clutter",
   "narrativeIdentityNotes": "Explain-Like-I-m-10 (ELI10) storytelling: toy-first analogies, zero textbook attribution, 3-number diet, kitchen-table spoken English, scripts/audit_script.py PASS",
   "educationalRoadmap": [],
   "createdAt": "2026-12-17T05:36:56.150Z",
-  "updatedAt": "2026-12-28T11:45:06.230Z",
+  "updatedAt": "2026-12-30T02:46:19.354Z",
   "episodes": [
     {
       "episodeId": "ep_55d949b6e368",
@@ -68,7 +68,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-17T05:36:56.157Z",
-      "updatedAt": "2026-12-28T11:45:06.226Z",
+      "updatedAt": "2026-12-30T02:46:19.349Z",
       "completedAt": "2026-12-17T06:20:58.220Z"
     },
     {
@@ -115,7 +115,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-18T11:52:50.517Z",
-      "updatedAt": "2026-12-28T11:45:06.229Z",
+      "updatedAt": "2026-12-30T02:46:19.353Z",
       "completedAt": "2026-12-18T14:11:19.216Z"
     },
     {

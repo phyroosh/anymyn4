@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_d9c14b45546d",
+  "seriesSlug": "learn-money-like-a-baby",
+  "seriesTitle": "Learn Money Like a Baby",
+  "episodeId": "ep_1d18e6518b74",
+  "partNumber": 11,
+  "projectSlug": "learn-money-part-11",
+  "episodeTitle": "How One Number Measures a Whole Country",
+  "centralTopic": "GDP explained from zero with a toy-town giant receipt analogy counting only new final goods sold in one year",
+  "uniqueAngle": "GDP is simply a giant yearly receipt for brand-new things a country makes and sells",
+  "hook": "One giant receipt measures a whole country's economy.",
+  "mainTakeaway": "GDP counts new final goods and services sold in one year—no used resales or double counting.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/learn-money-part-11",
+  "artifacts": {
+    "scriptPath": "videos/learn-money-part-11/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/learn-money-part-11/research/research_notes.md",
+      "videos/learn-money-part-11/research/verified_calculations.json",
+      "videos/learn-money-part-11/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/learn-money-part-11/research/verified_calculations.json",
+    "voiceoverPath": "videos/learn-money-part-11/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-koda",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/learn-money-part-11/renders/learn_money_part_11_master.mp4",
+    "youtubeMetadataPath": "videos/learn-money-part-11/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "TZxq5SJarNQ",
+    "url": "https://youtu.be/TZxq5SJarNQ",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLFs56zZTGMT0"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-29T03:32:28.143Z",
+  "updatedAt": "2026-12-30T02:46:35.271Z",
+  "completedAt": "2026-12-29T03:42:09.868Z"
+}

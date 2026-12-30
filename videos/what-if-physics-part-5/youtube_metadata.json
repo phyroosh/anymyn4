@@ -1,0 +1,65 @@
+{
+  "slug": "what-if-physics-part-5",
+  "channelKey": "spacethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "title": "Can Jumping Save You in a Falling Elevator?",
+  "recommendedTitle": "Can Jumping Save You in a Falling Elevator?",
+  "alternativeTitles": [
+    "Why Jumping in a Falling Elevator Fails",
+    "50 Minus 5 Is Still a 45 MPH Crash",
+    "What Actually Saves You in a Falling Elevator",
+    "The Falling Elevator Physics Myth Explained"
+  ],
+  "thumbnailHook": "STILL 45 MPH",
+  "engagementPrompt": "Quick question: What physics movie myth should we test next?",
+  "description": "If an elevator cable snaps, jumping right before impact won't save you—and simple subtraction proves why.\n\nSay the elevator drops at 50 mph (about an 8-story fall). A strong standing jump pushes upward at roughly 5 mph, leaving you hitting the floor at 45 mph—still holding about 81% of the crash energy. Even a pro athlete jumping at 7 mph slams down at 43 mph. Plus, with the doors shut, you can't even see when to jump.\n\n💬 Quick question: What physics movie myth should we test next?\n\nSERIES: What-If Physics — Part 5\nUp Next: Part 6 in the What-If Physics series\n\nTIMESTAMPS:\n00:00 Can You Jump at the Last Second?\n00:05 Nope — Quick Math\n00:12 50 MPH Fall vs 5 MPH Jump\n00:28 Even a Pro Hits at 43 MPH\n00:36 Doors Shut & What to Actually Do\n\nRESEARCH & DATA SOURCES:\n• Newtonian kinematics: v = sqrt(2gh), KE = 1/2 mv^2\n• Scientific American — Physics of Falling Elevators\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#SpaceScale #Physics #ScienceShorts #SpaceThings",
+  "chapters": [
+    { "time": "00:00", "title": "Can You Jump at the Last Second?", "sec": 0 },
+    { "time": "00:05", "title": "Nope — Quick Math", "sec": 5 },
+    { "time": "00:12", "title": "50 MPH Fall vs 5 MPH Jump", "sec": 12 },
+    { "time": "00:28", "title": "Even a Pro Hits at 43 MPH", "sec": 28 },
+    { "time": "00:36", "title": "Doors Shut & What to Actually Do", "sec": 36 }
+  ],
+  "tags": [
+    "falling elevator jump myth",
+    "can you jump in a falling elevator",
+    "elevator physics",
+    "relative speed physics",
+    "what if physics",
+    "science myths debunked",
+    "science shorts",
+    "kinetic energy",
+    "momentum explained"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#SpaceScale",
+    "#Physics",
+    "#ScienceShorts",
+    "#SpaceThings"
+  ],
+  "sources": [
+    "Newtonian kinematics: v = sqrt(2gh), KE = 1/2 mv^2",
+    "Scientific American — Physics of Falling Elevators"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_bf3b77798c57",
+    "seriesSlug": "what-if-physics",
+    "seriesTitle": "What-If Physics",
+    "partNumber": 5,
+    "youtubePlaylistId": "PLT3ZhG1YIzws"
+  }
+}

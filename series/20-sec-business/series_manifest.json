@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 4,
-  "latestCompletedPart": 4,
-  "nextPartNumber": 5,
+  "producedCount": 5,
+  "latestCompletedPart": 5,
+  "nextPartNumber": 6,
   "youtubePlaylistId": "PLRmGj6Y2T21A",
   "visualIdentityNotes": "Bold single-number comparisons, silhouette icons, Burgundy (#881337) highlight bursts, tight 20s kinetic pacing.",
   "narrativeIdentityNotes": "0–1s shock claim, 1 crisp visual proof, instant loop payoff.",
   "educationalRoadmap": [],
   "createdAt": "2026-12-26T07:08:35.220Z",
-  "updatedAt": "2026-12-28T12:28:14.090Z",
+  "updatedAt": "2026-12-30T02:46:26.980Z",
   "episodes": [
     {
       "episodeId": "ep_4b424efbaae2",
@@ -66,7 +66,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T09:09:22.732Z",
-      "updatedAt": "2026-12-28T11:45:07.270Z",
+      "updatedAt": "2026-12-30T02:46:26.169Z",
       "completedAt": "2026-12-26T09:30:35.635Z"
     },
     {
@@ -111,7 +111,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T13:35:42.057Z",
-      "updatedAt": "2026-12-28T11:45:07.416Z",
+      "updatedAt": "2026-12-30T02:46:26.375Z",
       "completedAt": "2026-12-26T14:57:06.106Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.167Z",
-      "updatedAt": "2026-12-28T11:45:07.575Z",
+      "updatedAt": "2026-12-30T02:46:26.578Z",
       "completedAt": "2026-12-27T04:06:03.698Z"
     },
     {
@@ -201,8 +201,53 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:21.189Z",
-      "updatedAt": "2026-12-28T12:28:14.089Z",
+      "updatedAt": "2026-12-30T02:46:26.776Z",
       "completedAt": "2026-12-28T12:28:14.088Z"
+    },
+    {
+      "episodeId": "ep_0b553f720c10",
+      "seriesId": "ser_6461be570f4d",
+      "partNumber": 5,
+      "projectSlug": "20-sec-business-part-5",
+      "episodeTitle": "Why Casinos Never Put Clocks on the Wall",
+      "centralTopic": "Time-blindness casino design with no clocks, no windows, and constant warm light",
+      "uniqueAngle": "Casinos build a cozy timeless cave where the sun never moves so hours blur into minutes",
+      "hook": "Walk into a giant casino and try to find one clock on the wall.",
+      "mainTakeaway": "When you lose track of time, you stay longer and spend more without noticing.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/20-sec-business-part-5",
+      "artifacts": {
+        "scriptPath": "videos/20-sec-business-part-5/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/20-sec-business-part-5/research/research_notes.md",
+          "videos/20-sec-business-part-5/research/verified_calculations.json",
+          "videos/20-sec-business-part-5/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/20-sec-business-part-5/research/verified_calculations.json",
+        "voiceoverPath": "videos/20-sec-business-part-5/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/20-sec-business-part-5/renders/20_sec_business_part_5_master.mp4",
+        "youtubeMetadataPath": "videos/20-sec-business-part-5/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "Zmehff6iYeY",
+        "url": "https://youtu.be/Zmehff6iYeY",
+        "publicationStatus": "scheduled",
+        "playlistId": "PLRmGj6Y2T21A"
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-29T04:23:25.499Z",
+      "updatedAt": "2026-12-30T02:46:26.979Z",
+      "completedAt": "2026-12-29T04:33:26.343Z"
     }
   ]
 }

@@ -1,0 +1,65 @@
+{
+  "slug": "mind-blowing-scale-part-5",
+  "channelKey": "spacethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "title": "All 7 Planets Fit Between Earth and Moon",
+  "recommendedTitle": "All 7 Planets Fit Between Earth and Moon",
+  "alternativeTitles": [
+    "Every Other Planet Fits Between Earth and Moon",
+    "The Moon Is Way Farther Than You Think",
+    "Space Is Mostly Empty Air (Here's Proof)",
+    "All 7 Planets Lined Up Next to the Moon"
+  ],
+  "thumbnailHook": "ALL 7 FIT",
+  "engagementPrompt": "Quick question: Which space scale fact surprised you most—and what should we measure next?",
+  "description": "Every other planet in our solar system fits side by side inside the average gap between Earth and the Moon.\n\nAdd up the average diameters of Mercury, Venus, Mars, Jupiter, Saturn, Uranus, and Neptune and you get about 236,127 miles. The Moon's average center-to-center distance is 238,855 miles—leaving over 2,700 miles to spare! (Honest note: because the Moon's orbit wobbles every month, they don't quite fit at perigee—225,744 mi—and have over 10,000 miles left over at apogee, 251,966 mi.)\n\n💬 Quick question: Which space scale fact surprised you most—and what should we measure next?\n\nSERIES: Mind-Blowing Scale — Part 5\nUp Next: Part 6 in the Mind-Blowing Scale series\n\nTIMESTAMPS:\n00:00 The Moon Isn't Next Door\n00:04 All 7 Planets Lined Up\n00:12 Jupiter and Saturn Take Two-Thirds\n00:24 236,100 Miles vs 238,855 Miles\n00:40 The Orbit Wobble Catch\n\nRESEARCH & DATA SOURCES:\n• NASA NSSDCA Planetary Fact Sheet (mean & equatorial diameters)\n• NASA NSSDCA Moon Fact Sheet (perigee, mean, and apogee distances)\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#SpaceScale #Physics #ScienceShorts #SpaceThings",
+  "chapters": [
+    { "time": "00:00", "title": "The Moon Isn't Next Door", "sec": 0 },
+    { "time": "00:04", "title": "All 7 Planets Lined Up", "sec": 4 },
+    { "time": "00:12", "title": "Jupiter and Saturn Take Two-Thirds", "sec": 12 },
+    { "time": "00:24", "title": "236,100 Miles vs 238,855 Miles", "sec": 24 },
+    { "time": "00:40", "title": "The Orbit Wobble Catch", "sec": 40 }
+  ],
+  "tags": [
+    "all planets fit between earth and moon",
+    "earth moon distance planets",
+    "solar system scale",
+    "mind blowing space facts",
+    "jupiter saturn width",
+    "moon apogee perigee",
+    "space scale",
+    "science shorts",
+    "nasa facts"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#SpaceScale",
+    "#Physics",
+    "#ScienceShorts",
+    "#SpaceThings"
+  ],
+  "sources": [
+    "NASA NSSDCA Planetary Fact Sheet (mean & equatorial diameters)",
+    "NASA NSSDCA Moon Fact Sheet (perigee, mean, and apogee distances)"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_fb54b9bb1941",
+    "seriesSlug": "mind-blowing-scale",
+    "seriesTitle": "Mind-Blowing Scale",
+    "partNumber": 5,
+    "youtubePlaylistId": "PLXe9orqdh8qs"
+  }
+}

@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 4,
-  "latestCompletedPart": 4,
-  "nextPartNumber": 5,
+  "producedCount": 5,
+  "latestCompletedPart": 5,
+  "nextPartNumber": 6,
   "youtubePlaylistId": "PLAjzJm5ZtxnM",
   "visualIdentityNotes": "Dark-mode studio UI cards, Indigo (#3730A3) highlight accents, vector node/flow diagrams, crisp phone & browser mockups.",
   "narrativeIdentityNotes": "Explain complex AI mechanics at an ELI10 kitchen-table level with zero buzzwords and one sharp real-world takeaway.",
   "educationalRoadmap": [],
   "createdAt": "2026-12-26T06:56:21.874Z",
-  "updatedAt": "2026-12-28T12:28:12.082Z",
+  "updatedAt": "2026-12-30T02:46:31.102Z",
   "episodes": [
     {
       "episodeId": "ep_145496047509",
@@ -66,7 +66,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T09:09:21.364Z",
-      "updatedAt": "2026-12-28T11:45:09.456Z",
+      "updatedAt": "2026-12-30T02:46:30.295Z",
       "completedAt": "2026-12-26T09:20:38.397Z"
     },
     {
@@ -111,7 +111,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T13:29:59.659Z",
-      "updatedAt": "2026-12-28T11:45:09.605Z",
+      "updatedAt": "2026-12-30T02:46:30.502Z",
       "completedAt": "2026-12-26T14:42:25.704Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.152Z",
-      "updatedAt": "2026-12-28T11:45:09.754Z",
+      "updatedAt": "2026-12-30T02:46:30.705Z",
       "completedAt": "2026-12-27T04:08:10.182Z"
     },
     {
@@ -201,8 +201,53 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:20.712Z",
-      "updatedAt": "2026-12-28T12:28:12.081Z",
+      "updatedAt": "2026-12-30T02:46:30.900Z",
       "completedAt": "2026-12-28T12:28:12.080Z"
+    },
+    {
+      "episodeId": "ep_adb2f2580bec",
+      "seriesId": "ser_64b4274f5024",
+      "partNumber": 5,
+      "projectSlug": "how-ai-actually-works-part-5",
+      "episodeTitle": "How AI Turns Every Word Into a Map Spot",
+      "centralTopic": "Word embeddings explained from zero as coordinates on a map",
+      "uniqueAngle": "Pinning words onto a giant neighborhood map to measure distance",
+      "hook": "AI cannot read words, so it turns every word into a map spot.",
+      "mainTakeaway": "AI guesses meaning by checking how close two word spots sit",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/how-ai-actually-works-part-5",
+      "artifacts": {
+        "scriptPath": "videos/how-ai-actually-works-part-5/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/how-ai-actually-works-part-5/research/research_notes.md",
+          "videos/how-ai-actually-works-part-5/research/verified_calculations.json",
+          "videos/how-ai-actually-works-part-5/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/how-ai-actually-works-part-5/research/verified_calculations.json",
+        "voiceoverPath": "videos/how-ai-actually-works-part-5/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/how-ai-actually-works-part-5/renders/how_ai_actually_works_part_5_master.mp4",
+        "youtubeMetadataPath": "videos/how-ai-actually-works-part-5/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "UbIWFtuef4s",
+        "url": "https://youtu.be/UbIWFtuef4s",
+        "publicationStatus": "scheduled",
+        "playlistId": "PLAjzJm5ZtxnM"
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-29T04:14:08.437Z",
+      "updatedAt": "2026-12-30T02:46:31.102Z",
+      "completedAt": "2026-12-29T04:20:57.177Z"
     }
   ]
 }

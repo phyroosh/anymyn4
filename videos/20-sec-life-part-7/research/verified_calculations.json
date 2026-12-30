@@ -1,0 +1,16 @@
+{
+  "slug": "20-sec-life-part-7",
+  "concept": "Foot-in-the-Door Technique (self-perception shift)",
+  "source": "Freedman & Fraser (1966), Journal of Personality and Social Psychology, 4(2), 195-202, Experiment 2",
+  "control_group_yes_pct": 16.7,
+  "small_then_large_yes_pct": 76.0,
+  "rounded_control_pct": 17,
+  "rounded_small_then_large_pct": 76,
+  "percentage_point_jump": 59.3,
+  "multiplier": 4.55,
+  "plain_english_ratios": {
+    "control": "about 1 in 6 homeowners",
+    "small_yes_first": "about 3 in 4 homeowners"
+  },
+  "note": "Follow-up replications often show smaller effect sizes than 1966's classic field demo (e.g., meta-analyses note reliable but modest-to-strong effects depending on context). Keep spoken script framed around that classic lawn-sign test, without overclaiming universal guarantees."
+}

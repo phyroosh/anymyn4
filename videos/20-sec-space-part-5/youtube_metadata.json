@@ -1,0 +1,65 @@
+{
+  "slug": "20-sec-space-part-5",
+  "channelKey": "spacethingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "title": "Neptune Just Finished Its First Year in 2011",
+  "recommendedTitle": "Neptune Just Finished Its First Year in 2011",
+  "alternativeTitles": [
+    "One Birthday on Neptune Takes 165 Years",
+    "Neptune Was Found in 1846 — Its First Lap Was 2011",
+    "Why Neptune Moves 5.5× Slower Than Earth",
+    "Neptune's Next Birthday Isn't Until 2175"
+  ],
+  "thumbnailHook": "165-YEAR LAP",
+  "engagementPrompt": "Quick question: Which planet fact blows your mind the most—and what should we cover next?",
+  "description": "Neptune was discovered on September 23, 1846—and it only finished its very first full orbit around the Sun on July 12, 2011.\n\nSitting roughly 30 times farther from the Sun than Earth and crawling along at about 12,150 mph (vs Earth's 66,600 mph), one Neptune year lasts about 165 Earth years. Even a long human life is less than half of one Neptune year!\n\n💬 Quick question: Which planet fact blows your mind the most—and what should we cover next?\n\nSERIES: 20-Sec Space — Part 5\nPrevious Episode (Part 4): One Teaspoon of a Neutron Star Weighs a Billion Tons\nUp Next: Part 6 in the 20-Sec Space series\n\nTIMESTAMPS:\n00:00 A Birthday Longer Than Life\n00:05 1846 to 2011: First Lap\n00:12 165 Earth Years Long\n00:20 30× Bigger Track & Slower Speed\n00:34 Under Half a Lap in One Lifetime\n\nRESEARCH & DATA SOURCES:\n• NASA Planetary Fact Sheet — Neptune (distance, orbital period, orbital speed)\n• NASA Science — Neptune's First Full Orbit (July 12, 2011)\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only.\n\n#SpaceScale #Physics #ScienceShorts #SpaceThings",
+  "chapters": [
+    { "time": "00:00", "title": "A Birthday Longer Than Life", "sec": 0 },
+    { "time": "00:05", "title": "1846 to 2011: First Lap", "sec": 5 },
+    { "time": "00:12", "title": "165 Earth Years Long", "sec": 12 },
+    { "time": "00:20", "title": "30× Bigger Track & Slower Speed", "sec": 20 },
+    { "time": "00:34", "title": "Under Half a Lap in One Lifetime", "sec": 34 }
+  ],
+  "tags": [
+    "neptune first orbit 2011",
+    "neptune 165 years",
+    "neptune discovered 1846",
+    "how long is a year on neptune",
+    "neptune orbital speed",
+    "20 sec space",
+    "space facts shorts",
+    "science shorts",
+    "nasa science"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#SpaceScale",
+    "#Physics",
+    "#ScienceShorts",
+    "#SpaceThings"
+  ],
+  "sources": [
+    "NASA Planetary Fact Sheet — Neptune (distance, orbital period, orbital speed)",
+    "NASA Science — Neptune's First Full Orbit (July 12, 2011)"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_a1e46ef58693",
+    "seriesSlug": "20-sec-space",
+    "seriesTitle": "20-Sec Space",
+    "partNumber": 5,
+    "youtubePlaylistId": "PLebmR30v83Qg"
+  }
+}

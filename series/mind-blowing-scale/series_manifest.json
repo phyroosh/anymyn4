@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 4,
-  "latestCompletedPart": 4,
-  "nextPartNumber": 5,
+  "producedCount": 5,
+  "latestCompletedPart": 5,
+  "nextPartNumber": 6,
   "youtubePlaylistId": "PLXe9orqdh8qs",
   "visualIdentityNotes": "Zooming scale comparisons, planet/object silhouettes, crisp step-by-step live counters, high-contrast studio motion graphics.",
   "narrativeIdentityNotes": "Start with a tiny everyday object, double/zoom step by step with escalating counters, end with a jaw-dropping cosmic landing.",
   "educationalRoadmap": [],
   "createdAt": "2026-12-26T07:21:29.469Z",
-  "updatedAt": "2026-12-28T12:28:14.569Z",
+  "updatedAt": "2026-12-30T02:46:25.953Z",
   "episodes": [
     {
       "episodeId": "ep_06adb325da48",
@@ -66,7 +66,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T09:09:23.075Z",
-      "updatedAt": "2026-12-28T11:45:07.732Z",
+      "updatedAt": "2026-12-30T02:46:25.134Z",
       "completedAt": "2026-12-26T10:03:24.450Z"
     },
     {
@@ -111,7 +111,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T14:19:33.039Z",
-      "updatedAt": "2026-12-28T11:45:07.870Z",
+      "updatedAt": "2026-12-30T02:46:25.341Z",
       "completedAt": "2026-12-26T15:06:58.973Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.204Z",
-      "updatedAt": "2026-12-28T11:45:08.005Z",
+      "updatedAt": "2026-12-30T02:46:25.555Z",
       "completedAt": "2026-12-28T11:23:50.614Z"
     },
     {
@@ -201,8 +201,53 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:21.318Z",
-      "updatedAt": "2026-12-28T12:28:14.568Z",
+      "updatedAt": "2026-12-30T02:46:25.752Z",
       "completedAt": "2026-12-28T12:28:14.568Z"
+    },
+    {
+      "episodeId": "ep_21585f73bb8e",
+      "seriesId": "ser_fb54b9bb1941",
+      "partNumber": 5,
+      "projectSlug": "mind-blowing-scale-part-5",
+      "episodeTitle": "All 7 Planets Fit Between Earth and Moon",
+      "centralTopic": "All 7 other solar system planets lined up side by side fit inside the average gap between Earth and the Moon",
+      "uniqueAngle": "Stacking every single planet side-by-side inside the Earth-Moon gap with exact NASA mean diameters and honest perigee/apogee nuance",
+      "hook": "You think the Moon is close. Actually, every other planet in our solar system fits right in that gap.",
+      "mainTakeaway": "Space is mostly empty: average Earth-Moon distance is ~238,855 miles, wider than all seven other planets combined (~236,100 miles mean diameter).",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/mind-blowing-scale-part-5",
+      "artifacts": {
+        "scriptPath": "videos/mind-blowing-scale-part-5/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/mind-blowing-scale-part-5/research/research_notes.md",
+          "videos/mind-blowing-scale-part-5/research/verified_calculations.json",
+          "videos/mind-blowing-scale-part-5/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/mind-blowing-scale-part-5/research/verified_calculations.json",
+        "voiceoverPath": "videos/mind-blowing-scale-part-5/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/mind-blowing-scale-part-5/renders/mind_blowing_scale_part_5_master.mp4",
+        "youtubeMetadataPath": "videos/mind-blowing-scale-part-5/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "7-MTnovR8uw",
+        "url": "https://youtu.be/7-MTnovR8uw",
+        "publicationStatus": "scheduled",
+        "playlistId": "PLXe9orqdh8qs"
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-29T04:34:47.071Z",
+      "updatedAt": "2026-12-30T02:46:25.949Z",
+      "completedAt": "2026-12-29T04:47:24.309Z"
     }
   ]
 }

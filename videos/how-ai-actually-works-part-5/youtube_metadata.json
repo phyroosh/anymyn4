@@ -1,0 +1,67 @@
+{
+  "slug": "how-ai-actually-works-part-5",
+  "channelKey": "techthingsxd",
+  "version": "2.0",
+  "stage": "STAGE_B_FINAL",
+  "status": "ai_generated",
+  "isApproved": false,
+  "isEditedByHuman": false,
+  "title": "How AI Turns Every Word Into a Map Spot",
+  "recommendedTitle": "How AI Turns Every Word Into a Map Spot",
+  "alternativeTitles": [
+    "AI Can't Read — It Uses This Map Trick",
+    "Word Embeddings Explained Like You're 10",
+    "Why Cat and Dog Live Next Door in AI",
+    "The Hidden Word Map Inside Every AI"
+  ],
+  "thumbnailHook": "WORD MAP",
+  "engagementPrompt": "Quick question: What two words do you think sit closest together on an AI word map?",
+  "description": "AI can't read a single word like a person does—so it turns every word into a spot on a giant number map.\n\nWords with similar vibes live right next door: \"cat\" and \"dog\" share the pet block, \"pizza\" sits near \"cheese\" in the food zone, and \"rocket\" lives way across town. When you ask a question, AI measures distance between those number spots (embeddings) to guess what fits.\n\n💬 Quick question: What two words do you think sit closest together on an AI word map?\n\nSERIES: How AI Actually Works — Part 5\nPrevious Episode (Part 4): How AI Clones a Voice From 3 Seconds of Audio\nUp Next: Part 6 in the How AI Actually Works series\n\nTIMESTAMPS:\n00:00 AI Turns Words Into Spots\n00:06 The Giant Word Town\n00:12 Pizza vs Rocket\n00:18 Long Lists of Numbers\n00:26 Measuring Distance\n00:30 Fast Math, Not Feelings\n\nRESEARCH & DATA SOURCES:\n• Google Machine Learning Crash Course — Embeddings & Vector Similarity\n• OpenAI Documentation — Vector Embeddings Overview\n• NIST AI Terminology & Concepts\n\nDISCLAIMER:\nThis video is produced for educational and informational purposes only and does not constitute professional security or legal advice.\n\n#TechExplained #DigitalPrivacy #AI #TechThings",
+  "chapters": [
+    { "time": "00:00", "title": "AI Turns Words Into Spots", "sec": 0 },
+    { "time": "00:06", "title": "The Giant Word Town", "sec": 6 },
+    { "time": "00:12", "title": "Pizza vs Rocket", "sec": 12 },
+    { "time": "00:18", "title": "Long Lists of Numbers", "sec": 18 },
+    { "time": "00:26", "title": "Measuring Distance", "sec": 26 },
+    { "time": "00:30", "title": "Fast Math, Not Feelings", "sec": 30 }
+  ],
+  "tags": [
+    "word embeddings explained",
+    "how ai reads words",
+    "how ai actually works",
+    "vector embeddings eli5",
+    "ai word map",
+    "cosine similarity simple",
+    "machine learning shorts",
+    "ai explained",
+    "tech things"
+  ],
+  "category": "28",
+  "language": "en",
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en-US",
+  "targetMarket": "United States",
+  "currency": "USD",
+  "localizationProfile": "usa",
+  "hashtags": [
+    "#TechExplained",
+    "#DigitalPrivacy",
+    "#AI",
+    "#TechThings"
+  ],
+  "sources": [
+    "Google Machine Learning Crash Course — Embeddings & Vector Similarity",
+    "OpenAI Documentation — Vector Embeddings Overview",
+    "NIST AI Terminology & Concepts"
+  ],
+  "disclaimer": "This video is produced for educational and informational purposes only and does not constitute professional security or legal advice.",
+  "isSynthetic": true,
+  "generatorMode": "deterministic_v2",
+  "series": {
+    "seriesId": "ser_64b4274f5024",
+    "seriesSlug": "how-ai-actually-works",
+    "seriesTitle": "How AI Actually Works",
+    "partNumber": 5,
+    "youtubePlaylistId": "PLAjzJm5ZtxnM"
+  }
+}

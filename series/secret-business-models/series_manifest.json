@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 4,
-  "latestCompletedPart": 4,
-  "nextPartNumber": 5,
+  "producedCount": 5,
+  "latestCompletedPart": 5,
+  "nextPartNumber": 6,
   "youtubePlaylistId": "PLSkHg6ozhAnE",
   "visualIdentityNotes": "Price tags, store/brand silhouettes, profit-bar comparisons, Burgundy (#881337) single accent, crisp 60 FPS motion graphics.",
   "narrativeIdentityNotes": "Open with the counterintuitive business twist (e.g., airlines are banks in disguise), prove it with 1–2 real filing numbers, end with the takeaway.",
   "educationalRoadmap": [],
   "createdAt": "2026-12-26T07:08:33.383Z",
-  "updatedAt": "2026-12-28T12:28:13.605Z",
+  "updatedAt": "2026-12-30T02:46:28.085Z",
   "episodes": [
     {
       "episodeId": "ep_4281aad1e4c0",
@@ -66,7 +66,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T09:09:22.055Z",
-      "updatedAt": "2026-12-28T11:45:06.824Z",
+      "updatedAt": "2026-12-30T02:46:27.200Z",
       "completedAt": "2026-12-26T09:41:46.111Z"
     },
     {
@@ -111,7 +111,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T13:35:41.523Z",
-      "updatedAt": "2026-12-28T11:45:06.975Z",
+      "updatedAt": "2026-12-30T02:46:27.415Z",
       "completedAt": "2026-12-26T14:48:55.722Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.183Z",
-      "updatedAt": "2026-12-28T11:45:07.119Z",
+      "updatedAt": "2026-12-30T02:46:27.615Z",
       "completedAt": "2026-12-27T04:06:04.361Z"
     },
     {
@@ -201,8 +201,53 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:21.068Z",
-      "updatedAt": "2026-12-28T12:28:13.604Z",
+      "updatedAt": "2026-12-30T02:46:27.818Z",
       "completedAt": "2026-12-28T12:28:13.604Z"
+    },
+    {
+      "episodeId": "ep_a29a5df0511b",
+      "seriesId": "ser_cabb8821f0f9",
+      "partNumber": 5,
+      "projectSlug": "secret-business-models-part-5",
+      "episodeTitle": "How Car Dealers Profit Most From Your Loan",
+      "centralTopic": "Auto dealership F&I economics and financing rate markups vs thin sticker margins",
+      "uniqueAngle": "A car dealer works like a lemonade stand that makes pennies on the cup and dollars on the straw",
+      "hook": "Most car dealers do not make their biggest profit when you drive off the lot.",
+      "mainTakeaway": "The real payday hides inside the interest rate markup and add-ons on your loan.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/secret-business-models-part-5",
+      "artifacts": {
+        "scriptPath": "videos/secret-business-models-part-5/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/secret-business-models-part-5/research/research_notes.md",
+          "videos/secret-business-models-part-5/research/verified_calculations.json",
+          "videos/secret-business-models-part-5/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/secret-business-models-part-5/research/verified_calculations.json",
+        "voiceoverPath": "videos/secret-business-models-part-5/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-koda",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/secret-business-models-part-5/renders/secret_business_models_part_5_master.mp4",
+        "youtubeMetadataPath": "videos/secret-business-models-part-5/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "4fqL9K4EBJw",
+        "url": "https://youtu.be/4fqL9K4EBJw",
+        "publicationStatus": "scheduled",
+        "playlistId": "PLSkHg6ozhAnE"
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-29T04:23:25.380Z",
+      "updatedAt": "2026-12-30T02:46:28.084Z",
+      "completedAt": "2026-12-29T04:33:26.051Z"
     }
   ]
 }

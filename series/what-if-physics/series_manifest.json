@@ -14,15 +14,15 @@
   "currency": "USD",
   "localizationProfile": "usa",
   "status": "active",
-  "producedCount": 4,
-  "latestCompletedPart": 4,
-  "nextPartNumber": 5,
+  "producedCount": 5,
+  "latestCompletedPart": 5,
+  "nextPartNumber": 6,
   "youtubePlaylistId": "PLT3ZhG1YIzws",
   "visualIdentityNotes": "Clean force arrows, object trajectories, side-by-side comparison cards, kinetic counters and crisp transitions.",
   "narrativeIdentityNotes": "Open with the impossible-sounding question, break the physics into 2–3 visual steps, deliver the surprising truth.",
   "educationalRoadmap": [],
   "createdAt": "2026-12-26T07:21:30.415Z",
-  "updatedAt": "2026-12-28T12:28:15.052Z",
+  "updatedAt": "2026-12-30T02:46:24.921Z",
   "episodes": [
     {
       "episodeId": "ep_6fecd45fd252",
@@ -66,7 +66,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T09:09:23.424Z",
-      "updatedAt": "2026-12-28T11:45:08.155Z",
+      "updatedAt": "2026-12-30T02:46:24.080Z",
       "completedAt": "2026-12-26T10:03:24.717Z"
     },
     {
@@ -111,7 +111,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-26T14:19:33.158Z",
-      "updatedAt": "2026-12-28T11:45:08.294Z",
+      "updatedAt": "2026-12-30T02:46:24.298Z",
       "completedAt": "2026-12-26T15:03:24.475Z"
     },
     {
@@ -156,7 +156,7 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-27T03:32:29.198Z",
-      "updatedAt": "2026-12-28T11:45:08.439Z",
+      "updatedAt": "2026-12-30T02:46:24.504Z",
       "completedAt": "2026-12-28T11:23:49.857Z"
     },
     {
@@ -201,8 +201,53 @@
       "qcPassed": true,
       "lastError": null,
       "createdAt": "2026-12-28T11:28:21.440Z",
-      "updatedAt": "2026-12-28T12:28:15.051Z",
+      "updatedAt": "2026-12-30T02:46:24.710Z",
       "completedAt": "2026-12-28T12:28:15.050Z"
+    },
+    {
+      "episodeId": "ep_2f9d8fbf6f4d",
+      "seriesId": "ser_bf3b77798c57",
+      "partNumber": 5,
+      "projectSlug": "what-if-physics-part-5",
+      "episodeTitle": "Can Jumping Save You in a Falling Elevator?",
+      "centralTopic": "Momentum and relative speed thought experiment: jumping at the last second in a falling elevator barely reduces impact speed",
+      "uniqueAngle": "ELI10 speed subtraction math showing why a strong jump only shaves a tiny fraction off a falling elevator impact",
+      "hook": "If an elevator snaps, can you just jump right before it hits? Nope. And the math shows why.",
+      "mainTakeaway": "Jumping only subtracts ~5 to 7 mph from a ~50 mph fall, leaving a ~43 to 45 mph crash—and you cannot even see when to jump.",
+      "topicsCovered": [],
+      "episodeSummary": "",
+      "projectDir": "videos/what-if-physics-part-5",
+      "artifacts": {
+        "scriptPath": "videos/what-if-physics-part-5/script/script.md",
+        "storyboardPath": null,
+        "retentionMapPath": null,
+        "researchRecords": [
+          "videos/what-if-physics-part-5/research/research_notes.md",
+          "videos/what-if-physics-part-5/research/verified_calculations.json",
+          "videos/what-if-physics-part-5/research/verify_calculations.py"
+        ],
+        "calculationsPath": "videos/what-if-physics-part-5/research/verified_calculations.json",
+        "voiceoverPath": "videos/what-if-physics-part-5/audio/voiceover_gemini_original.mp3",
+        "voiceId": "en-us-arlo",
+        "voiceModel": "gemini-3.8-flash-tts",
+        "finalVideoPath": "videos/what-if-physics-part-5/renders/what_if_physics_part_5_master.mp4",
+        "youtubeMetadataPath": "videos/what-if-physics-part-5/youtube_metadata.json"
+      },
+      "youtube": {
+        "videoId": "aC0mrgn-7HA",
+        "url": "https://youtu.be/aC0mrgn-7HA",
+        "publicationStatus": "scheduled",
+        "playlistId": "PLT3ZhG1YIzws"
+      },
+      "status": "scheduled",
+      "statusLabel": "Scheduled",
+      "isProduced": true,
+      "isInProgress": false,
+      "qcPassed": true,
+      "lastError": null,
+      "createdAt": "2026-12-29T04:34:47.204Z",
+      "updatedAt": "2026-12-30T02:46:24.920Z",
+      "completedAt": "2026-12-29T04:47:24.568Z"
     }
   ]
 }

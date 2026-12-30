@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_951b2db673fb",
+  "seriesSlug": "the-hidden-rules-of-how-life-actually-works",
+  "seriesTitle": "The Hidden Rules of How Life Actually Works",
+  "episodeId": "ep_57beded22b2a",
+  "partNumber": 16,
+  "projectSlug": "lifethings-part-16",
+  "episodeTitle": "Why Beginners Feel Like Experts on Day 1",
+  "centralTopic": "Dunning-Kruger Effect with honest nuance: beginners lack the skill-check tools to spot their own mistakes yet, so confidence peaks early before the learning dip",
+  "uniqueAngle": "Toy-first guitar and drawing metaphor contrasting Day 1 excitement with Day 10 awareness",
+  "hook": "Ever pick up a guitar on Day One and feel like a rock star?",
+  "mainTakeaway": "Early confidence just means you can't spot the hidden details yet — the dip means you're actually leveling up.",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/lifethings-part-16",
+  "artifacts": {
+    "scriptPath": "videos/lifethings-part-16/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/lifethings-part-16/research/research_notes.md",
+      "videos/lifethings-part-16/research/verified_calculations.json",
+      "videos/lifethings-part-16/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/lifethings-part-16/research/verified_calculations.json",
+    "voiceoverPath": "videos/lifethings-part-16/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/lifethings-part-16/renders/lifethings_part_16_master.mp4",
+    "youtubeMetadataPath": "videos/lifethings-part-16/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "8h_yiokvXzY",
+    "url": "https://youtu.be/8h_yiokvXzY",
+    "publicationStatus": "scheduled",
+    "playlistId": null
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-29T03:42:52.138Z",
+  "updatedAt": "2026-12-30T02:46:21.259Z",
+  "completedAt": "2026-12-29T04:12:31.319Z"
+}

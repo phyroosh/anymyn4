@@ -2,6 +2,18 @@ import React from "react";
 import { AbsoluteFill, Composition } from "remotion";
 import { MoneyManagementPart26Video } from "./moneyManagementPart26/MoneyManagementPart26Video";
 import { VIDEO_DURATION_FRAMES as MM26_DURATION_FRAMES } from "./moneyManagementPart26/constants";
+import { MoneyManagementPart27Video } from "./moneyManagementPart27/MoneyManagementPart27Video";
+import { VIDEO_DURATION_FRAMES as MM27_DURATION_FRAMES } from "./moneyManagementPart27/constants";
+import { LearnMoneyPart11Video } from "./learnMoneyPart11/LearnMoneyPart11Video";
+import { VIDEO_DURATION_FRAMES as LM11_DURATION_FRAMES } from "./learnMoneyPart11/constants";
+import { TwentySecMoneyPart6Video } from "./twentySecMoneyPart6/TwentySecMoneyPart6Video";
+import { VIDEO_DURATION_FRAMES as TSM6_DURATION_FRAMES } from "./twentySecMoneyPart6/constants";
+import { LifethingsPart16Video } from "./lifethingsPart16/LifethingsPart16Video";
+import { VIDEO_DURATION_FRAMES as LT16_DURATION_FRAMES } from "./lifethingsPart16/constants";
+import { QuietPowerPart5Video } from "./quietPowerPart5/QuietPowerPart5Video";
+import { VIDEO_DURATION_FRAMES as QP5_DURATION_FRAMES } from "./quietPowerPart5/constants";
+import { TwentySecLifePart7Video } from "./twentySecLifePart7/TwentySecLifePart7Video";
+import { VIDEO_DURATION_FRAMES as TSL7_DURATION_FRAMES } from "./twentySecLifePart7/constants";
 import { LearnMoneyPart10Video } from "./learnMoneyPart10/LearnMoneyPart10Video";
 import { VIDEO_DURATION_FRAMES as LM10_DURATION_FRAMES } from "./learnMoneyPart10/constants";
 import { TwentySecMoneyPart5Video } from "./twentySecMoneyPart5/TwentySecMoneyPart5Video";
@@ -12,6 +24,12 @@ import { QuietPowerPart4Video } from "./quietPowerPart4/QuietPowerPart4Video";
 import { VIDEO_DURATION_FRAMES as QP4_DURATION_FRAMES } from "./quietPowerPart4/constants";
 import { TwentySecLifePart6Video } from "./twentySecLifePart6/TwentySecLifePart6Video";
 import { VIDEO_DURATION_FRAMES as TSL6_DURATION_FRAMES } from "./twentySecLifePart6/constants";
+import { HiddenPrivacyTrapsPart5Video } from "./hiddenPrivacyTrapsPart5/HiddenPrivacyTrapsPart5Video";
+import { VIDEO_DURATION_FRAMES as HPT5_DURATION_FRAMES } from "./hiddenPrivacyTrapsPart5/constants";
+import { HowAiActuallyWorksPart5Video } from "./howAiActuallyWorksPart5/HowAiActuallyWorksPart5Video";
+import { VIDEO_DURATION_FRAMES as HAAW5_DURATION_FRAMES } from "./howAiActuallyWorksPart5/constants";
+import { TwentySecTechPart5Video } from "./twentySecTechPart5/TwentySecTechPart5Video";
+import { VIDEO_DURATION_FRAMES as TST5_DURATION_FRAMES } from "./twentySecTechPart5/constants";
 import { HiddenPrivacyTrapsPart4Video } from "./hiddenPrivacyTrapsPart4/HiddenPrivacyTrapsPart4Video";
 import { VIDEO_DURATION_FRAMES as HPT4_DURATION_FRAMES } from "./hiddenPrivacyTrapsPart4/constants";
 import { HowAiActuallyWorksPart4Video } from "./howAiActuallyWorksPart4/HowAiActuallyWorksPart4Video";
@@ -24,6 +42,18 @@ import { SecretBusinessModelsPart4Video } from "./secretBusinessModelsPart4/Secr
 import { VIDEO_DURATION_FRAMES as SBM4_DURATION_FRAMES } from "./secretBusinessModelsPart4/constants";
 import { TwentySecBusinessPart4Video } from "./twentySecBusinessPart4/TwentySecBusinessPart4Video";
 import { VIDEO_DURATION_FRAMES as TSB4_DURATION_FRAMES } from "./twentySecBusinessPart4/constants";
+import { BrandPricingTricksPart5Video } from "./brandPricingTricksPart5/BrandPricingTricksPart5Video";
+import { VIDEO_DURATION_FRAMES as BPT5_DURATION_FRAMES } from "./brandPricingTricksPart5/constants";
+import { SecretBusinessModelsPart5Video } from "./secretBusinessModelsPart5/SecretBusinessModelsPart5Video";
+import { VIDEO_DURATION_FRAMES as SBM5_DURATION_FRAMES } from "./secretBusinessModelsPart5/constants";
+import { TwentySecBusinessPart5Video } from "./twentySecBusinessPart5/TwentySecBusinessPart5Video";
+import { VIDEO_DURATION_FRAMES as TSB5_DURATION_FRAMES } from "./twentySecBusinessPart5/constants";
+import { MindBlowingScalePart5Video } from "./mindBlowingScalePart5/MindBlowingScalePart5Video";
+import { VIDEO_DURATION_FRAMES as MBS5_DURATION_FRAMES } from "./mindBlowingScalePart5/constants";
+import { WhatIfPhysicsPart5Video } from "./whatIfPhysicsPart5/WhatIfPhysicsPart5Video";
+import { VIDEO_DURATION_FRAMES as WIP5_DURATION_FRAMES } from "./whatIfPhysicsPart5/constants";
+import { TwentySecSpacePart5Video } from "./twentySecSpacePart5/TwentySecSpacePart5Video";
+import { VIDEO_DURATION_FRAMES as TSS5_DURATION_FRAMES } from "./twentySecSpacePart5/constants";
 import { MindBlowingScalePart4Video } from "./mindBlowingScalePart4/MindBlowingScalePart4Video";
 import { VIDEO_DURATION_FRAMES as MBS4_DURATION_FRAMES } from "./mindBlowingScalePart4/constants";
 import { WhatIfPhysicsPart4Video } from "./whatIfPhysicsPart4/WhatIfPhysicsPart4Video";
@@ -658,6 +688,126 @@ export const RemotionRoot: React.FC = () => {
         id="TwentySecSpacePart4"
         component={TwentySecSpacePart4Video}
         durationInFrames={TSS4_DURATION_FRAMES}
+        fps={60}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MoneyManagementPart27"
+        component={MoneyManagementPart27Video}
+        durationInFrames={MM27_DURATION_FRAMES}
+        fps={60}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LearnMoneyPart11"
+        component={LearnMoneyPart11Video}
+        durationInFrames={LM11_DURATION_FRAMES}
+        fps={60}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TwentySecMoneyPart6"
+        component={TwentySecMoneyPart6Video}
+        durationInFrames={TSM6_DURATION_FRAMES}
+        fps={60}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LifethingsPart16"
+        component={LifethingsPart16Video}
+        durationInFrames={LT16_DURATION_FRAMES}
+        fps={60}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="QuietPowerPart5"
+        component={QuietPowerPart5Video}
+        durationInFrames={QP5_DURATION_FRAMES}
+        fps={60}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TwentySecLifePart7"
+        component={TwentySecLifePart7Video}
+        durationInFrames={TSL7_DURATION_FRAMES}
+        fps={60}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HiddenPrivacyTrapsPart5"
+        component={HiddenPrivacyTrapsPart5Video}
+        durationInFrames={HPT5_DURATION_FRAMES}
+        fps={60}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HowAiActuallyWorksPart5"
+        component={HowAiActuallyWorksPart5Video}
+        durationInFrames={HAAW5_DURATION_FRAMES}
+        fps={60}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TwentySecTechPart5"
+        component={TwentySecTechPart5Video}
+        durationInFrames={TST5_DURATION_FRAMES}
+        fps={60}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BrandPricingTricksPart5"
+        component={BrandPricingTricksPart5Video}
+        durationInFrames={BPT5_DURATION_FRAMES}
+        fps={60}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SecretBusinessModelsPart5"
+        component={SecretBusinessModelsPart5Video}
+        durationInFrames={SBM5_DURATION_FRAMES}
+        fps={60}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TwentySecBusinessPart5"
+        component={TwentySecBusinessPart5Video}
+        durationInFrames={TSB5_DURATION_FRAMES}
+        fps={60}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MindBlowingScalePart5"
+        component={MindBlowingScalePart5Video}
+        durationInFrames={MBS5_DURATION_FRAMES}
+        fps={60}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="WhatIfPhysicsPart5"
+        component={WhatIfPhysicsPart5Video}
+        durationInFrames={WIP5_DURATION_FRAMES}
+        fps={60}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TwentySecSpacePart5"
+        component={TwentySecSpacePart5Video}
+        durationInFrames={TSS5_DURATION_FRAMES}
         fps={60}
         width={1080}
         height={1920}

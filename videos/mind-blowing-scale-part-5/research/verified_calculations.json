@@ -1,0 +1,63 @@
+{
+  "planet_mean_diameters_km": {
+    "Mercury": 4879.0,
+    "Venus": 12104.0,
+    "Mars": 6779.0,
+    "Jupiter": 139820.0,
+    "Saturn": 116460.0,
+    "Uranus": 50724.0,
+    "Neptune": 49244.0
+  },
+  "planet_mean_diameters_mi": {
+    "Mercury": 3031.7,
+    "Venus": 7521.1,
+    "Mars": 4212.3,
+    "Jupiter": 86880.1,
+    "Saturn": 72364.9,
+    "Uranus": 31518.4,
+    "Neptune": 30598.8
+  },
+  "planet_equatorial_diameters_km": {
+    "Mercury": 4879.0,
+    "Venus": 12104.0,
+    "Mars": 6792.0,
+    "Jupiter": 142984.0,
+    "Saturn": 120536.0,
+    "Uranus": 51118.0,
+    "Neptune": 49528.0
+  },
+  "planet_equatorial_diameters_mi": {
+    "Mercury": 3031.7,
+    "Venus": 7521.1,
+    "Mars": 4220.4,
+    "Jupiter": 88846.1,
+    "Saturn": 74897.6,
+    "Uranus": 31763.3,
+    "Neptune": 30775.3
+  },
+  "sum_mean_km": 380010.0,
+  "sum_mean_mi": 236127.3,
+  "sum_equatorial_km": 387941.0,
+  "sum_equatorial_mi": 241055.4,
+  "earth_moon_avg_km": 384400.0,
+  "earth_moon_avg_mi": 238855.1,
+  "earth_moon_perigee_mi": 225744.2,
+  "earth_moon_apogee_mi": 251966.0,
+  "surface_to_surface_avg_km": 376291.6,
+  "surface_to_surface_avg_mi": 233816.8,
+  "surface_to_surface_apogee_mi": 246927.7,
+  "gap_left_mean_vs_avg_center_km": 4390.0,
+  "gap_left_mean_vs_avg_center_mi": 2727.8,
+  "gap_left_eq_vs_apogee_mi": 10910.7,
+  "gap_left_eq_vs_avg_center_km": -3541.0,
+  "gap_left_eq_vs_avg_center_mi": -2200.3,
+  "fits_mean_in_avg_center": true,
+  "fits_eq_in_avg_center": false,
+  "fits_eq_in_apogee": true,
+  "jupiter_saturn_share_pct": 67.4,
+  "earth_diameters_across_gap": 30.2,
+  "sources": [
+    "NASA NSSDCA Planetary Fact Sheet (mean & equatorial diameters)",
+    "NASA NSSDCA Moon Fact Sheet (perigee, mean, and apogee distances)"
+  ]
+}

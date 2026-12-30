@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "seriesId": "ser_5360d7ff77e2",
+  "seriesSlug": "20-sec-tech",
+  "seriesTitle": "20-Sec Tech",
+  "episodeId": "ep_00c494552bf4",
+  "partNumber": 5,
+  "projectSlug": "20-sec-tech-part-5",
+  "episodeTitle": "Why Deleting a File Doesn't Erase It",
+  "centralTopic": "How file deletion works on drives vs SSD TRIM",
+  "uniqueAngle": "Ripping one line from a book's table of contents while pages stay inside",
+  "hook": "Deleting a file does not erase the file at all.",
+  "mainTakeaway": "Deletion only hides the pointer until new data overwrites or SSD TRIM clears it",
+  "topicsCovered": [],
+  "episodeSummary": "",
+  "projectDir": "videos/20-sec-tech-part-5",
+  "artifacts": {
+    "scriptPath": "videos/20-sec-tech-part-5/script/script.md",
+    "storyboardPath": null,
+    "retentionMapPath": null,
+    "researchRecords": [
+      "videos/20-sec-tech-part-5/research/research_notes.md",
+      "videos/20-sec-tech-part-5/research/verified_calculations.json",
+      "videos/20-sec-tech-part-5/research/verify_calculations.py"
+    ],
+    "calculationsPath": "videos/20-sec-tech-part-5/research/verified_calculations.json",
+    "voiceoverPath": "videos/20-sec-tech-part-5/audio/voiceover_gemini_original.mp3",
+    "voiceId": "en-us-arlo",
+    "voiceModel": "gemini-3.8-flash-tts",
+    "finalVideoPath": "videos/20-sec-tech-part-5/renders/20_sec_tech_part_5_master.mp4",
+    "youtubeMetadataPath": "videos/20-sec-tech-part-5/youtube_metadata.json"
+  },
+  "youtube": {
+    "videoId": "El6sZKHlkr8",
+    "url": "https://youtu.be/El6sZKHlkr8",
+    "publicationStatus": "scheduled",
+    "playlistId": "PLYysugSX-eQ0"
+  },
+  "status": "scheduled",
+  "statusLabel": "Scheduled",
+  "isProduced": true,
+  "isInProgress": false,
+  "qcPassed": true,
+  "lastError": null,
+  "createdAt": "2026-12-29T04:14:08.549Z",
+  "updatedAt": "2026-12-30T02:46:30.082Z",
+  "completedAt": "2026-12-29T04:20:57.417Z"
+}

@@ -1,0 +1,20 @@
+# QC Report — 20-sec-space-part-5
+- **Status:** PASS
+- **Title:** Neptune Just Finished Its First Year in 2011
+- **Episode ID:** `ep_aedea2bfedab`
+- **Channel:** `spacethingsxd` (Space Things)
+- **Resolution / FPS:** `1080x1920` @ `60/1` fps (`h264` + `aac`)
+- **Duration:** `42.603s` (`2556` frames; VO `42.080s` + `0.520s` tail)
+- **Integrated Loudness:** `-13.8 LUFS`
+- **True Peak:** `-1.2 dBFS`
+- **File Size:** `6,891,398` bytes
+- **Script Audit:** PASS (100/100, Grade 1.54 / TTS 3.34)
+- **Localization Audit:** PASS (0 errors, 0 warnings)
+- **Visual Check:** PASS (inspected `videos/20-sec-space-part-5/qc/qc_sheet.png`: zero blank frame at f=0, crisp orbit ring 1846→2011 with kinetic impact particles, razor-sharp Earth vs Neptune speed bar, clean 2175 seal, zero clipping/overlap)
+- **Render Paths:**
+  - `out/20-sec-space-part-5-master.mp4`
+  - `videos/20-sec-space-part-5/renders/20_sec_space_part_5_master.mp4`
+  - `studio/renders/20_sec_space_part_5_master.mp4`
+- **YouTube Video ID:** alVDQUo05fw
+- **Scheduled IST:** Thu, Dec 31, 2026, 8:50 AM IST
+- **Upload Status:** scheduled

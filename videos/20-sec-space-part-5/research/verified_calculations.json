@@ -1,0 +1,21 @@
+{
+  "discovery_date": "1846-09-23",
+  "first_orbit_complete_date": "2011-07-12",
+  "elapsed_days": 60192,
+  "elapsed_julian_years": 164.8,
+  "nasa_sidereal_period_days": 59800.0,
+  "nasa_sidereal_period_years": 163.72,
+  "neptune_distance_au": 30.07,
+  "neptune_distance_billion_mi": 2.79,
+  "neptune_orbital_speed_kms": 5.43,
+  "neptune_orbital_speed_mph": 12147.0,
+  "earth_orbital_speed_mph": 66616.0,
+  "speed_ratio_earth_vs_neptune": 5.5,
+  "orbit_length_ratio_neptune_vs_earth": 30.1,
+  "second_orbit_completion_year": 2175,
+  "human_life_pct_of_one_neptune_year": 47.6,
+  "sources": [
+    "NASA Planetary Fact Sheet \u2014 Neptune (distance, orbital period, orbital velocity)",
+    "NASA Science / Space.com \u2014 Neptune first full orbit completed July 12, 2011 since Sep 23, 1846 discovery"
+  ]
+}
