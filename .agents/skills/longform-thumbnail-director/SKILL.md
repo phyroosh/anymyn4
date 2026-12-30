@@ -5,7 +5,7 @@ description: >-
   (1280x720 PNG/JPG < 2 MB). Applies VidIQ breakout CTR research (human face or
   focal anchor, 3-element rule, 3-5 bold complementary words, high tonal contrast,
   160px mobile squint legibility, bottom-right timestamp safe zone) paired with
-  image-generator cutouts + Remotion ThumbnailStage rendering and audit_thumbnail.py.
+  image-generator cutouts + Remotion ThumbnailStage rendering and visual QC.
 metadata:
   version: "1.0"
   project: "ANYMYN"
@@ -48,7 +48,7 @@ Design every thumbnail around data-backed click psychology rather than guesswork
 
 ---
 
-## 2. Production Workflow (`image-generator` + `ThumbnailStage` + `audit_thumbnail.py`)
+## 2. Production Workflow (`image-generator` + `ThumbnailStage` + Visual QC)
 
 ### Step 1 — Brainstorm 3 One-Idea Hooks & Pick the Winner
 Before generating art, draft 3 distinct concepts in `videos/<slug>/storyboard/thumbnail_brief.md` (or in your working notes) confirming:

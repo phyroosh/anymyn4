@@ -312,9 +312,9 @@ def measure_integrated_lufs(audio_path: str) -> float:
             if "I:" in line and "LUFS" in line:
                 parts = line.split("I:")[1].split("LUFS")[0].strip()
                 return float(parts)
-    except Exception:
-        pass
-    return -13.5
+    except Exception as exc:
+        print(f"[audio_mixer] Warning: failed to measure LUFS for {audio_path}: {exc}")
+    return None
 
 
 def smart_mix_stems(
@@ -402,26 +402,26 @@ def smart_mix_stems(
     voice_to_music_ratio_db = linear_to_db(v_rms / max(m_active_rms, 1e-6))
     voice_to_sfx_ratio_db = linear_to_db(v_rms / max(s_active_rms, 1e-6))
     
-    # 9. Professional EBU R128 Master Loudness Pass
-    unmastered_temp_wav = "/tmp/unmastered_mix_temp.wav"
-    sf.write(unmastered_temp_wav, master_limited, sr)
-    
-    final_mastered_wav = output_wav_path or "/tmp/mastered_mix_temp.wav"
-    os.makedirs(os.path.dirname(os.path.abspath(final_mastered_wav)), exist_ok=True)
-    
-    # Apply EBU R128 loudness normalization filter to hit YouTube Shorts target (-13.5 LUFS)
-    cmd_loudnorm = [
-        "ffmpeg", "-y", "-i", unmastered_temp_wav,
-        "-af", f"loudnorm=I={target_lufs:.1f}:TP={true_peak_dbfs:.1f}:LRA=7",
-        "-ar", str(sr),
-        final_mastered_wav
-    ]
-    subprocess.run(cmd_loudnorm, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
-    if os.path.exists(unmastered_temp_wav):
-        os.remove(unmastered_temp_wav)
-        
-    # Read back the mastered array
-    final_master, _ = sf.read(final_mastered_wav)
+    # 9. Professional EBU R128 Master Loudness Pass (isolated temp dir — no parallel race conditions!)
+    import tempfile
+    with tempfile.TemporaryDirectory(prefix="anymyn_mix_") as tmp_dir:
+        unmastered_temp_wav = os.path.join(tmp_dir, "unmastered_mix.wav")
+        sf.write(unmastered_temp_wav, master_limited, sr)
+
+        final_mastered_wav = output_wav_path or os.path.join(tmp_dir, "mastered_mix.wav")
+        os.makedirs(os.path.dirname(os.path.abspath(final_mastered_wav)), exist_ok=True)
+
+        # Apply EBU R128 loudness normalization filter to hit YouTube Shorts target (-13.5 LUFS)
+        cmd_loudnorm = [
+            "ffmpeg", "-y", "-i", unmastered_temp_wav,
+            "-af", f"loudnorm=I={target_lufs:.1f}:TP={true_peak_dbfs:.1f}:LRA=7",
+            "-ar", str(sr),
+            final_mastered_wav
+        ]
+        subprocess.run(cmd_loudnorm, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
+
+        # Read back the mastered array
+        final_master, _ = sf.read(final_mastered_wav)
     final_peak = float(np.max(np.abs(final_master)))
     final_peak_dbfs = linear_to_db(final_peak)
     measured_lufs = measure_integrated_lufs(final_mastered_wav)

@@ -129,7 +129,10 @@ export const SceneTransitionOverlay: React.FC<TransitionProps> = ({
       const rotZ = interpolate(progress, [0, 1], [0, -25]);
       const rotX = interpolate(progress, [0, 1], [0, 18]);
       const translateY = interpolate(progress, [0, 1], [0, 400]);
-      const opacity = interpolate(progress, [0, 0.85, 1], [0.95, 0.65, 0.25]);
+      const opacity = interpolate(progress, [0, 0.18, 0.85, 1], [0, 0.85, 0.55, 0], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
       return (
         <AbsoluteFill
           style={{

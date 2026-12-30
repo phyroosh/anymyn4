@@ -334,8 +334,6 @@ function auditText(text, options = {}) {
   const warnings = [];
   const matches = [];
 
-  const isComparison = options.allowComparison !== false && isLegitimateComparison(text);
-
   FORBIDDEN_TOKENS.forEach(rule => {
     let match;
     const regex = new RegExp(rule.pattern);
@@ -344,6 +342,8 @@ function auditText(text, options = {}) {
       const snippetStart = Math.max(0, matchIndex - 30);
       const snippetEnd = Math.min(text.length, matchIndex + match[0].length + 30);
       const snippet = text.slice(snippetStart, snippetEnd).replace(/\n/g, ' ');
+      // Only downgrade to warning when comparison context appears right near THIS match
+      const isComparison = options.allowComparison !== false && isLegitimateComparison(snippet);
 
       if (isComparison) {
         warnings.push({
@@ -464,8 +464,13 @@ function auditProject(slug) {
   report.sections.storyboard = checkFile('storyboard/storyboard.md', 'Storyboard');
   report.sections.retentionMap = checkFile('retention_map.md', 'Retention Map');
 
-  // 5. Visual Remotion Code Layer
-  const srcDir = path.join(projectDir, 'src');
+  // 5. Visual Remotion Code Layer (supports both legacy videos/<slug>/src and src/<camelSlug>)
+  const slugCamel = path.basename(projectDir).replace(/-([a-z0-9])/g, (_, c) => c.toUpperCase());
+  const srcCandidates = [
+    path.join(projectDir, 'src'),
+    path.join(path.resolve(projectDir, '../..'), 'src', slugCamel)
+  ];
+  const srcDir = srcCandidates.find(p => fs.existsSync(p)) || srcCandidates[0];
   const remotionErrors = [];
   const remotionWarnings = [];
   if (fs.existsSync(srcDir)) {

@@ -133,8 +133,23 @@ async function getChannelAnalytics({ range = '28d', port = 4242, channelKey = nu
 
   } catch (err) {
     console.error('[YouTube Analytics Error]:', err.message);
-    // If permission or 403 error
-    if (err.message.includes('insufficient') || err.message.includes('PERMISSION_DENIED') || err.code === 403) {
+    const reason = (err?.errors?.[0]?.reason || err?.response?.data?.error?.errors?.[0]?.reason || '').toLowerCase();
+    const msgLower = String(err.message || '').toLowerCase();
+    if (reason === 'accessnotconfigured' || msgLower.includes('has not been used in project') || msgLower.includes('disabled')) {
+      return {
+        available: false,
+        requiresApiEnable: true,
+        message: 'YouTube Analytics API is disabled in Google Cloud Console for this project. Enable youtubeanalytics.googleapis.com and retry.'
+      };
+    }
+    if (reason === 'quotaexceeded' || reason === 'ratelimitexceeded' || msgLower.includes('quota')) {
+      return {
+        available: false,
+        quotaExceeded: true,
+        message: 'YouTube Analytics API quota or rate limit reached. Retry later.'
+      };
+    }
+    if (msgLower.includes('insufficient') || msgLower.includes('permission_denied') || reason === 'insufficientpermissions' || err.code === 403) {
       return {
         available: false,
         requiresPermissionUpgrade: true,

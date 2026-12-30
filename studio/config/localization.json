@@ -36,7 +36,7 @@
       "voiceId": "en-us-arlo",
       "voiceName": "Arlo — Confident and clear, Deep pitch",
       "style": "Speak in a grounded, relaxed, and conversational tone—like a smart friend explaining a topic on a podcast. Keep a brisk, tight, continuous flow with minimal pauses between sentences. Do not linger on periods or commas—keep the momentum moving forward for a short-form video.",
-      "temperature": 2.0,
+      "temperature": 1.0,
       "languageCode": "en-US"
     },
     "eli10_storyteller": {
@@ -115,9 +115,9 @@
         "enabled": true,
         "provider": "gemini-tts",
         "modelId": "gemini-3.8-flash-tts",
-        "voiceId": "en-us-mako",
-        "voiceName": "Mako — Energetic and colorful, Low pitch",
-        "style": "Intense dramatic",
+        "voiceId": "en-us-koda",
+        "voiceName": "Koda — Direct and helpful, Medium-low pitch",
+        "style": "Speak in a warm, grounded, and conversational style—like a sharp creator talking directly to the viewer. Keep a brisk, tight, continuous pace with almost zero pause between sentences.",
         "languageCode": "en-US"
       },
       "youtubeMetadata": {

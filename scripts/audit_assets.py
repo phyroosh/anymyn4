@@ -23,13 +23,16 @@ def extract_manifest_json(ts_path: Path) -> dict:
     return json.loads(match.group(1))
 
 
-def audit_manifest(manifest_path: Path, repo_root: Path) -> bool:
+def audit_manifest(manifest_path: Path, repo_root: Path, allow_empty: bool = False) -> bool:
     """Verify every referenced asset in SCENE_ASSETS exists, loads, and has valid alpha if cutout."""
     data = extract_manifest_json(manifest_path)
     public_dir = repo_root / "public"
     if not data:
-        print(f"[INFO] {manifest_path} contains 0 real-asset bundles (100% SVG fallback).")
-        return True
+        if allow_empty:
+            print(f"[INFO] {manifest_path} contains 0 real-asset bundles (--allow-empty).")
+            return True
+        print(f"[FAIL] {manifest_path} contains 0 real-asset bundles (empty manifest).")
+        return False
 
     all_ok = True
     print("=" * 78)
@@ -103,12 +106,14 @@ def audit_manifest(manifest_path: Path, repo_root: Path) -> bool:
 
 
 def main() -> int:
-    if len(sys.argv) < 2:
-        print("Usage: python3 scripts/audit_assets.py <path/to/assetManifest.ts>")
+    args = [a for a in sys.argv[1:] if a != "--allow-empty"]
+    allow_empty = "--allow-empty" in sys.argv[1:]
+    if not args:
+        print("Usage: python3 scripts/audit_assets.py <path/to/assetManifest.ts> [--allow-empty]")
         return 2
-    manifest_path = Path(sys.argv[1]).resolve()
+    manifest_path = Path(args[0]).resolve()
     repo_root = Path(__file__).resolve().parent.parent
-    ok = audit_manifest(manifest_path, repo_root)
+    ok = audit_manifest(manifest_path, repo_root, allow_empty=allow_empty)
     return 0 if ok else 1
 
 

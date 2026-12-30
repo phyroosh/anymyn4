@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import sys
 import requests
 
 from ..schema import AssetCandidate, LayerBrief
@@ -39,9 +40,14 @@ class OpenverseSource(AssetSource):
                 timeout=12,
             )
             if resp.status_code != 200:
+                print(
+                    f"[openverse] HTTP {resp.status_code} for query={query!r}: {resp.text[:200]}",
+                    file=sys.stderr,
+                )
                 return []
             data = resp.json()
-        except Exception:
+        except Exception as exc:
+            print(f"[openverse] request failed for query={query!r}: {exc}", file=sys.stderr)
             return []
 
         candidates: list[AssetCandidate] = []

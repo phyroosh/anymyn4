@@ -174,9 +174,11 @@ export function resolveSpanTriggerFrame(
 ): number {
   const enterAt =
     span.sceneFrameOffset !== undefined
-      ? span.sceneFrameOffset
+      ? beatStartFrame + span.sceneFrameOffset
       : beatStartFrame + fallbackLineDelay;
-  return span.kineticConfig?.triggerFrameOffset ?? enterAt;
+  return span.kineticConfig?.triggerFrameOffset !== undefined
+    ? beatStartFrame + span.kineticConfig.triggerFrameOffset
+    : enterAt;
 }
 
 /**

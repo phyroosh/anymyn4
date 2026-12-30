@@ -92,7 +92,7 @@ export const KineticWord: React.FC<KineticWordProps> = ({
 
   const enterAt =
     span.sceneFrameOffset !== undefined
-      ? span.sceneFrameOffset
+      ? beatStartFrame + span.sceneFrameOffset
       : beatStartFrame + fallbackLineDelay;
   const isInitialZeroBlankAnchor = isAnchorWord && beatStartFrame === 0;
   const wordSeed = `${seedPrefix}-w${index}-${span.text}`;
@@ -105,24 +105,20 @@ export const KineticWord: React.FC<KineticWordProps> = ({
 
   if (isInitialZeroBlankAnchor && enterAt > 0) {
     if (frame < enterAt) {
-      const preP = interpolate(frame, [0, enterAt], [0, 1], {
-        extrapolateLeft: "clamp",
-        extrapolateRight: "clamp",
-      });
-      baseOpacity = interpolate(preP, [0, 1], [0.82, 0.9]);
-      baseScale = interpolate(preP, [0, 1], [0.96, 0.99]);
-      baseBlur = interpolate(preP, [0, 1], [1.5, 0.8]);
-      baseTranslateY = interpolate(preP, [0, 1], [5, 2]);
+      baseOpacity = 1;
+      baseScale = 1;
+      baseBlur = 0;
+      baseTranslateY = 0;
     } else {
       const snapP = interpolate(frame, [enterAt, enterAt + 8], [0, 1], {
         extrapolateLeft: "clamp",
         extrapolateRight: "clamp",
         easing: EASE_OUT_EXPO,
       });
-      baseOpacity = interpolate(snapP, [0, 1], [0.9, 1]);
-      baseScale = interpolate(snapP, [0, 1], [0.99, 1]);
-      baseBlur = interpolate(snapP, [0, 1], [0.8, 0]);
-      baseTranslateY = interpolate(snapP, [0, 1], [2, 0]);
+      baseOpacity = 1;
+      baseScale = interpolate(snapP, [0, 0.5, 1], [1, 1.015, 1]);
+      baseBlur = 0;
+      baseTranslateY = 0;
     }
   } else {
     const p = interpolate(frame, [enterAt, enterAt + 8], [0, 1], {
@@ -137,19 +133,28 @@ export const KineticWord: React.FC<KineticWordProps> = ({
     baseTranslateY = interpolate(p, [0, 1], [12, 0]);
   }
 
-  // Highlight / Underline / Strikethrough progress
-  const highlightAt = span.highlightFrameOffset ?? enterAt;
+  // Highlight / Underline / Strikethrough progress (normalized by beatStartFrame inside subBeats)
+  const highlightAt =
+    span.highlightFrameOffset !== undefined
+      ? beatStartFrame + span.highlightFrameOffset
+      : enterAt;
   const highlightProgress =
     !insideSharedBox && span.highlightBoxColor
       ? EASE_OUT_QUART((frame - highlightAt) / 10)
       : 0;
 
-  const underlineAt = span.underlineFrameOffset ?? enterAt;
+  const underlineAt =
+    span.underlineFrameOffset !== undefined
+      ? beatStartFrame + span.underlineFrameOffset
+      : enterAt;
   const underlineProgress = span.underlineColor
     ? EASE_OUT_QUART((frame - underlineAt) / 10)
     : 0;
 
-  const strikeAt = span.strikethroughFrameOffset ?? enterAt + 12;
+  const strikeAt =
+    span.strikethroughFrameOffset !== undefined
+      ? beatStartFrame + span.strikethroughFrameOffset
+      : enterAt + 12;
   const strikeProgress = span.strikethroughColor
     ? EASE_OUT_QUART((frame - strikeAt) / 10)
     : 0;
@@ -190,9 +195,12 @@ export const KineticWord: React.FC<KineticWordProps> = ({
   let trembleAmp = 0;
 
   if (behavior === "slam") {
-    const rawTrigger = cfg.triggerFrameOffset ?? enterAt;
-    const impactFrame = rawTrigger >= 5 ? rawTrigger : rawTrigger + 5;
-    const dropStart = impactFrame - 5;
+    const rawTrigger =
+      cfg.triggerFrameOffset !== undefined
+        ? beatStartFrame + cfg.triggerFrameOffset
+        : enterAt;
+    const impactFrame = Math.max(0, rawTrigger);
+    const dropStart = Math.max(0, impactFrame - 5);
 
     if (frame < dropStart) {
       actorOpacity = isInitialZeroBlankAnchor ? 0.82 : 0;

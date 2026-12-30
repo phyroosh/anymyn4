@@ -40,7 +40,7 @@ export const SafeZoneContainer: React.FC<SafeZoneContainerProps> = ({
   brandTheme,
   width = 1080,
   height = 1920,
-  safeMarginX = 90,
+  safeMarginX = 110,
   safeMarginTop = 280,
   safeBoxWidth,
   safeBoxHeight = 1000,

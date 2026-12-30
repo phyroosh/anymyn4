@@ -21,9 +21,8 @@ function parseIsoDuration(duration) {
   return hours * 3600 + minutes * 60 + seconds;
 }
 
-// In-memory sync lock to avoid parallel duplicate calls
-let isSyncing = false;
-let currentSyncPromise = null;
+// Per-channel sync lock map so syncing Channel B never drops behind Channel A
+const activeSyncByChannel = new Map();
 
 /**
  * Synchronizes all videos from the authenticated YouTube channel into local SQLite database.
@@ -32,9 +31,9 @@ let currentSyncPromise = null;
  * @param {number} options.port - Control center port
  */
 async function syncChannelVideos({ force = false, port = 4242, channelKey = null } = {}) {
-  // If sync already running, return active promise
-  if (isSyncing && currentSyncPromise) {
-    return currentSyncPromise;
+  const lockKey = channelKey || '__default__';
+  if (activeSyncByChannel.has(lockKey)) {
+    return activeSyncByChannel.get(lockKey);
   }
 
   // Throttle check: avoid burning API quota if synced recently (within 3 minutes)
@@ -52,8 +51,7 @@ async function syncChannelVideos({ force = false, port = 4242, channelKey = null
     }
   }
 
-  isSyncing = true;
-  currentSyncPromise = (async () => {
+  const syncPromise = (async () => {
     const authRec = YouTubeAuth.get(channelKey);
     const resolvedChannelKey = channelKey || authRec?.channel_key || null;
     const oauth2Client = getOAuthClient(port, resolvedChannelKey);
@@ -143,14 +141,9 @@ async function syncChannelVideos({ force = false, port = 4242, channelKey = null
       const allSyncedVideos = [];
       const batchSize = 50;
 
-      // Build local project lookup maps for linking
-      const allProjects = ProjectMeta.getAll();
+      // Build local project lookup map for linking from upload ledger
       const allUploads = UploadLedger.getAll();
-
       const videoIdToSlugMap = new Map();
-      for (const p of allProjects) {
-        if (p.youtube_video_id) videoIdToSlugMap.set(p.youtube_video_id, p.slug);
-      }
       for (const u of allUploads) {
         if (u.youtube_video_id && u.project_slug) videoIdToSlugMap.set(u.youtube_video_id, u.project_slug);
       }
@@ -308,12 +301,12 @@ async function syncChannelVideos({ force = false, port = 4242, channelKey = null
 
       throw syncErr;
     } finally {
-      isSyncing = false;
-      currentSyncPromise = null;
+      activeSyncByChannel.delete(lockKey);
     }
   })();
 
-  return currentSyncPromise;
+  activeSyncByChannel.set(lockKey, syncPromise);
+  return syncPromise;
 }
 
 module.exports = {

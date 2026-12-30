@@ -6,7 +6,7 @@ const { YouTubeAuth, YouTubeOAuthApps, ChannelsDAO, UploadLedger, ActivityLog, P
 const { SCOPES, getRedirectUri, decodeOAuthState, getOAuthClient, getAuthUrl } = require('./youtube_client');
 const { syncEpisodeWithYouTubeState, getEpisodeByProjectSlug } = require('./series_manager');
 const { getLocalizationConfig } = require('./localization_manager');
-const { getNextFreeSlotForChannel, recordScheduledPublish } = require('./schedule_state');
+const { getNextFreeSlotForChannel, recordScheduledPublish, isBannedIndiaSlotUtc } = require('./schedule_state');
 
 let activeUploads = new Map(); // uploadId -> { progress, bytesUploaded, totalBytes, status, error }
 const pendingOAuthSelections = new Map(); // pendingId -> { tokens, resolvedAppId, stateObj, channels, expiresAt }
@@ -40,20 +40,38 @@ const NICHE_CHANNEL_DEFAULTS = {
     disclaimerText: 'This video is for educational and informational purposes only and is not medical advice. Always consult a qualified healthcare professional.',
     defaultSourcesLabel: 'NIH, CDC, WHO & Peer-Reviewed Medical Literature'
   },
-  tech: {
-    accentColor: '#102A6B',
+  business: {
+    accentColor: '#881337',
+    voicePresetId: 'koda_finance',
+    defaultCategoryId: '27',
+    defaultHashtags: ['#BusinessModels', '#BrandSecrets', '#Economics'],
+    defaultTags: ['business models', 'how companies make money', 'brand secrets', 'pricing tricks'],
+    disclaimerText: 'This video is produced for educational and informational purposes only.',
+    defaultSourcesLabel: 'Public Company Filings (10-K), Earnings Reports & Industry Research'
+  },
+  science: {
+    accentColor: '#5B21B6',
     voicePresetId: 'arlo_self_improvement',
     defaultCategoryId: '28',
-    defaultHashtags: ['#Science', '#Technology', '#Explained'],
-    defaultTags: ['science', 'technology', 'explained'],
+    defaultHashtags: ['#SpaceScale', '#Physics', '#Science'],
+    defaultTags: ['space scale', 'size comparison', 'physics explained', 'science'],
+    disclaimerText: 'This video is produced for educational and informational purposes only.',
+    defaultSourcesLabel: 'NASA, ESA, NIST & Peer-Reviewed Physics Literature'
+  },
+  tech: {
+    accentColor: '#3730A3',
+    voicePresetId: 'arlo_self_improvement',
+    defaultCategoryId: '28',
+    defaultHashtags: ['#TechExplained', '#DigitalPrivacy', '#AI'],
+    defaultTags: ['tech explained', 'digital privacy', 'ai tools', 'cybersecurity'],
     disclaimerText: 'This video is produced for educational and informational purposes only.',
     defaultSourcesLabel: 'Published Technical Documentation & Scientific Literature'
   },
   general: {
     accentColor: '#4A3B32',
-    voicePresetId: 'arlo_self_improvement',
+    voicePresetId: 'koda_finance',
     defaultCategoryId: '27',
-    defaultHashtags: ['#Education', '#Explained', '#Shorts'],
+    defaultHashtags: ['#Education', '#Explained'],
     defaultTags: ['education', 'explained'],
     disclaimerText: 'This video is produced for educational and informational purposes only.',
     defaultSourcesLabel: 'Verified Primary Research & Published Literature'
@@ -79,7 +97,7 @@ function buildChannelRecordFromDefaults({
   const locCfg = getLocalizationConfig();
   const presets = locCfg.voicePresets || {};
   const presetKey = voicePresetId || tpl.voicePresetId;
-  const preset = presets[presetKey] || presets.arlo_self_improvement || presets.mako_finance || null;
+  const preset = presets[presetKey] || presets.koda_finance || presets.arlo_self_improvement || null;
 
   return {
     id,
@@ -370,12 +388,14 @@ async function uploadVideo({
   title,
   description,
   tags = '',
-  categoryId = '27',
+  categoryId = null,
   defaultLanguage = 'en',
+  defaultAudioLanguage = 'en-US',
   privacyStatus = 'private',
   scheduledPublishTime = null,
   timezone = DEFAULT_SCHEDULE_TIMEZONE,
   isSyntheticMedia = false,
+  allowDuplicate = false,
   isMock = false,
   port = 4242
 }) {
@@ -385,8 +405,27 @@ async function uploadVideo({
     throw new Error(`Video file not found at ${videoFilePath}`);
   }
 
+  // Duplicate / in-flight upload guard (prevents 4x parallel retries!)
+  if (!allowDuplicate) {
+    const activeForSlug = [...activeUploads.values()].find(
+      u => u.projectSlug === projectSlug && u.status === 'uploading'
+    );
+    if (activeForSlug) {
+      throw new Error(`Upload already in progress for "${projectSlug}" (uploadId: ${activeForSlug.uploadId}).`);
+    }
+    const existingUploads = UploadLedger.getByProject(projectSlug) || [];
+    const blocking = existingUploads.find(
+      u => u.status === 'success' || u.status === 'scheduled' || u.youtube_video_id
+    );
+    if (blocking) {
+      throw new Error(`Project "${projectSlug}" is already uploaded/scheduled (${blocking.youtube_video_id || blocking.status}). Pass allowDuplicate=true to override.`);
+    }
+  }
+
   const projMeta = ProjectMeta.get(projectSlug);
   const resolvedChannelKey = channelKey || projMeta?.channel_key || ChannelsDAO.getDefault()?.id || 'anymyn-finance';
+  const channelRow = ChannelsDAO.get(resolvedChannelKey);
+  const resolvedCategoryId = String(categoryId || channelRow?.default_category_id || '27');
 
   // Real YouTube Data API v3 Resumable Upload — verify OAuth client for this channel before writing ledger
   const oauth2Client = getOAuthClient(port, resolvedChannelKey);
@@ -411,6 +450,9 @@ async function uploadVideo({
       const pubDate = new Date(scheduledPublishTime);
       if (isNaN(pubDate.getTime()) || pubDate.getTime() <= Date.now()) {
         throw new Error('Scheduled publication time must be in the future.');
+      }
+      if (isBannedIndiaSlotUtc(pubDate)) {
+        throw new Error(`Blocked banned India-feed publish window (${pubDate.toISOString()}). Use US/UK prime slots: 15:00, 18:00, or 20:00 America/New_York.`);
       }
       isoPublishAt = pubDate.toISOString();
     }
@@ -457,23 +499,34 @@ async function uploadVideo({
 
   const youtube = google.youtube({ version: 'v3', auth: oauth2Client });
 
-  // Prepare tags array
-  const tagsArray = typeof tags === 'string'
+  // Prepare clean tags array (strip <> and cap total length at 480 chars)
+  const rawTags = typeof tags === 'string'
     ? tags.split(',').map(t => t.trim()).filter(Boolean)
-    : tags;
+    : (Array.isArray(tags) ? tags : []);
+  const tagsArray = [];
+  let tagsCharTotal = 0;
+  for (const t of rawTags) {
+    const clean = String(t).replace(/[<>]/g, '').trim();
+    if (!clean) continue;
+    const nextTotal = tagsCharTotal + clean.length + (tagsArray.length ? 2 : 0);
+    if (nextTotal > 480) break;
+    tagsArray.push(clean);
+    tagsCharTotal = nextTotal;
+  }
 
   const resource = {
     snippet: {
-      title: title.slice(0, 100), // YouTube title max 100 chars
-      description: description || '',
+      title: String(title || '').replace(/[<>]/g, '').slice(0, 100), // YouTube title max 100 chars
+      description: String(description || '').slice(0, 5000),
       tags: tagsArray,
-      categoryId: categoryId || '27',
+      categoryId: resolvedCategoryId,
       defaultLanguage: defaultLanguage || 'en',
-      defaultAudioLanguage: 'en-US'
+      defaultAudioLanguage: defaultAudioLanguage || 'en-US'
     },
     status: {
       privacyStatus: apiPrivacyStatus, // NON-NEGOTIABLE SAFETY: default private
-      selfDeclaredMadeForKids: false
+      selfDeclaredMadeForKids: false,
+      containsSyntheticMedia: Boolean(isSyntheticMedia)
     }
   };
 
@@ -506,7 +559,7 @@ async function uploadVideo({
               status: 'uploading',
               privacyStatus: ledgerPrivacyStatus,
               scheduledPublishTime: isoPublishAt,
-              schedulingTimezone: timezone || 'America/New_York',
+              schedulingTimezone: effectiveTimezone,
               bytesUploaded,
               totalBytes,
               progress,
@@ -586,12 +639,43 @@ async function uploadVideo({
 
       ProjectMeta.save(projectSlug, {
         channel_key: resolvedChannelKey,
+        youtube_title: resource.snippet.title,
+        youtube_description: resource.snippet.description,
+        tags: tagsArray.join(', '),
+        category_id: resolvedCategoryId,
+        default_language: resource.snippet.defaultLanguage,
         privacy_status: finalPrivacy,
         scheduled_publish_time: apiReturnedPublishAt || null,
         scheduling_timezone: effectiveTimezone,
         youtube_status: apiReturnedPublishAt ? 'scheduled' : (apiReturnedPrivacy === 'public' ? 'published' : apiReturnedPrivacy),
-        youtube_published_at: apiReturnedPrivacy === 'public' ? new Date().toISOString() : null
+        youtube_published_at: apiReturnedPublishAt ? null : (apiReturnedPrivacy === 'public' ? new Date().toISOString() : null)
       });
+
+      // Auto-upload captions.srt if present in project audio/ folder
+      try {
+        const rootDir = process.env.ANYMYN_ROOT_DIR ? path.resolve(process.env.ANYMYN_ROOT_DIR) : path.resolve(__dirname, '../..');
+        const srtCandidates = [
+          path.join(rootDir, 'videos', projectSlug, 'audio', 'captions.srt'),
+          path.join(rootDir, 'videos', projectSlug, 'captions.srt')
+        ];
+        const srtPath = srtCandidates.find(p => fs.existsSync(p));
+        if (srtPath) {
+          await youtube.captions.insert({
+            part: ['snippet'],
+            requestBody: {
+              snippet: {
+                videoId,
+                language: resource.snippet.defaultAudioLanguage || 'en-US',
+                name: 'English'
+              }
+            },
+            media: { mimeType: 'application/x-subrip', body: fs.createReadStream(srtPath) }
+          });
+          console.log(`[YouTube Upload] Uploaded captions from ${srtPath}`);
+        }
+      } catch (capErr) {
+        console.warn('[YouTube Upload] Caption upload warning:', capErr.message);
+      }
 
       // Sync linked series episode & verified YouTube playlist (if explicitly linked)
       try {
@@ -623,7 +707,7 @@ async function uploadVideo({
       ActivityLog.add(
         'YOUTUBE_UPLOAD',
         projectSlug,
-        apiReturnedPublishAt ? `Video Scheduled for YouTube Release (${timezone})` : `Video Uploaded to YouTube (${apiReturnedPrivacy.toUpperCase()})`,
+        apiReturnedPublishAt ? `Video Scheduled for YouTube Release (${effectiveTimezone})` : `Video Uploaded to YouTube (${apiReturnedPrivacy.toUpperCase()})`,
         apiReturnedPublishAt ? `Scheduled for: ${apiReturnedPublishAt} (${videoUrl})` : `Video URL: ${videoUrl}`
       );
 
@@ -707,6 +791,9 @@ async function scheduleExistingVideo({ projectSlug, videoId, scheduledPublishTim
     const pubDate = new Date(scheduledPublishTime);
     if (isNaN(pubDate.getTime()) || pubDate.getTime() <= Date.now()) {
       throw new Error('Publication time must be in the future.');
+    }
+    if (isBannedIndiaSlotUtc(pubDate)) {
+      throw new Error(`Blocked banned India-feed publish window (${pubDate.toISOString()}). Use US/UK prime slots: 15:00, 18:00, or 20:00 America/New_York.`);
     }
     isoPublishAt = pubDate.toISOString();
   }

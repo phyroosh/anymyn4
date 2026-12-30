@@ -13,14 +13,7 @@ if (!fs.existsSync(DATA_DIR)) {
 const db = new DatabaseSync(DB_PATH);
 db.exec('PRAGMA foreign_keys = ON;');
 
-const DEFAULT_SCHEDULE_TIMEZONE = (() => {
-  try {
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'Asia/Kolkata';
-    return tz === 'Asia/Calcutta' ? 'Asia/Kolkata' : tz;
-  } catch (_) {
-    return 'Asia/Kolkata';
-  }
-})();
+const DEFAULT_SCHEDULE_TIMEZONE = 'America/New_York';
 
 // Initialize schema
 db.exec(`
@@ -670,7 +663,7 @@ const ProjectMeta = {
       merged.youtube_title || '',
       merged.youtube_description || '',
       merged.tags || '',
-      merged.category_id || '27', // 27 = Education in YouTube categories
+      merged.category_id || (merged.channel_key ? (ChannelsDAO.get(merged.channel_key)?.default_category_id || '27') : '27'), // respect channel default (28 for tech/science, 27 for education)
       merged.default_language || 'en',
       merged.privacy_status || 'private', // NON-NEGOTIABLE SAFETY: default private
       merged.scheduled_publish_time || null,
@@ -949,6 +942,19 @@ const UploadLedger = {
       id
     );
     return this.get(id);
+  },
+  reapStaleUploading(maxAgeMinutes = 15) {
+    const cutoffIso = new Date(Date.now() - Math.max(1, Number(maxAgeMinutes) || 15) * 60 * 1000).toISOString();
+    const now = new Date().toISOString();
+    const stmt = db.prepare(`
+      UPDATE upload_ledger
+      SET status = 'interrupted',
+          error_message = COALESCE(error_message, 'Marked interrupted on startup (stale uploading state).'),
+          updated_at = ?
+      WHERE status = 'uploading' AND COALESCE(updated_at, created_at) < ?
+    `);
+    const info = stmt.run(now, cutoffIso);
+    return Number(info?.changes || 0);
   }
 };
 
@@ -1241,8 +1247,13 @@ const YouTubeSyncState = {
   set(data, channelKeyOrId = null) {
     const now = new Date().toISOString();
     const targetChannelKey = data.channel_key || (channelKeyOrId && !String(channelKeyOrId).startsWith('UC') ? channelKeyOrId : null);
-    const targetId = data.channel_id || (channelKeyOrId && String(channelKeyOrId).startsWith('UC') ? channelKeyOrId : null) || 'channel_sync';
-    const existing = this.get(targetId) || this.get(targetChannelKey) || {};
+    const chForTarget = targetChannelKey ? ChannelsDAO.get(targetChannelKey) : null;
+    const targetId = data.channel_id
+      || (channelKeyOrId && String(channelKeyOrId).startsWith('UC') ? channelKeyOrId : null)
+      || chForTarget?.youtube_channel_id
+      || targetChannelKey
+      || 'channel_sync';
+    const existing = this.get(targetId) || (targetChannelKey ? this.get(targetChannelKey) : null) || {};
     const merged = { ...existing, ...data, updated_at: now };
 
     const stmt = db.prepare(`

@@ -182,7 +182,7 @@ Treat peak words as **physical actors** rather than uniform captions, locked tig
 
 - **Master Target:** **`-13.5 LUFS`** (±0.5 LUFS), True Peak **`<= -0.5 dBFS`**, `level_vocal_dynamics`, `soft_knee_limiter`.
 - **BGM:** Single harmonic center, vocal pocket EQ (`-4.5 dB` @ `2.2 kHz`), `-14 dB` sidechain ducking under speech (`-32 dBFS` ducked / `-18 dBFS` pauses).
-- **SFX (`public/audio/sfx/`):** Prefer the curated studio WAVs via `scripts/sfx_library.py` (`place_sfx`, `place_transition_sfx`) / `src/audio/sfxCatalog.ts` (`thock`/`pop`/`blip`/`odometer`/`riser_ticks`/`error_buzz` at `<= -18 dBFS` during speech; `whoosh`/`whip`/`paper_glide`/`shimmer_swipe`/`sub_hit`/`chord_swell` inside `[▮]` pauses at `<= -9 dBFS`), plus reverb tail on final word.
+- **SFX (`public/audio/sfx/`):** Prefer the curated studio WAVs via `scripts/sfx_library.py` (`place_sfx`, `place_transition_sfx`) (`thock`/`pop`/`blip`/`odometer`/`riser_ticks`/`error_buzz` at `<= -18 dBFS` during speech; `whoosh`/`whip`/`paper_glide`/`shimmer_swipe`/`sub_hit`/`chord_swell` inside `[▮]` pauses at `<= -9 dBFS`), plus reverb tail on final word.
 
 ---
 
@@ -221,7 +221,7 @@ Generate all 5 sections cleanly in order:
 
 # 16:9 LONG-FORM OVERRIDE — REMOTION VISUAL CHOREOGRAPHER + HYBRID TYPOGRAPHY MODE
 
-When executing a **Long-Form 16:9 (`1920×1080` @ 60 FPS)** blueprint, follow **`.agents/skills/remotion-visual-choreographer/SKILL.md`** paired with ANYMYN's editorial typography and studio surfaces (`src/kit/longform/choreographer/` + `src/kit/longform/hybrid/`):
+When executing a **Long-Form 16:9 (`1920×1080` @ 60 FPS)** blueprint, pair ANYMYN's editorial typography and studio surfaces (`src/kit/longform/choreographer/` + `src/kit/longform/hybrid/`):
 
 - **Choreographed Continuity (2–3.5s Beats, `120–210f @ 60fps`):** Break sentences into connected visual moments with smooth `24–36f` `Easing.out(Easing.cubic)` cross-morphs—never abrupt hard cuts.
 - **Critically Damped Smooth Physics (`damping >= 22`) + 3-Layer Focus:** Layer (1) `void`/`studio`/`emerald` soft radial environment + 1px grid, (2) 1 hero cutout (`GlideCutout`, `0 28px 45px rgba(0,0,0,0.45)`), (3) 1 cohesive procedural visual (`TranslucentGlassCase`, `SmoothProgressGauge`, `SmoothGlassJar`, `SmoothPizzaWheel`, `SmoothYearRoll`) + 1 crisp `HybridEditorialStack` 4-Typeface headline.

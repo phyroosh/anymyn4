@@ -33,9 +33,9 @@ from typing import Any
 
 DEFAULT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_MODEL = "gemini-3.8-flash-tts"
-DEFAULT_VOICE = "en-us-mako"
-DEFAULT_VOICE_NAME = "Mako"
-DEFAULT_STYLE = "Intense dramatic"
+DEFAULT_VOICE = "en-us-koda"
+DEFAULT_VOICE_NAME = "Koda — Direct and helpful, Medium-low pitch"
+DEFAULT_STYLE = "Speak in a warm, grounded, and conversational style—like a sharp creator talking directly to the viewer. Keep a brisk, tight, continuous pace with minimal pauses."
 DEFAULT_LANGUAGE = "en-US"
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 
@@ -160,7 +160,8 @@ def load_tts_defaults(
                 defaults["languageCode"] = str(g_cfg["languageCode"])
             if g_cfg.get("temperature") is not None:
                 defaults["temperature"] = float(g_cfg["temperature"])
-        except Exception:
+        except Exception as exc:
+            print(f"[generate_gemini_tts] Warning: failed to read localization.json ({exc})", file=sys.stderr)
             cfg = {}
 
     # Check channel settings in SQLite when --channel or --slug is known
@@ -433,6 +434,38 @@ def split_narration_chunks(text: str, max_chars: int = 1800) -> list[str]:
     return chunks or [clean]
 
 
+def write_audio_bytes_as_wav(audio_bytes: bytes, mime_type: str, out_wav: Path) -> None:
+    """Persist Gemini TTS audio payload safely as a real RIFF PCM WAV file."""
+    out_wav.parent.mkdir(parents=True, exist_ok=True)
+    mt = (mime_type or "").lower()
+    if audio_bytes[:4] == b"RIFF" and audio_bytes[8:12] == b"WAVE":
+        out_wav.write_bytes(audio_bytes)
+        return
+    if "l16" in mt or "pcm" in mt:
+        rate_match = re.search(r"rate=(\d+)", mt)
+        sample_rate = int(rate_match.group(1)) if rate_match else 24000
+        with wave.open(str(out_wav), "wb") as wf:
+            wf.setnchannels(1)
+            wf.setsampwidth(2)
+            wf.setframerate(sample_rate)
+            wf.writeframes(audio_bytes)
+        return
+    # Non-WAV compressed stream (mp3/ogg/etc.) — transcode cleanly via ffmpeg
+    suffix = ".mp3" if ("mpeg" in mt or "mp3" in mt) else (".ogg" if "ogg" in mt else ".bin")
+    with tempfile.NamedTemporaryFile(suffix=suffix, delete=False) as tmp:
+        tmp_path = Path(tmp.name)
+        tmp.write(audio_bytes)
+    try:
+        subprocess.run(
+            ["ffmpeg", "-y", "-i", str(tmp_path), "-ar", "24000", "-ac", "1", "-sample_fmt", "s16", str(out_wav)],
+            check=True,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+    finally:
+        tmp_path.unlink(missing_ok=True)
+
+
 def concatenate_wav_chunks(wav_paths: list[Path], out_wav: Path, pause_ms: int = 160) -> None:
     """Concatenate PCM WAV chunks with brief natural silence padding via ffmpeg/wave."""
     if len(wav_paths) == 1:
@@ -641,23 +674,62 @@ def generate_for_project(args: argparse.Namespace) -> dict[str, Any]:
     chunks = split_narration_chunks(script_text, max_chars=chunk_chars)
 
     out_wav.parent.mkdir(parents=True, exist_ok=True)
-    if len(chunks) == 1:
-        audio_bytes, mime_type = _synthesize_with_failover(chunks[0])
-        out_wav.write_bytes(audio_bytes)
-    else:
-        mime_type = "audio/wav"
-        with tempfile.TemporaryDirectory(prefix="anymyn_tts_") as tmpdir:
-            chunk_wavs: list[Path] = []
-            for idx, chunk_text in enumerate(chunks, start=1):
-                chunk_bytes, chunk_mime = _synthesize_with_failover(chunk_text)
-                mime_type = chunk_mime
-                c_path = Path(tmpdir) / f"chunk_{idx:03d}.wav"
-                c_path.write_bytes(chunk_bytes)
-                chunk_wavs.append(c_path)
-            concatenate_wav_chunks(chunk_wavs, out_wav, pause_ms=160)
 
-    convert_wav_to_mp3(out_wav, out_mp3)
-    qc = probe_audio_stream(out_mp3)
+    def _render_once(temp_override: float | None) -> tuple[str, dict[str, Any]]:
+        nonlocal temperature
+        saved_temp = temperature
+        if temp_override is not None:
+            temperature = temp_override
+        try:
+            if len(chunks) == 1:
+                audio_bytes, cur_mime = _synthesize_with_failover(chunks[0])
+                write_audio_bytes_as_wav(audio_bytes, cur_mime, out_wav)
+            else:
+                cur_mime = "audio/wav"
+                with tempfile.TemporaryDirectory(prefix="anymyn_tts_") as tmpdir:
+                    chunk_wavs: list[Path] = []
+                    for idx, chunk_text in enumerate(chunks, start=1):
+                        chunk_bytes, chunk_mime = _synthesize_with_failover(chunk_text)
+                        cur_mime = chunk_mime
+                        c_path = Path(tmpdir) / f"chunk_{idx:03d}.wav"
+                        write_audio_bytes_as_wav(chunk_bytes, chunk_mime, c_path)
+                        chunk_wavs.append(c_path)
+                    concatenate_wav_chunks(chunk_wavs, out_wav, pause_ms=160)
+            convert_wav_to_mp3(out_wav, out_mp3)
+            return cur_mime, probe_audio_stream(out_mp3)
+        finally:
+            temperature = saved_temp
+
+    word_count = len(script_text.split())
+    mime_type, qc = _render_once(None)
+    wpm = (word_count / max(0.1, qc["duration"])) * 60.0
+
+    # WPM sanity check & single retry for runaway pacing / pause bloat (only on >=30 words)
+    if word_count >= 30 and (wpm < 140.0 or wpm > 225.0):
+        retry_temp = 0.8 if temperature is None or temperature > 0.8 else temperature
+        print(
+            f"[Gemini TTS WARN] Abnormal pacing detected ({wpm:.1f} WPM, {qc['duration']:.2f}s for {word_count} words); retrying once with temp={retry_temp}...",
+            file=sys.stderr,
+        )
+        with tempfile.TemporaryDirectory(prefix="anymyn_tts_bak_") as bak_dir:
+            bak_wav = Path(bak_dir) / "first.wav"
+            bak_mp3 = Path(bak_dir) / "first.mp3"
+            shutil.copy2(out_wav, bak_wav)
+            shutil.copy2(out_mp3, bak_mp3)
+            try:
+                retry_mime, retry_qc = _render_once(retry_temp)
+                retry_wpm = (word_count / max(0.1, retry_qc["duration"])) * 60.0
+                if abs(retry_wpm - 180.0) < abs(wpm - 180.0):
+                    mime_type, qc, wpm = retry_mime, retry_qc, retry_wpm
+                    print(f"[Gemini TTS] Retry improved pacing to {wpm:.1f} WPM ({qc['duration']:.2f}s).", file=sys.stderr)
+                else:
+                    shutil.copy2(bak_wav, out_wav)
+                    shutil.copy2(bak_mp3, out_mp3)
+                    print(f"[Gemini TTS WARN] Retry pacing ({retry_wpm:.1f} WPM) was not closer to 180 WPM; restored first output ({wpm:.1f} WPM).", file=sys.stderr)
+            except Exception as retry_exc:
+                shutil.copy2(bak_wav, out_wav)
+                shutil.copy2(bak_mp3, out_mp3)
+                print(f"[Gemini TTS WARN] Retry failed ({retry_exc}); restored first output ({wpm:.1f} WPM).", file=sys.stderr)
 
     metadata = {
         "projectSlug": args.slug,
@@ -676,7 +748,8 @@ def generate_for_project(args: argparse.Namespace) -> dict[str, Any]:
         "scriptSource": script_source,
         "scriptFingerprint": fingerprint,
         "characterCount": len(script_text),
-        "wordCount": len(script_text.split()),
+        "wordCount": word_count,
+        "wpm": round(wpm, 1),
         "duration": qc["duration"],
         "durationSec": qc["duration"],
         "audioFormat": "mp3_44100_192",

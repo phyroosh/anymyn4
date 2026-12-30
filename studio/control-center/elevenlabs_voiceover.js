@@ -13,7 +13,7 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
-const { execSync } = require('child_process');
+const { execFileSync } = require('child_process');
 const { ElevenLabsConfig, VoiceoverGenerations, ActivityLog } = require('./db');
 const elevenLabsClient = require('./elevenlabs_client');
 const { syncEpisodeWithVoiceover, failEpisode, getEpisodeByProjectSlug } = require('./series_manager');
@@ -344,8 +344,9 @@ function verifyAudioQC(audioPath) {
       return { passed: false, error: `Audio file is suspiciously small (${stats.size} bytes)` };
     }
 
-    const stdout = execSync(
-      `ffprobe -v error -show_format -show_streams -of json "${audioPath}"`,
+    const stdout = execFileSync(
+      'ffprobe',
+      ['-v', 'error', '-show_format', '-show_streams', '-of', 'json', audioPath],
       { encoding: 'utf8', timeout: 8000 }
     );
     const probe = JSON.parse(stdout);

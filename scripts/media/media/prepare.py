@@ -221,12 +221,14 @@ def prepare_asset(
 
     with Image.open(raw_path) as img:
         optimized = resize_max_edge(img, max_edge=1600)
-        # Save clean web-ready original (preserving alpha if PNG, JPEG otherwise)
-        has_alpha = optimized.mode in ("RGBA", "LA")
+        # Save clean web-ready original (preserving alpha incl. palette PNG transparency)
+        has_alpha = optimized.mode in ("RGBA", "LA") or (
+            optimized.mode == "P" and "transparency" in optimized.info
+        )
         clean_ext = ".png" if has_alpha else ".jpg"
         clean_orig_path = dest_dir / f"{asset_id}{clean_ext}"
         if has_alpha:
-            optimized.save(clean_orig_path, format="PNG", optimize=True)
+            optimized.convert("RGBA").save(clean_orig_path, format="PNG", optimize=True)
         else:
             optimized.convert("RGB").save(clean_orig_path, format="JPEG", quality=90, optimize=True)
         orig_w, orig_h = optimized.size

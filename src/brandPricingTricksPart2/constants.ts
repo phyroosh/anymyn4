@@ -370,7 +370,7 @@ export const SCENES: SceneMeta[] = [
           kinetic: "stretch",
           kineticConfig: {
             triggerFrameOffset: 96,
-            durationFrames: 26,
+            holdFrames: 26,
             intensity: 0.85,
             impactColor: BIZ_COLORS.burgundy,
           },

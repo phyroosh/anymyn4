@@ -5,6 +5,7 @@ from __future__ import annotations
 import base64
 from pathlib import Path
 import os
+import sys
 import requests
 
 from ..env_loader import has_env_key
@@ -62,7 +63,7 @@ class AIImageGeneratorSource(AssetSource):
             return False
         url = (
             "https://generativelanguage.googleapis.com/v1beta/models/"
-            f"imagen-3.0-generate-002:predict?key={api_key}"
+            "imagen-3.0-generate-002:predict"
         )
         payload = {
             "instances": [{"prompt": prompt}],
@@ -72,8 +73,17 @@ class AIImageGeneratorSource(AssetSource):
             },
         }
         try:
-            resp = self.session.post(url, json=payload, timeout=45)
+            resp = self.session.post(
+                url,
+                headers={"x-goog-api-key": api_key},
+                json=payload,
+                timeout=45,
+            )
             if resp.status_code != 200:
+                print(
+                    f"[ai_generator] Gemini Imagen HTTP {resp.status_code}: {resp.text[:200]}",
+                    file=sys.stderr,
+                )
                 return False
             preds = resp.json().get("predictions") or []
             if not preds:
@@ -84,7 +94,8 @@ class AIImageGeneratorSource(AssetSource):
             out_path.parent.mkdir(parents=True, exist_ok=True)
             out_path.write_bytes(base64.b64decode(b64))
             return True
-        except Exception:
+        except Exception as exc:
+            print(f"[ai_generator] Gemini Imagen error: {exc}", file=sys.stderr)
             return False
 
     def _generate_openai(
@@ -115,6 +126,10 @@ class AIImageGeneratorSource(AssetSource):
                 timeout=60,
             )
             if resp.status_code != 200:
+                print(
+                    f"[ai_generator] OpenAI image HTTP {resp.status_code}: {resp.text[:200]}",
+                    file=sys.stderr,
+                )
                 return False
             data = resp.json().get("data") or []
             if not data:
@@ -125,7 +140,8 @@ class AIImageGeneratorSource(AssetSource):
             out_path.parent.mkdir(parents=True, exist_ok=True)
             out_path.write_bytes(base64.b64decode(b64))
             return True
-        except Exception:
+        except Exception as exc:
+            print(f"[ai_generator] OpenAI image error: {exc}", file=sys.stderr)
             return False
 
     def generate_or_defer(

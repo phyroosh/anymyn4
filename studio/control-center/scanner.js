@@ -1,6 +1,6 @@
 const path = require('path');
 const fs = require('fs');
-const { execSync } = require('child_process');
+const { execFileSync } = require('child_process');
 const { ProjectMeta, UploadLedger, SeriesDAO, SeriesEpisodesDAO, YouTubeVideos, ChannelsDAO, DEFAULT_SCHEDULE_TIMEZONE } = require('./db');
 
 const ROOT_DIR = process.env.ANYMYN_ROOT_DIR
@@ -88,8 +88,9 @@ function probeVideo(filePath) {
       return probeCache.get(cacheKey);
     }
 
-    const stdout = execSync(
-      `ffprobe -v error -show_format -show_streams -of json "${filePath}"`,
+    const stdout = execFileSync(
+      'ffprobe',
+      ['-v', 'error', '-show_format', '-show_streams', '-of', 'json', filePath],
       { encoding: 'utf8', timeout: 5000 }
     );
     const data = JSON.parse(stdout);
@@ -397,7 +398,10 @@ function scanProject(slug, { includeDocuments = true } = {}) {
     : (aiMetadata?.tags
       ? (Array.isArray(aiMetadata.tags) ? aiMetadata.tags.join(', ').trim() : String(aiMetadata.tags).trim())
       : '');
-  const resolvedCategory = dbMeta.category_id || (aiMetadata ? aiMetadata.category : '27') || '27';
+  const dbCatIsMeaningful = Boolean(dbMeta.is_edited === 1 || (dbMeta.youtube_title && String(dbMeta.youtube_title).trim() !== ''));
+  const resolvedCategory = (dbCatIsMeaningful && dbMeta.category_id)
+    ? dbMeta.category_id
+    : (aiMetadata?.categoryId || aiMetadata?.category || channelObj?.default_category_id || dbMeta.category_id || '27');
   const resolvedLanguage = dbMeta.default_language || (aiMetadata ? aiMetadata.language : 'en') || 'en';
   const thumbInfo = resolveThumbnailPath(slug, dbMeta, projectDir, masterRenderPath);
   const hasThumbnail = thumbInfo.source !== 'none';

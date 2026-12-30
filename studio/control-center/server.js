@@ -19,7 +19,7 @@ const express = require('express');
 const cors = require('cors');
 const path = require('path');
 const fs = require('fs');
-const { execSync, execFile } = require('child_process');
+const { execFile, execFileSync } = require('child_process');
 const multer = require('multer');
 
 const { 
@@ -121,7 +121,19 @@ const uploadStorage = multer({
 });
 const HOST = '127.0.0.1'; // STRICT REQUIREMENT: Bind to 127.0.0.1, not 0.0.0.0
 
-app.use(cors({ origin: true, credentials: true }));
+app.use(cors({
+  origin: (origin, callback) => {
+    if (!origin) return callback(null, true);
+    try {
+      const parsed = new URL(origin);
+      if (parsed.hostname === '127.0.0.1' || parsed.hostname === 'localhost') {
+        return callback(null, true);
+      }
+    } catch (_) {}
+    return callback(new Error('Origin not allowed by CORS'));
+  },
+  credentials: true
+}));
 app.use(express.json({ limit: '20mb' }));
 app.use(express.urlencoded({ extended: true, limit: '20mb' }));
 
@@ -585,8 +597,10 @@ const handleSaveMetadata = (req, res) => {
       notes
     } = req.body;
 
+    const existingProjMeta = ProjectMeta.get(slug);
+    const chForMeta = existingProjMeta?.channel_key ? ChannelsDAO.get(existingProjMeta.channel_key) : ChannelsDAO.getDefault();
     const finalTags = tags !== undefined ? tags : youtubeTags;
-    const finalCategory = categoryId || youtubeCategory || '27';
+    const finalCategory = categoryId || youtubeCategory || chForMeta?.default_category_id || '27';
     const finalLanguage = defaultLanguage || youtubeLanguage || 'en';
     const activeProf = localizationManager.getActiveProfile();
     const finalLocalizationProfile = req.body.localizationProfile || req.body.localization_profile || activeProf.id || 'usa';
@@ -719,11 +733,13 @@ app.post('/api/projects/:slug/metadata/restore', (req, res) => {
     fileData.updatedAt = new Date().toISOString();
     fs.writeFileSync(metaPath, JSON.stringify(fileData, null, 2), 'utf8');
 
+    const existingProjMeta = ProjectMeta.get(slug);
+    const chForRestore = existingProjMeta?.channel_key ? ChannelsDAO.get(existingProjMeta.channel_key) : ChannelsDAO.getDefault();
     const saved = ProjectMeta.save(slug, {
       youtube_title: fileData.title,
       youtube_description: fileData.description,
       tags: Array.isArray(fileData.tags) ? fileData.tags.join(', ') : fileData.tags,
-      category_id: fileData.category || '27',
+      category_id: fileData.categoryId || fileData.category || chForRestore?.default_category_id || '27',
       default_language: fileData.language || 'en',
       metadata_status: 'ai_generated',
       is_edited: 0,
@@ -972,8 +988,9 @@ app.get('/api/media/thumbnail/:slug', (req, res) => {
       const tempThumb = path.join(DATA_DIR, `thumb_${slug}.png`);
       if (!fs.existsSync(tempThumb)) {
         fs.mkdirSync(DATA_DIR, { recursive: true });
-        execSync(
-          `ffmpeg -y -ss ${seekSec} -i "${masterRenderPath}" -vframes 1 -q:v 2 "${tempThumb}"`,
+        execFileSync(
+          'ffmpeg',
+          ['-y', '-ss', seekSec, '-i', masterRenderPath, '-vframes', '1', '-q:v', '2', tempThumb],
           { timeout: 4000, stdio: 'ignore' }
         );
       }
@@ -1349,14 +1366,17 @@ const handleUploadVideo = async (req, res) => {
       });
     }
 
-    if (project.metadata?.youtubeVideoId && !req.body.allowDuplicate) {
+    const resolvedChannelKey = req.body.channelKey || project.channelKey || null;
+    const existingUploads = UploadLedger.getByProject(slug) || [];
+    const activeOrDone = existingUploads.find(
+      u => u.status === 'uploading' || u.status === 'scheduled' || u.status === 'success' || u.youtube_video_id
+    );
+    if ((project.metadata?.youtubeVideoId || activeOrDone) && !req.body.allowDuplicate) {
       return res.status(409).json({
         success: false,
-        error: `This video has already been uploaded to YouTube (Video ID: ${project.metadata.youtubeVideoId}).`
+        error: `Upload blocked (duplicate/in-flight): status=${activeOrDone?.status || 'uploaded'}, videoId=${project.metadata?.youtubeVideoId || activeOrDone?.youtube_video_id || 'pending'}.`
       });
     }
-
-    const resolvedChannelKey = req.body.channelKey || project.channelKey || null;
     if (req.body.channelKey && project.channelKey && req.body.channelKey !== project.channelKey) {
       return res.status(409).json({
         success: false,
@@ -1458,12 +1478,13 @@ const handleUploadVideo = async (req, res) => {
       title: effectiveTitle,
       description: effectiveDesc,
       tags: effectiveTags,
-      categoryId: categoryId || project.metadata?.categoryId || '27',
+      categoryId: categoryId || project.metadata?.categoryId || project.channel?.defaultCategoryId || null,
       defaultLanguage: defaultLanguage || project.metadata?.defaultLanguage || 'en',
       privacyStatus: validatedPrivacy,
       scheduledPublishTime: effectiveScheduledTime,
       timezone: effectiveTimezone,
       isSyntheticMedia: isSyntheticMedia !== undefined ? !!isSyntheticMedia : !!project.metadata?.isSyntheticMedia,
+      allowDuplicate: !!req.body.allowDuplicate,
       port: PORT
     });
 
@@ -2703,6 +2724,16 @@ function startServer(targetPort, retries = 2) {
     console.log(`  Running on http://${HOST}:${targetPort}`);
     console.log(`  Binds exclusively to localhost (${HOST})`);
     console.log(`======================================================\n`);
+
+    // Reap stale 'uploading' ledger rows orphaned by a previous server crash/restart
+    try {
+      const reaped = UploadLedger.reapStaleUploading(15);
+      if (reaped > 0) {
+        console.warn(`[ANYMYN Studio Boot] Marked ${reaped} stale 'uploading' row(s) as 'interrupted'.`);
+      }
+    } catch (reapErr) {
+      console.warn('[ANYMYN Studio Boot] Stale upload reaper warning:', reapErr.message);
+    }
 
     // Sync persistent series registry on boot
     try {

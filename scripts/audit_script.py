@@ -72,7 +72,23 @@ ATTRIBUTION_RULES: list[tuple[str, str]] = [
     (r"\baccording to (?:the |a )?(?:fed|federal|bls|cfpb|study|report|research)\b", "Move institutional citations to YouTube description / research_notes.md."),
     (r"\bin nineteen (?:oh|hundred|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)\b", "Cut historical study date opener — hook with an instant everyday puzzle instead."),
     (r"\bin the year two thousand\b", "Cut study-year opener — jump straight to the funny dare or puzzle."),
+    (r"\bclassic\s+\w+(?:\s+\w+)?\s+(?:test|experiment|study)\b", "Cut textbook study framing — show the real-life situation directly."),
 ]
+
+# US/UK Localization Hygiene (Always Fail on India-leaning currency/units in spoken narration)
+US_LOCALIZATION_RULES: list[tuple[str, str]] = [
+    (r"₹|\b(?:inr|rupees?|lakhs?|crores?)\b", "Use US dollars ($) instead of INR/rupees/lakhs/crores."),
+    (r"\b(?:kilometers?|kilometres?|km/h|kph)\b", "Use US miles / mph instead of kilometers/km/h."),
+    (r"\b(?:celsius|centigrade)\b|°\s*c\b", "Use Fahrenheit for US/UK space/science Shorts."),
+    (r"\b(?:upi|paytm|gpay|flipkart|swiggy|zomato|nifty\s*50|sensex)\b", "Swap India-specific brand/rail for a US/UK equivalent (Zelle, Venmo, Amazon, DoorDash, S&P 500)."),
+]
+
+# Spoken CTA / loop cue check (warning only)
+CTA_LOOP_RE = re.compile(
+    r"\b(?:comment|tell me|would you|what would you|drop a|let me know|subscribe|follow|"
+    r"which one|have you ever|part\s+\d+|next part|watch again|that'?s why)\b",
+    re.IGNORECASE,
+)
 
 # Category B: Hard Adult Jargon (Always Fail in Spoken Narration)
 HARD_JARGON_RULES: list[tuple[str, str]] = [
@@ -234,9 +250,9 @@ def extract_spoken_text(raw_text: str, is_markdown: bool = True) -> str:
         return ""
 
     if is_markdown:
-        # Prefer explicit "## 1. Full Spoken Script..." section when present
+        # Prefer explicit "## (1.) Full Spoken Script" or "## Spoken Script" section when present
         section_match = re.search(
-            r"^##\s*(?:1\.\s*)?Full Spoken Script[^\n]*\n(.*?)(?=\n---|\n##\s|\Z)",
+            r"^##\s*(?:1\.\s*)?(?:Full\s+)?Spoken\s+Script[^\n]*\n(.*?)(?=\n---|\n##\s|\Z)",
             text,
             flags=re.IGNORECASE | re.MULTILINE | re.DOTALL,
         )
@@ -330,6 +346,7 @@ def audit_spoken_text(
     max_avg_sentence: float = 14.0,
     max_numbers: int | None = None,
     format_kind: str = "short",
+    source_slug: str = "",
 ) -> dict[str, Any]:
     """Run deterministic ELI10 clarity, tone, jargon, and number-diet checks."""
     sentences = split_sentences(spoken_text)
@@ -608,7 +625,59 @@ def audit_spoken_text(
         )
         score -= 15
 
-    # 10. Optional TTS file hygiene check
+    # 10. US/UK localization check
+    for pat, suggestion in US_LOCALIZATION_RULES:
+        m = re.search(pat, spoken_text, flags=re.IGNORECASE)
+        if m:
+            findings.append(
+                AuditFinding(
+                    severity="error",
+                    category="us_localization",
+                    match=m.group(0),
+                    suggestion=suggestion,
+                    snippet=excerpt_around(spoken_text, m.start(), m.end()),
+                )
+            )
+            score -= 15
+
+    # 11. Series duration / word-budget check (Short format)
+    slug_l = (source_slug or "").lower()
+    if format_kind == "short" and word_count > 0:
+        if "20-sec-" in slug_l or slug_l.startswith("20-sec"):
+            if word_count > 68:
+                findings.append(
+                    AuditFinding(
+                        severity="warning",
+                        category="duration_drift",
+                        match=f"{word_count} words for 20-sec Short",
+                        suggestion="20-sec Shorts target 50–65 words (~18–24s at 175 WPM). Tighten filler beats.",
+                    )
+                )
+                score -= 6
+        elif slug_l and word_count < 115:
+            findings.append(
+                AuditFinding(
+                    severity="warning",
+                    category="duration_drift",
+                    match=f"{word_count} words for standard Short",
+                    suggestion="Standard Shorts perform best at 135–195 words (~48–62s at 175 WPM).",
+                )
+            )
+            score -= 5
+
+    # 12. Spoken engagement / loop cue check (Short format)
+    if format_kind == "short" and not CTA_LOOP_RE.search(spoken_text):
+        findings.append(
+            AuditFinding(
+                severity="warning",
+                category="missing_cta_loop",
+                match="No spoken question/CTA/loop cue",
+                suggestion="Close with a crisp question or seamless loop phrase (e.g., 'Would you take the cash?', 'And that's why...').",
+            )
+        )
+        score -= 4
+
+    # 13. Optional TTS file hygiene check
     if tts_raw_text is not None:
         tts_findings = check_tts_hygiene(tts_raw_text)
         findings.extend(tts_findings)
@@ -745,11 +814,9 @@ def main(argv: list[str] | None = None) -> int:
         if not target:
             raise FileNotFoundError("No script file found for --tts-only audit.")
         raw = target.read_text(encoding="utf-8")
-        tts_findings = check_tts_hygiene(raw)
         spoken = extract_spoken_text(raw, is_markdown=(target.suffix.lower() == ".md"))
-        res = audit_spoken_text(spoken, tts_raw_text=raw, format_kind=args.format)
+        res = audit_spoken_text(spoken, tts_raw_text=raw, format_kind=args.format, source_slug=args.slug or str(target))
         source_label = str(target)
-        _ = tts_findings
     else:
         if not script_md and not vo_txt:
             raise FileNotFoundError(f"No script found for slug '{args.slug}'.")
@@ -758,7 +825,7 @@ def main(argv: list[str] | None = None) -> int:
         raw_primary = primary.read_text(encoding="utf-8")
         spoken = extract_spoken_text(raw_primary, is_markdown=(primary.suffix.lower() == ".md"))
         tts_raw = vo_txt.read_text(encoding="utf-8") if vo_txt else None
-        res = audit_spoken_text(spoken, tts_raw_text=tts_raw, format_kind=args.format)
+        res = audit_spoken_text(spoken, tts_raw_text=tts_raw, format_kind=args.format, source_slug=args.slug or str(primary))
         source_label = args.slug or str(primary)
 
     res["source"] = source_label

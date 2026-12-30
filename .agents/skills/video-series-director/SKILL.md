@@ -2,7 +2,7 @@
 name: video-series-director
 description: >-
   End-to-end ANYMYN series memory, research, financial math verification,
-  retention-first scriptwriting, USA localization audit, ElevenLabs Buster
+  retention-first scriptwriting, USA localization audit, Gemini 3.8 Flash TTS
   voiceover gate, Whisper-locked Remotion production bridge, QC contact sheet,
   Stage B YouTube metadata, and Localhost Studio UI handoff (127.0.0.1:4242).
 metadata:
@@ -180,22 +180,15 @@ Immediately after Phase 9 generates `voiceover_gemini_original.mp3` (or if the c
 
 ### STAGE 4 — Unified Finalization, QC & Localhost Studio Readiness (Phases 14–15)
 
-1. **PHASE 14 — Single-Command Onboarding & QC Finalization:**
-   Run:
-   ```bash
-   python3 scripts/finalize_episode.py \
-     --slug <video-slug> \
-     --topic <topic> \
-     --mp4 out/<topic>-master.mp4
-   ```
-   This script deterministically:
-   - Copies `out/<topic>-master.mp4` to `videos/<slug>/renders/<slug_underscored>_master.mp4` and `studio/renders/<slug_underscored>_master.mp4`.
-   - Runs `ffprobe` + `ffmpeg ebur128` verification (`-13.0 to -14.0 LUFS`, True Peak `<= -0.5 dBFS`).
-   - Ensures `videos/<slug>/audio/master_audio.mp3`, `voiceover_alignment.json`, `scene_timing.json` (derived from `src/<topic>/constants.ts` + Whisper), and `voiceover_metadata.json` are synchronized.
-   - Extracts 12 milestone frames (`videos/<slug>/qc/frames/`), generates 4×3 `videos/<slug>/qc/contact_sheet.png`, and saves `studio/control-center/data/thumb_<slug>.png`.
-   - Writes `videos/<slug>/qc/qc_report.md` (with pending visual review flag until you inspect `contact_sheet.png`).
+1. **PHASE 14 — Onboarding & QC Finalization:**
+   *(Note: `scripts/finalize_episode.py` is not bundled in this repo — run these steps directly:)*
+   - Copy `out/<topic>-master.mp4` to `videos/<slug>/renders/<slug_underscored>_master.mp4` and `studio/renders/<slug_underscored>_master.mp4`.
+   - Verify loudness & stream health via `ffprobe` + `ffmpeg -af ebur128` (`-13.0 to -14.0 LUFS`, True Peak `<= -0.5 dBFS`).
+   - Verify `videos/<slug>/audio/master_audio.mp3`, `voiceover_alignment.json`, `captions.srt` (`extract_whisper_alignment.py --out-srt`), `scene_timing.json`, and `voiceover_metadata.json` are synced.
+   - Extract milestone frames into `videos/<slug>/qc/frames/` and build 4×3 `videos/<slug>/qc/contact_sheet.png` + `studio/control-center/data/thumb_<slug>.png`.
+   - Write `videos/<slug>/qc/qc_report.md` (pending visual review until inspected).
    - **MANDATORY VISUAL INSPECTION:** Open and inspect `videos/<slug>/qc/contact_sheet.png` via `read_file` for Safe-Zone compliance, contrast, USD localization, and zero visual clutter, then confirm `PASS` in `qc_report.md`.
-   - **Long-Form Custom Thumbnail Gate:** For all `longform` (`16:9`) episodes, generate and audit a bespoke `1280×720` high-CTR thumbnail via [`.agents/skills/longform-thumbnail-director/SKILL.md`](../longform-thumbnail-director/SKILL.md) + `python3 scripts/audit_thumbnail.py videos/<slug>/qc/thumbnail.png --slug <slug> --register` before running finalization/upload.
+   - *(Optional, long-form 16:9 only)* Follow [`.agents/skills/longform-thumbnail-director/SKILL.md`](../longform-thumbnail-director/SKILL.md) to render & visually inspect `videos/<slug>/qc/thumbnail.png` (`1280×720`, `< 2 MB`).
    - Runs `node studio/control-center/metadata_generator.js <slug>` (refining Stage B `youtube_metadata.json` via Gemini 3.8 Flash + deterministic quality audit: hook-first `<= 60`-char title, 5 psychological title+thumbnail angles, `< 150`-char US/UK semantic hook, comment-velocity question, clean human chapters, primary research sources, and `<= 35`-char US/UK search tags) + `node studio/control-center/localization_manager.js audit <slug>` + `node studio/control-center/metadata_generator.js --audit <slug>`.
    - Updates series registry:
      ```bash

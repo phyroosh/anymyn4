@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import sys
 from urllib.parse import quote
 import requests
 
@@ -55,8 +56,8 @@ class WikimediaSource(AssetSource):
                             extra={"entity_match": True},
                         )
                     )
-        except Exception:
-            pass
+        except Exception as exc:
+            print(f"[wikimedia] summary lookup failed for entity={entity!r}: {exc}", file=sys.stderr)
 
         # 2. Search API fallback for alternate spellings / page titles
         if not candidates:
@@ -107,8 +108,8 @@ class WikimediaSource(AssetSource):
                                     extra={"entity_match": True},
                                 )
                             )
-            except Exception:
-                pass
+            except Exception as exc:
+                print(f"[wikimedia] wiki search failed for entity={entity!r}: {exc}", file=sys.stderr)
         return candidates
 
     def _search_commons(self, query: str, limit: int) -> list[AssetCandidate]:
@@ -131,6 +132,10 @@ class WikimediaSource(AssetSource):
                 timeout=12,
             )
             if resp.status_code != 200:
+                print(
+                    f"[wikimedia] Commons HTTP {resp.status_code} for query={query!r}: {resp.text[:200]}",
+                    file=sys.stderr,
+                )
                 return candidates
             pages = (resp.json().get("query") or {}).get("pages") or {}
             for page in pages.values():
@@ -184,8 +189,8 @@ class WikimediaSource(AssetSource):
                         author=artist,
                     )
                 )
-        except Exception:
-            pass
+        except Exception as exc:
+            print(f"[wikimedia] Commons search failed for query={query!r}: {exc}", file=sys.stderr)
         return candidates[:limit]
 
     def search(

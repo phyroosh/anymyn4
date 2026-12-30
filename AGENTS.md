@@ -27,8 +27,17 @@ Follow this exact architecture for every new video:
 
 ## Studio & YouTube
 - Launch local Control Center: `./studio.sh` (`http://127.0.0.1:4242`)
-- Connected channels (`anymyn-finance` / Green Matter, `lifethingsxd` / Life Things), 5 series, and 42 episodes live in `studio/control-center/data/anymyn_studio.db`.
+- Connected channels (`anymyn-finance` / Green Matter, `lifethingsxd` / Life Things, `techthingsxd` / Tech Things, `businessthingsxd` / Business Things, `spacethingsxd` / Space Things), 21 series, and episodes live in `studio/control-center/data/anymyn_studio.db`.
 
 ## Rules
+- **US/UK-First Audience Lock (Mandatory for All 5 Channels):**
+  - **Publish strictly in US/UK prime slots** (`schedule_state.js`, DST-aware `America/New_York`: **`15:00`, `18:00`, `20:00` ET** = `01:30`/`04:30`/`06:30` IST in winter EST, `00:30`/`03:30`/`05:30` IST in summer EDT). **Never** publish at `08:30 IST` (`03:00Z`) or `22:30 IST` (`17:00Z`) — those feed straight to India.
+  - **Always lock each video's category** to its channel's `default_category_id` (`28` Science & Tech for `techthingsxd` and `spacethingsxd`; `27` Education for `anymyn-finance`, `lifethingsxd`, `businessthingsxd`) and enforce `defaultLanguage: 'en'` + `defaultAudioLanguage: 'en-US'`.
+  - **Anchor topics, analogies, and units to US/UK everyday life** (so US/UK viewers watch and stay instead of global/India feed hijacking):
+    - `anymyn-finance` (Green Matter): `401(k)`, `Roth IRA`, `HSA`, `IRS`, `FICO`, `W-4`, `Chase`, `US mortgages`.
+    - `businessthingsxd` (Business Things): `Costco`, `Target`, `Trader Joe's`, `Delta SkyMiles`, `Planet Fitness`, `US tipping`, `Chick-fil-A`, `airline credit cards`.
+    - `techthingsxd` (Tech Things): `Verizon / AT&T`, `iMessage green vs blue bubbles`, `Zelle / Venmo scams`, `FTC / FCC rules`, `AppleCare`.
+    - `spacethingsxd` (Space Things): **miles, feet, Fahrenheit**, and US landmarks (**Empire State Building, Grand Canyon, Manhattan, Texas, NASA Houston**).
+    - `lifethingsxd` (Life Things): US everyday settings (drive-thru, highway merge, office Slack, Thanksgiving/dinner table, American social norms).
 - Never modify `/home/phyroosh/anymyn/`.
 - Never print or commit `.env` secrets or OAuth tokens from `anymyn_studio.db`.

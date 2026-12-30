@@ -113,7 +113,7 @@ def classify_word_markers(
         markers.append("[S]")
     if rms_dbfs >= emphasis_threshold_dbfs:
         markers.append("[!]")
-    if word.rstrip().endswith((".", "?", "!")):
+    if word.rstrip().rstrip("\"'”’)").endswith((".", "?", "!")):
         markers.append("[~]")
     return markers
 
@@ -142,18 +142,28 @@ def extract_alignment(
     samples, sr = decode_mono_pcm(audio_path, sample_rate=16000)
 
     model = whisper.load_model(model_name)
-    result = model.transcribe(str(audio_path), word_timestamps=True, language=language)
+    result = model.transcribe(
+        str(audio_path),
+        word_timestamps=True,
+        language=language,
+        condition_on_previous_text=False,
+    )
 
+    total_frames = int(round(audio_duration_sec * fps))
     raw_words: list[dict[str, Any]] = []
+    prev_end_frame = 0
     for segment in result.get("segments", []):
         for w in segment.get("words", []):
             text = str(w.get("word", "")).strip()
             if not text:
                 continue
             start_s = round(float(w.get("start", 0.0)), 3)
-            end_s = round(float(w.get("end", start_s)), 3)
+            end_s = round(max(start_s, float(w.get("end", start_s))), 3)
             dur_s = round(max(0.0, end_s - start_s), 3)
             rms_db = compute_word_rms_dbfs(samples, sr, start_s, end_s)
+            sf_idx = max(prev_end_frame, min(total_frames, int(round(start_s * fps))))
+            ef_idx = max(sf_idx, min(total_frames, int(round(end_s * fps))))
+            prev_end_frame = ef_idx
             raw_words.append(
                 {
                     "word": text,
@@ -161,8 +171,8 @@ def extract_alignment(
                     "end_sec": end_s,
                     "duration_sec": dur_s,
                     "probability": round(float(w.get("probability", 1.0)), 3),
-                    "start_frame": int(round(start_s * fps)),
-                    "end_frame": int(round(end_s * fps)),
+                    "start_frame": sf_idx,
+                    "end_frame": ef_idx,
                     "rms_dbfs": rms_db,
                 }
             )
@@ -289,6 +299,42 @@ def format_vocal_score_markdown(data: dict[str, Any], audio_path: Path) -> str:
     return "\n".join(lines)
 
 
+def _fmt_srt_time(seconds: float) -> str:
+    ms_total = max(0, int(round(seconds * 1000)))
+    hrs, rem = divmod(ms_total, 3600_000)
+    mins, rem = divmod(rem, 60_000)
+    secs, ms = divmod(rem, 1000)
+    return f"{hrs:02d}:{mins:02d}:{secs:02d},{ms:03d}"
+
+
+def format_srt(data: dict[str, Any], max_words: int = 6, max_chars: int = 42) -> str:
+    """Group Whisper word timestamps into crisp 3-6 word / <=42-char SRT caption cues."""
+    cues: list[str] = []
+    bucket: list[dict[str, Any]] = []
+    cue_idx = 1
+
+    def flush() -> None:
+        nonlocal cue_idx, bucket
+        if not bucket:
+            return
+        start_s = bucket[0]["start_sec"]
+        end_s = max(start_s + 0.15, bucket[-1]["end_sec"])
+        text = " ".join(w["word"] for w in bucket).strip()
+        cues.append(f"{cue_idx}\n{_fmt_srt_time(start_s)} --> {_fmt_srt_time(end_s)}\n{text}\n")
+        cue_idx += 1
+        bucket = []
+
+    for w in data.get("words", []):
+        projected = (" ".join(x["word"] for x in bucket) + " " + w["word"]).strip()
+        if bucket and (len(bucket) >= max_words or len(projected) > max_chars):
+            flush()
+        bucket.append(w)
+        if w["word"].rstrip().rstrip("\"'”’)").endswith((".", "?", "!")):
+            flush()
+    flush()
+    return "\n".join(cues)
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description="Extract real Whisper word timestamps, breath pauses, and acoustic vocal score."
@@ -300,6 +346,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--language", default="en", help="Spoken language code (default: en).")
     parser.add_argument("--out-json", required=True, help="Output JSON path (e.g. voiceover_alignment.json).")
     parser.add_argument("--out-score", help="Optional output markdown path for Annotated Vocal Score.")
+    parser.add_argument("--out-srt", help="Optional output SRT captions path (e.g. captions.srt).")
     return parser
 
 
@@ -314,6 +361,12 @@ def main(argv: list[str] | None = None) -> int:
         language=args.language,
     )
 
+    if data["total_words"] == 0:
+        print("[WARN] Whisper detected 0 spoken words — check audio file!", file=sys.stderr)
+    elif data["audio_duration_sec"] - data["speech_end_sec"] > 1.0:
+        tail = data["audio_duration_sec"] - data["speech_end_sec"]
+        print(f"[WARN] Possible TTS runaway tail: {tail:.2f}s of trailing audio after last spoken word.", file=sys.stderr)
+
     out_json = Path(args.out_json)
     out_json.parent.mkdir(parents=True, exist_ok=True)
     out_json.write_text(json.dumps(data, indent=2), encoding="utf-8")
@@ -324,6 +377,12 @@ def main(argv: list[str] | None = None) -> int:
         out_score.parent.mkdir(parents=True, exist_ok=True)
         out_score.write_text(format_vocal_score_markdown(data, audio_path), encoding="utf-8")
         print(f"Wrote Phase 0 vocal score -> {out_score}")
+
+    if args.out_srt:
+        out_srt = Path(args.out_srt)
+        out_srt.parent.mkdir(parents=True, exist_ok=True)
+        out_srt.write_text(format_srt(data), encoding="utf-8")
+        print(f"Wrote SRT captions -> {out_srt}")
 
     return 0
 

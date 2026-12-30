@@ -3,16 +3,83 @@ const { ChannelsDAO, ChannelScheduleState, YouTubeAuth } = require('./db');
 const { getOAuthClient } = require('./youtube_client');
 
 const IST_TIMEZONE = 'Asia/Kolkata';
+const NY_TIMEZONE = 'America/New_York';
 const IST_OFFSET_MINUTES = 5 * 60 + 30; // +05:30 fixed (no DST)
 const STAGGER_STEP_MINUTES = 5;
 
-// Base fixed publish slots in IST (minutes since midnight IST)
-// 4:30 AM, 8:30 AM, 10:30 PM IST
-const FIXED_SLOTS_IST = [
-  { hour: 4, minute: 30, label: '04:30' },
-  { hour: 8, minute: 30, label: '08:30' },
-  { hour: 22, minute: 30, label: '22:30' }
+// Base fixed publish slots in US Eastern Time (America/New_York, DST-aware!):
+//   15:00 ET (3:00 PM) = 20:00 UTC in EST (winter) / 19:00 UTC in EDT (summer) — UK Prime + US afternoon
+//   18:00 ET (6:00 PM) = 23:00 UTC in EST / 22:00 UTC in EDT — US East Coast Prime
+//   20:00 ET (8:00 PM) = 01:00 UTC next day in EST / 00:00 UTC in EDT — US Coast-to-Coast Prime
+const FIXED_SLOTS_NY = [
+  { hour: 15, minute: 0, label: '15:00' },
+  { hour: 18, minute: 0, label: '18:00' },
+  { hour: 20, minute: 0, label: '20:00' }
 ];
+// Kept exported for backwards compatibility with any external callers
+const FIXED_SLOTS_IST = [
+  { hour: 1, minute: 30, label: '01:30' },
+  { hour: 4, minute: 30, label: '04:30' },
+  { hour: 6, minute: 30, label: '06:30' }
+];
+
+const _nyPartsFmt = new Intl.DateTimeFormat('en-US', {
+  timeZone: NY_TIMEZONE,
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+  hour: '2-digit',
+  minute: '2-digit',
+  hour12: false
+});
+
+function getTzParts(date, timeZone = NY_TIMEZONE) {
+  const fmt = timeZone === NY_TIMEZONE ? _nyPartsFmt : new Intl.DateTimeFormat('en-US', {
+    timeZone,
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false
+  });
+  const out = {};
+  for (const p of fmt.formatToParts(date)) {
+    if (p.type !== 'literal') out[p.type] = Number(p.value);
+  }
+  // Intl can return hour 24 at midnight in some locales
+  if (out.hour === 24) out.hour = 0;
+  return out;
+}
+
+/**
+ * Converts a wall-clock date/time in an IANA timezone (DST-aware) to UTC epoch ms.
+ */
+function zonedWallTimeToUtcMs(year, month1, day, hour, minute, timeZone = NY_TIMEZONE) {
+  const guessUtc = Date.UTC(year, month1 - 1, day, hour, minute, 0, 0);
+  const parts = getTzParts(new Date(guessUtc), timeZone);
+  const asIfUtc = Date.UTC(parts.year, parts.month - 1, parts.day, parts.hour, parts.minute, 0, 0);
+  const offsetMs = asIfUtc - guessUtc;
+  let candidate = guessUtc - offsetMs;
+  // Re-evaluate once to handle exact DST boundary transitions cleanly
+  const verify = getTzParts(new Date(candidate), timeZone);
+  const verifyAsUtc = Date.UTC(verify.year, verify.month - 1, verify.day, verify.hour, verify.minute, 0, 0);
+  candidate -= (verifyAsUtc - guessUtc);
+  return candidate;
+}
+
+/**
+ * Returns true if the timestamp falls in banned India-feed publish windows:
+ *   08:00–09:00 IST (02:30–03:30 UTC) — India morning commute
+ *   22:00–23:00 IST (16:30–17:30 UTC) — India late-night peak
+ */
+function isBannedIndiaSlotUtc(isoOrDate) {
+  const d = isoOrDate instanceof Date ? isoOrDate : new Date(isoOrDate);
+  if (isNaN(d.getTime())) return false;
+  const ist = new Date(d.getTime() + IST_OFFSET_MINUTES * 60 * 1000);
+  const mins = ist.getUTCHours() * 60 + ist.getUTCMinutes();
+  return (mins >= 8 * 60 && mins < 9 * 60) || (mins >= 22 * 60 && mins < 23 * 60);
+}
 
 function getOrderedChannelIds() {
   const channels = ChannelsDAO.getAll({ status: 'all' });
@@ -85,7 +152,8 @@ function formatIst(isoStr) {
 /**
  * Computes the next free fixed publish slot strictly greater than:
  *   anchor = max(now + 30 minutes, last_scheduled_at + 1 minute)
- * in IST (Asia/Kolkata), using fixed slots 4:30 AM, 8:30 AM, 10:30 PM IST
+ * in IST (Asia/Kolkata), using US/UK prime slots 1:30 AM, 4:30 AM, 6:30 AM IST
+ * (3:00 PM EST / 8:00 PM GMT, 6:00 PM EST, 8:00 PM EST / 5:00 PM PST)
  * plus the channel's staggered minute offset.
  */
 function computeNextFreeSlot({
@@ -120,31 +188,27 @@ function computeNextFreeSlot({
     ? Math.max(0, Math.round(Number(staggerMinutes)))
     : 0;
 
-  // Shift anchor into IST wall-clock coordinates using UTC getters
-  const anchorIst = new Date(anchorMs + IST_OFFSET_MINUTES * 60 * 1000);
-  const year = anchorIst.getUTCFullYear();
-  const month = anchorIst.getUTCMonth();
-  const day = anchorIst.getUTCDate();
+  // Evaluate anchor in America/New_York wall-clock coordinates (DST-aware!)
+  const anchorNy = getTzParts(new Date(anchorMs), NY_TIMEZONE);
 
   let chosenMs = null;
   let chosenSlotLabel = null;
 
-  for (let dayOffset = 0; dayOffset <= 2 && chosenMs === null; dayOffset++) {
-    for (const slot of FIXED_SLOTS_IST) {
-      const baseMinutesIst = slot.hour * 60 + slot.minute;
-      const slotMinutesIst = baseMinutesIst + safeStagger;
-      // Convert IST wall-clock back to UTC epoch ms
-      const baseUtcMs = Date.UTC(year, month, day + dayOffset, 0, baseMinutesIst - IST_OFFSET_MINUTES, 0, 0);
+  for (let dayOffset = 0; dayOffset <= 3 && chosenMs === null; dayOffset++) {
+    const baseDayUtc = new Date(Date.UTC(anchorNy.year, anchorNy.month - 1, anchorNy.day + dayOffset, 12, 0, 0));
+    const y = baseDayUtc.getUTCFullYear();
+    const m = baseDayUtc.getUTCMonth() + 1;
+    const d = baseDayUtc.getUTCDate();
+    for (const slot of FIXED_SLOTS_NY) {
+      const baseUtcMs = zonedWallTimeToUtcMs(y, m, d, slot.hour, slot.minute, NY_TIMEZONE);
       const candidateUtcMs = baseUtcMs + safeStagger * 60 * 1000;
       const afterAnchor = candidateUtcMs > anchorMs;
       // Prevent re-using the same base slot window if an un-staggered upload already occupies it
       const afterLastBaseSlot = lastScheduledMs === null || baseUtcMs > lastScheduledMs;
       if (afterAnchor && afterLastBaseSlot) {
         chosenMs = candidateUtcMs;
-        const totalMinWrapped = ((slotMinutesIst % 1440) + 1440) % 1440;
-        const hh = String(Math.floor(totalMinWrapped / 60)).padStart(2, '0');
-        const mm = String(totalMinWrapped % 60).padStart(2, '0');
-        chosenSlotLabel = `${hh}:${mm}`;
+        const chosenNyParts = getTzParts(new Date(candidateUtcMs), NY_TIMEZONE);
+        chosenSlotLabel = `${String(chosenNyParts.hour).padStart(2, '0')}:${String(chosenNyParts.minute).padStart(2, '0')}`;
         break;
       }
     }
@@ -152,17 +216,17 @@ function computeNextFreeSlot({
 
   const scheduledDate = new Date(chosenMs);
   const isoString = scheduledDate.toISOString();
-  const chosenIst = new Date(chosenMs + IST_OFFSET_MINUTES * 60 * 1000);
-  const yyyy = chosenIst.getUTCFullYear();
-  const mm = String(chosenIst.getUTCMonth() + 1).padStart(2, '0');
-  const dd = String(chosenIst.getUTCDate()).padStart(2, '0');
+  const chosenNy = getTzParts(scheduledDate, NY_TIMEZONE);
+  const yyyy = chosenNy.year;
+  const mm = String(chosenNy.month).padStart(2, '0');
+  const dd = String(chosenNy.day).padStart(2, '0');
 
   return {
     channelKey,
     isoString,
     scheduledDate: `${yyyy}-${mm}-${dd}`,
     scheduledTime: chosenSlotLabel,
-    timezone: IST_TIMEZONE,
+    timezone: NY_TIMEZONE,
     istDisplay: formatIst(isoString),
     anchorIso: new Date(anchorMs).toISOString(),
     lastScheduledAt: normalizedLastScheduledAt,
@@ -382,9 +446,12 @@ function getAllChannelScheduleStates({ now = new Date() } = {}) {
 
 module.exports = {
   IST_TIMEZONE,
+  NY_TIMEZONE,
   IST_OFFSET_MINUTES,
   STAGGER_STEP_MINUTES,
   FIXED_SLOTS_IST,
+  FIXED_SLOTS_NY,
+  isBannedIndiaSlotUtc,
   ensureChannelScheduleState,
   computeNextFreeSlot,
   syncChannelLastScheduledFromYouTube,

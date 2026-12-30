@@ -103,9 +103,11 @@ export const TypographyStack: React.FC<TypographyStackProps> = ({
         if (j - i > 1) {
           const group = spans.slice(i, j);
           const groupStart =
-            group[0].highlightFrameOffset ??
-            group[0].sceneFrameOffset ??
-            beatStartFrame;
+            group[0].highlightFrameOffset !== undefined
+              ? beatStartFrame + group[0].highlightFrameOffset
+              : group[0].sceneFrameOffset !== undefined
+                ? beatStartFrame + group[0].sceneFrameOffset
+                : beatStartFrame;
           const groupProgress = EASE_OUT_QUART((frame - groupStart) / 10);
           const lastInGroup = group[group.length - 1];
           const groupFontSize = lastInGroup.size || 64;

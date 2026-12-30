@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import sys
 import requests
 
 from ..env_loader import has_env_key
@@ -59,9 +60,14 @@ class UnsplashSource(AssetSource):
                 timeout=12,
             )
             if resp.status_code != 200:
+                print(
+                    f"[unsplash] HTTP {resp.status_code} for query={query!r}: {resp.text[:200]}",
+                    file=sys.stderr,
+                )
                 return []
             data = resp.json()
-        except Exception:
+        except Exception as exc:
+            print(f"[unsplash] request failed for query={query!r}: {exc}", file=sys.stderr)
             return []
 
         candidates: list[AssetCandidate] = []

@@ -76,14 +76,11 @@ Use this skill whenever the user chooses **Long-Form (16:9 Widescreen)** or asks
    - Audit manifest (when `assetManifest.ts` is generated): `python3 scripts/audit_assets.py src/<topic>/assetManifest.ts` (must exit `0`).
 
 5. **Minimalist Hybrid Audio (`-13.5 LUFS`) & Remotion 16:9 Composition:**
-   - Build `scripts/build_<topic>_audio.py` using `scripts/audio_mixer.py` (`smart_mix_hybrid_longform`) and `scripts/essay_lofi_bed.py` (`build_lofi_chillhop_bed`):
+   - Build `scripts/build_<topic>_audio.py` using `scripts/audio_mixer.py` (`smart_mix_hybrid_longform` / `smart_mix_stems`):
      - Warm low-pass `68 BPM` Lo-Fi Rhodes bed entering smoothly at `0.80s`, RMS-calibrated (`+15–18 dB` Voice-to-Music), restrained tactile accents (`blip`/`pop`/`thock` at `-21 dBFS` on key reveals only), mastered to `-13.5 LUFS` / `-0.5 dBTP`.
-   - Build `src/<topic>/` using `src/kit/longform/hybrid/` (`HybridSceneContainer`, `HybridCenteredStage`, `HybridCutout`, `HybridMaskedCard`, `HybridEditorialStack`, `ArcSweep`, `GrowArrow`, `GhostedLayer`) with `constants.ts` exporting `SCENES` (including `chapterTitle` for `finalize_episode.py` & `metadata_generator.js`) and register in `src/Root.tsx` (`width={1920}`, `height={1080}`, `fps={60}`).
-   - Verify TypeScript & ESLint: `npm run lint` (exit `0`).
-   - Verify 16:9 Safe-Zone & Zero-Blank-Frame stills (and visually inspect rendered PNGs via `read_file`):
-     ```bash
-     python3 scripts/audit_longform_stills.py --composition <CompositionId> --frames <f0,f1,...>
-     ```
+   - Build `src/<topic>/` using `src/kit/longform/hybrid/` (`HybridSceneContainer`, `HybridCenteredStage`, `HybridCutout`, `HybridMaskedCard`, `HybridEditorialStack`, `ArcSweep`, `GrowArrow`, `GhostedLayer`) with `constants.ts` exporting `SCENES` (including `chapterTitle` for `metadata_generator.js`) and register in `src/Root.tsx` (`width={1920}`, `height={1080}`, `fps={60}`).
+   - Verify TypeScript: `npx tsc --noEmit` (exit `0`).
+   - Verify 16:9 Safe-Zone & Zero-Blank-Frame stills via `npx remotion still` and inspect rendered PNGs with `read_file`.
    - Render master video:
      ```bash
      npx remotion render <CompositionId> out/<topic>-master.mp4 --gl=angle
@@ -91,14 +88,6 @@ Use this skill whenever the user chooses **Long-Form (16:9 Widescreen)** or asks
 
 6. **10/10 `1280×720` High-CTR Thumbnail & Finalization (`longform-thumbnail-director`):**
    - Execute [`.agents/skills/longform-thumbnail-director/SKILL.md`](../longform-thumbnail-director/SKILL.md) using [`ThumbnailStage`](file:///home/phyroosh/anymyn4/src/kit/longform/ThumbnailStage.tsx) (studio portrait cutout + bold 3–5 word `monument` hook + two high-contrast real-cutout proof cards) and `npx remotion still <CompositionId>Thumb videos/<slug>/qc/thumbnail.png --gl=angle`.
-   - Validate, generate mobile preview, and register into Studio UI & SQLite:
-     ```bash
-     python3 scripts/audit_thumbnail.py videos/<slug>/qc/thumbnail.png --slug <slug> --register
-     ```
-   - Inspect both `videos/<slug>/qc/thumbnail.png` and `videos/<slug>/qc/thumbnail_mobile_preview.png` via `read_file`.
-   - Run finalization & visual QC:
-     ```bash
-     python3 scripts/finalize_episode.py --slug <slug> --topic <topic> --mp4 out/<topic>-master.mp4 --format longform
-     ```
-   - Inspect the 16:9 `videos/<slug>/qc/contact_sheet.png` visually via `read_file`, then re-run with `--certify-qc`.
+   - Inspect `videos/<slug>/qc/thumbnail.png` visually via `read_file` (`1280×720`, `< 2 MB`, 160px legibility).
+   - Follow Phase 14 in `video-series-director` to copy renders, verify `-13.5 LUFS`, build `videos/<slug>/qc/contact_sheet.png`, inspect visually, run `metadata_generator.js`, and update `series_cli.js`.
    - Append progress to `workdone.md` under `[Task #N]`.

@@ -764,8 +764,10 @@ function auditMetadataQuality(payload, options = {}) {
   if (/in this breakdown, we examine|most people struggle with this because/i.test(description)) {
     warnings.push('Description contains repetitive boilerplate phrasing.');
   }
-  if (!/\?/.test(description)) {
+  if (!payload?.engagementPrompt && !/\?/.test(description)) {
     warnings.push('Description lacks an engagement question to boost early comment velocity.');
+  } else if (payload?.engagementPrompt && !/\?/.test(String(payload.engagementPrompt))) {
+    warnings.push('engagementPrompt should end with a question mark to invite comments.');
   }
 
   const oversizeTags = tags.filter(t => String(t).length > MAX_TAG_CHARS);
@@ -1006,6 +1008,7 @@ function persistMetadataPayload(ctx, profile) {
     chapters,
     tags: profile.tags,
     category: channelCategory,
+    categoryId: channelCategory,
     language: effectiveLang,
     defaultLanguage: effectiveLang,
     defaultAudioLanguage: effectiveAudioLang,
@@ -1097,7 +1100,7 @@ function buildDeterministicProfile(ctx) {
 
   const isFinance = channelNiche === 'finance';
   const fallbackTags = channelDefaultTags.length > 0
-    ? (isLongform ? channelDefaultTags.filter(t => String(t).toLowerCase() !== 'shorts') : channelDefaultTags)
+    ? channelDefaultTags.filter(t => String(t).toLowerCase() !== 'shorts')
     : (isFinance
       ? ["personal finance", "financial literacy", "money management", "investing for beginners"]
       : [channelNiche.replace(/_/g, ' '), "psychology facts", "self improvement", "mental models"]);
@@ -1105,9 +1108,7 @@ function buildDeterministicProfile(ctx) {
   const rawHashtags = channelDefaultHashtags.length > 0
     ? channelDefaultHashtags
     : (isFinance ? ["#PersonalFinance", "#MoneyManagement", "#FinancialLiteracy"] : [`#${channelNiche.replace(/[^a-zA-Z0-9]/g, '') || 'Education'}`, channelTagHandle]);
-  const fallbackHashtags = (isLongform
-    ? rawHashtags.filter(h => String(h).toLowerCase() !== '#shorts')
-    : rawHashtags).slice(0, 4);
+  const fallbackHashtags = rawHashtags.filter(h => String(h).toLowerCase() !== '#shorts').slice(0, 4);
 
   const realSources = extractSourcesFromProject(projectDir, channelSourcesLabel);
 

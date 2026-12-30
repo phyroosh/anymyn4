@@ -475,13 +475,19 @@ async function syncPlaylists({ port = 4242, force = false, channelKey = null } =
   if (!oauth2Client) throw new Error('YouTube channel is not connected.');
 
   const youtube = google.youtube({ version: 'v3', auth: oauth2Client });
-  const plRes = await youtube.playlists.list({
-    part: ['snippet', 'contentDetails', 'status'],
-    mine: true,
-    maxResults: 50
-  });
+  const items = [];
+  let pageToken = null;
+  do {
+    const plRes = await youtube.playlists.list({
+      part: ['snippet', 'contentDetails', 'status'],
+      mine: true,
+      maxResults: 50,
+      ...(pageToken ? { pageToken } : {})
+    });
+    items.push(...(plRes.data.items || []));
+    pageToken = plRes.data.nextPageToken || null;
+  } while (pageToken);
 
-  const items = plRes.data.items || [];
   const syncedPlaylists = [];
 
   for (const item of items) {
@@ -549,6 +555,7 @@ async function createPlaylist({ title, description = '', privacyStatus = 'public
   const record = {
     playlist_id: item.id,
     channel_id: s.channelId,
+    channel_key: resolvedKey,
     title: s.title,
     description: s.description,
     privacy_status: res.data.status?.privacyStatus || 'public',
@@ -582,13 +589,19 @@ async function getPlaylistVideos({ playlistId, port = 4242, channelKey = null })
   if (!oauth2Client) throw new Error('YouTube channel is not connected.');
 
   const youtube = google.youtube({ version: 'v3', auth: oauth2Client });
-  const res = await youtube.playlistItems.list({
-    part: ['snippet', 'contentDetails', 'status'],
-    playlistId,
-    maxResults: 50
-  });
+  const items = [];
+  let pageToken = null;
+  do {
+    const res = await youtube.playlistItems.list({
+      part: ['snippet', 'contentDetails', 'status'],
+      playlistId,
+      maxResults: 50,
+      ...(pageToken ? { pageToken } : {})
+    });
+    items.push(...(res.data.items || []));
+    pageToken = res.data.nextPageToken || null;
+  } while (pageToken);
 
-  const items = res.data.items || [];
   YouTubePlaylistItems.clearPlaylist(playlistId);
 
   const playlistItems = [];
