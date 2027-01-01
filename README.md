@@ -157,7 +157,7 @@ python3 scripts/generate_gemini_tts.py --slug <video-slug> --channel <channel-ke
 ```
 - Reads voice, style, language, and temperature automatically from the channel profile.
 - Writes RIFF PCM WAV safely regardless of API response `mimeType` (`audio/wav`, `audio/L16`, `audio/mpeg`, `audio/ogg`).
-- Runs **natural dead-pause tightening** (`> 0.28s → 0.18s` breath) and a **gentle pitch-preserving `atempo` pace floor** (target **`205 WPM`**, capped at `1.22x`) for Shorts, plus a WPM sanity check (`155–245 WPM`) with one safe backup/restore retry.
+- Runs **natural dead-pause tightening** (`> 0.35s → 0.24s` breath) and a **gentle pitch-preserving `atempo` pace floor** (target **`185 WPM`**, capped at `1.15x`) for Shorts, plus a WPM sanity check (`150–225 WPM`) with one safe backup/restore retry.
 - Uses SHA-256 script fingerprinting for idempotent caching (pass `--force` to regenerate).
 
 ### 4. Extract Whisper 60 FPS word timing & `.srt` captions

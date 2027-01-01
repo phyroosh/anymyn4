@@ -36,15 +36,14 @@ DEFAULT_MODEL = "gemini-3.8-flash-tts"
 DEFAULT_VOICE = "en-us-koda"
 DEFAULT_VOICE_NAME = "Koda — Direct and helpful, Medium-low pitch"
 DEFAULT_STYLE = (
-    "Speak in an energetic, sharp, and conversational creator style—like a smart creator "
-    "talking directly to the viewer, not a slow commercial. Keep a fast, crisp, continuous "
-    "pace (~1.2x brisk Shorts speed) with almost zero pause between sentences. Roll straight "
-    "through periods and commas so the energy stays high, clear, and snappy for a short-form video."
+    "Speak in an energetic, clear, and conversational creator style—like a sharp creator "
+    "talking directly to the viewer, not a slow commercial and not rushing. Keep a crisp, "
+    "confident, upbeat pace with short, natural pauses between thoughts so every idea lands clearly."
 )
-DEFAULT_TARGET_WPM = 205.0
-DEFAULT_MAX_ATEMPO = 1.22
-DEFAULT_MAX_PAUSE_SEC = 0.28
-DEFAULT_KEEP_PAUSE_SEC = 0.18
+DEFAULT_TARGET_WPM = 185.0
+DEFAULT_MAX_ATEMPO = 1.15
+DEFAULT_MAX_PAUSE_SEC = 0.35
+DEFAULT_KEEP_PAUSE_SEC = 0.24
 DEFAULT_LANGUAGE = "en-US"
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 
@@ -872,8 +871,8 @@ def generate_for_project(args: argparse.Namespace) -> dict[str, Any]:
     wpm = raw_wpm
 
     # WPM sanity check & single retry for runaway sluggish/rushed takes (only on >=30 words)
-    low_wpm = 140.0 if is_longform else 155.0
-    high_wpm = 225.0 if is_longform else 245.0
+    low_wpm = 140.0 if is_longform else 150.0
+    high_wpm = 225.0 if is_longform else 225.0
     ideal_wpm = 175.0 if is_longform else (target_wpm or DEFAULT_TARGET_WPM)
     if word_count >= 30 and (wpm < low_wpm or wpm > high_wpm):
         retry_temp = 0.8 if temperature is None or temperature > 0.8 else temperature
