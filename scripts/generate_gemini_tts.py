@@ -35,7 +35,16 @@ DEFAULT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_MODEL = "gemini-3.8-flash-tts"
 DEFAULT_VOICE = "en-us-koda"
 DEFAULT_VOICE_NAME = "Koda — Direct and helpful, Medium-low pitch"
-DEFAULT_STYLE = "Speak in a warm, grounded, and conversational style—like a sharp creator talking directly to the viewer. Keep a brisk, tight, continuous pace with minimal pauses."
+DEFAULT_STYLE = (
+    "Speak in an energetic, sharp, and conversational creator style—like a smart creator "
+    "talking directly to the viewer, not a slow commercial. Keep a fast, crisp, continuous "
+    "pace (~1.2x brisk Shorts speed) with almost zero pause between sentences. Roll straight "
+    "through periods and commas so the energy stays high, clear, and snappy for a short-form video."
+)
+DEFAULT_TARGET_WPM = 205.0
+DEFAULT_MAX_ATEMPO = 1.22
+DEFAULT_MAX_PAUSE_SEC = 0.28
+DEFAULT_KEEP_PAUSE_SEC = 0.18
 DEFAULT_LANGUAGE = "en-US"
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 
@@ -269,12 +278,163 @@ def compute_fingerprint(
     style: str,
     language_code: str,
     temperature: float | None = None,
+    target_wpm: float | None = None,
 ) -> str:
     """Compute deterministic SHA-256 hash of script + TTS configuration."""
     norm = re.sub(r"\r\n", "\n", text.strip())
     temp_str = "" if temperature is None else f"{float(temperature):.3f}"
-    payload = "::".join([norm, model, voice, style, language_code, temp_str])
+    wpm_str = "" if target_wpm is None else f"{float(target_wpm):.1f}"
+    payload = "::".join([norm, model, voice, style, language_code, temp_str, wpm_str])
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()
+
+
+def tighten_dead_pauses_wav(
+    in_wav: Path,
+    out_wav: Path,
+    *,
+    noise_db: float = -38.0,
+    min_silence_sec: float = DEFAULT_MAX_PAUSE_SEC,
+    keep_pause_sec: float = DEFAULT_KEEP_PAUSE_SEC,
+    lead_cap_sec: float = 0.04,
+    tail_cap_sec: float = 0.12,
+    crossfade_ms: float = 10.0,
+) -> float:
+    """Shorten bloated dead pauses cleanly using silencedetect + sample-accurate PCM slicing.
+
+    Preserves soft consonants and natural micro-breaths without robotic chopping.
+    Returns total seconds removed.
+    """
+    proc = subprocess.run(
+        [
+            "ffmpeg", "-hide_banner", "-i", str(in_wav),
+            "-af", f"silencedetect=noise={noise_db:.0f}dB:d={min_silence_sec:.2f}",
+            "-f", "null", "-",
+        ],
+        capture_output=True,
+        text=True,
+    )
+    stderr = proc.stderr or ""
+    sil_ranges: list[tuple[float, float]] = []
+    cur_start: float | None = None
+    for line in stderr.splitlines():
+        m_s = re.search(r"silence_start:\s*([0-9.]+)", line)
+        if m_s:
+            cur_start = float(m_s.group(1))
+            continue
+        m_e = re.search(r"silence_end:\s*([0-9.]+)", line)
+        if m_e and cur_start is not None:
+            sil_ranges.append((cur_start, float(m_e.group(1))))
+            cur_start = None
+
+    with wave.open(str(in_wav), "rb") as wf:
+        params = wf.getparams()
+        nchannels, sampwidth, framerate, nframes = (
+            params.nchannels, params.sampwidth, params.framerate, wf.getnframes()
+        )
+        raw = wf.readframes(nframes)
+
+    total_sec = nframes / float(framerate)
+    if cur_start is not None and total_sec > cur_start:
+        sil_ranges.append((cur_start, total_sec))
+
+    if not sil_ranges or sampwidth != 2:
+        if in_wav != out_wav:
+            shutil.copy2(in_wav, out_wav)
+        return 0.0
+
+    import array
+    samples = array.array("h")
+    samples.frombytes(raw)
+    frame_size = nchannels
+    keep_segments: list[tuple[int, int]] = []
+    cursor_f = 0
+    removed_f = 0
+
+    for s_sec, e_sec in sil_ranges:
+        s_f = max(0, min(nframes, int(round(s_sec * framerate))))
+        e_f = max(s_f, min(nframes, int(round(e_sec * framerate))))
+        dur = (e_f - s_f) / float(framerate)
+        is_lead = s_f <= int(0.02 * framerate)
+        is_tail = e_f >= nframes - int(0.02 * framerate)
+
+        if is_lead:
+            keep_after = min(e_f - s_f, int(round(lead_cap_sec * framerate)))
+            if e_f - keep_after > cursor_f:
+                removed_f += (e_f - keep_after) - cursor_f
+                cursor_f = e_f - keep_after
+        elif is_tail:
+            keep_head = min(e_f - s_f, int(round(tail_cap_sec * framerate)))
+            end_f = min(nframes, s_f + keep_head)
+            if end_f > cursor_f:
+                keep_segments.append((cursor_f, end_f))
+            removed_f += max(0, nframes - end_f)
+            cursor_f = nframes
+        elif dur > keep_pause_sec + 0.04:
+            half_keep = int(round((keep_pause_sec * 0.5) * framerate))
+            seg_end = min(e_f, s_f + half_keep)
+            next_start = max(seg_end, e_f - half_keep)
+            if seg_end > cursor_f:
+                keep_segments.append((cursor_f, seg_end))
+            removed_f += max(0, next_start - seg_end)
+            cursor_f = next_start
+
+    if cursor_f < nframes:
+        keep_segments.append((cursor_f, nframes))
+
+    if removed_f <= int(0.05 * framerate) or not keep_segments:
+        if in_wav != out_wav:
+            shutil.copy2(in_wav, out_wav)
+        return 0.0
+
+    # Stitch segments with a gentle short linear fade at splice boundaries to avoid clicks
+    fade_f = max(4, min(int(round((crossfade_ms / 1000.0) * framerate)), int(0.02 * framerate)))
+    out_buf = array.array("h")
+    for idx, (a, b) in enumerate(keep_segments):
+        chunk = array.array("h", samples[a * frame_size : b * frame_size])
+        seg_frames = b - a
+        local_fade = min(fade_f, seg_frames // 4)
+        if local_fade > 0:
+            if idx > 0:
+                for i in range(local_fade):
+                    g = i / float(local_fade)
+                    for ch in range(frame_size):
+                        pos = i * frame_size + ch
+                        chunk[pos] = int(chunk[pos] * g)
+            if idx < len(keep_segments) - 1:
+                for i in range(local_fade):
+                    g = 1.0 - (i / float(local_fade))
+                    for ch in range(frame_size):
+                        pos = (seg_frames - local_fade + i) * frame_size + ch
+                        chunk[pos] = int(chunk[pos] * g)
+        out_buf.extend(chunk)
+
+    out_wav.parent.mkdir(parents=True, exist_ok=True)
+    with wave.open(str(out_wav), "wb") as wf:
+        wf.setnchannels(nchannels)
+        wf.setsampwidth(sampwidth)
+        wf.setframerate(framerate)
+        wf.writeframes(out_buf.tobytes())
+
+    return round(removed_f / float(framerate), 3)
+
+
+def apply_atempo_wav(in_wav: Path, out_wav: Path, tempo: float) -> None:
+    """Pitch-preserving time-stretch via ffmpeg atempo (clamped to valid 0.5-2.0 range)."""
+    t = max(0.5, min(2.0, float(tempo)))
+    with wave.open(str(in_wav), "rb") as wf:
+        sr = wf.getframerate()
+        ch = wf.getnchannels()
+    subprocess.run(
+        [
+            "ffmpeg", "-y", "-i", str(in_wav),
+            "-af", f"atempo={t:.4f}",
+            "-ar", str(sr), "-ac", str(ch), "-sample_fmt", "s16",
+            str(out_wav),
+        ],
+        check=True,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
 
 
 def probe_audio_stream(audio_path: Path) -> dict[str, Any]:
@@ -590,8 +750,13 @@ def generate_for_project(args: argparse.Namespace) -> dict[str, Any]:
     language_code = args.language or defaults["languageCode"]
     temperature = args.temperature if args.temperature is not None else defaults.get("temperature")
 
+    is_longform = getattr(args, "format", "short") == "longform"
+    no_tighten = bool(getattr(args, "no_tighten", False)) or is_longform
+    target_wpm = None if is_longform else float(getattr(args, "target_wpm", DEFAULT_TARGET_WPM) or DEFAULT_TARGET_WPM)
+    max_atempo = float(getattr(args, "max_atempo", DEFAULT_MAX_ATEMPO) or DEFAULT_MAX_ATEMPO)
+
     script_text, script_source = resolve_script_text(root, args.slug, args.script, args.text)
-    fingerprint = compute_fingerprint(script_text, model, voice, style, language_code, temperature)
+    fingerprint = compute_fingerprint(script_text, model, voice, style, language_code, temperature, target_wpm)
 
     if args.out:
         out_mp3 = Path(args.out)
@@ -702,10 +867,15 @@ def generate_for_project(args: argparse.Namespace) -> dict[str, Any]:
 
     word_count = len(script_text.split())
     mime_type, qc = _render_once(None)
-    wpm = (word_count / max(0.1, qc["duration"])) * 60.0
+    raw_duration = float(qc["duration"])
+    raw_wpm = (word_count / max(0.1, raw_duration)) * 60.0
+    wpm = raw_wpm
 
-    # WPM sanity check & single retry for runaway pacing / pause bloat (only on >=30 words)
-    if word_count >= 30 and (wpm < 140.0 or wpm > 225.0):
+    # WPM sanity check & single retry for runaway sluggish/rushed takes (only on >=30 words)
+    low_wpm = 140.0 if is_longform else 155.0
+    high_wpm = 225.0 if is_longform else 245.0
+    ideal_wpm = 175.0 if is_longform else (target_wpm or DEFAULT_TARGET_WPM)
+    if word_count >= 30 and (wpm < low_wpm or wpm > high_wpm):
         retry_temp = 0.8 if temperature is None or temperature > 0.8 else temperature
         print(
             f"[Gemini TTS WARN] Abnormal pacing detected ({wpm:.1f} WPM, {qc['duration']:.2f}s for {word_count} words); retrying once with temp={retry_temp}...",
@@ -719,17 +889,53 @@ def generate_for_project(args: argparse.Namespace) -> dict[str, Any]:
             try:
                 retry_mime, retry_qc = _render_once(retry_temp)
                 retry_wpm = (word_count / max(0.1, retry_qc["duration"])) * 60.0
-                if abs(retry_wpm - 180.0) < abs(wpm - 180.0):
+                if abs(retry_wpm - ideal_wpm) < abs(wpm - ideal_wpm):
                     mime_type, qc, wpm = retry_mime, retry_qc, retry_wpm
+                    raw_duration = float(qc["duration"])
+                    raw_wpm = wpm
                     print(f"[Gemini TTS] Retry improved pacing to {wpm:.1f} WPM ({qc['duration']:.2f}s).", file=sys.stderr)
                 else:
                     shutil.copy2(bak_wav, out_wav)
                     shutil.copy2(bak_mp3, out_mp3)
-                    print(f"[Gemini TTS WARN] Retry pacing ({retry_wpm:.1f} WPM) was not closer to 180 WPM; restored first output ({wpm:.1f} WPM).", file=sys.stderr)
+                    print(f"[Gemini TTS WARN] Retry pacing ({retry_wpm:.1f} WPM) was not closer to {ideal_wpm:.0f} WPM; restored first output ({wpm:.1f} WPM).", file=sys.stderr)
             except Exception as retry_exc:
                 shutil.copy2(bak_wav, out_wav)
                 shutil.copy2(bak_mp3, out_mp3)
                 print(f"[Gemini TTS WARN] Retry failed ({retry_exc}); restored first output ({wpm:.1f} WPM).", file=sys.stderr)
+
+    # Natural Shorts Pacing Polish:
+    #   1) Shorten bloated dead pauses (> 0.22s -> crisp 0.13s breath) without clipping words
+    #   2) Apply gentle pitch-preserving atempo (capped at max_atempo=1.22x) only if still below target WPM
+    silence_trimmed_sec = 0.0
+    atempo_applied = 1.0
+    if not no_tighten and out_wav.exists():
+        with tempfile.TemporaryDirectory(prefix="anymyn_pace_") as pace_dir:
+            tight_wav = Path(pace_dir) / "tight.wav"
+            try:
+                silence_trimmed_sec = tighten_dead_pauses_wav(out_wav, tight_wav)
+                if silence_trimmed_sec > 0.05 and tight_wav.exists():
+                    shutil.copy2(tight_wav, out_wav)
+            except Exception as tight_exc:
+                print(f"[Gemini TTS WARN] Pause tightening skipped ({tight_exc}).", file=sys.stderr)
+
+            tight_qc = probe_audio_stream(out_wav)
+            tight_wpm = (word_count / max(0.1, tight_qc["duration"])) * 60.0
+            if (
+                target_wpm is not None
+                and word_count >= 20
+                and tight_wpm < (target_wpm - 5.0)
+                and max_atempo > 1.0
+            ):
+                atempo_applied = round(min(max_atempo, max(1.0, target_wpm / tight_wpm)), 3)
+                if atempo_applied > 1.01:
+                    fast_wav = Path(pace_dir) / "fast.wav"
+                    apply_atempo_wav(out_wav, fast_wav, atempo_applied)
+                    shutil.copy2(fast_wav, out_wav)
+
+        if silence_trimmed_sec > 0.05 or atempo_applied > 1.01:
+            convert_wav_to_mp3(out_wav, out_mp3)
+            qc = probe_audio_stream(out_mp3)
+            wpm = (word_count / max(0.1, qc["duration"])) * 60.0
 
     metadata = {
         "projectSlug": args.slug,
@@ -749,6 +955,10 @@ def generate_for_project(args: argparse.Namespace) -> dict[str, Any]:
         "scriptFingerprint": fingerprint,
         "characterCount": len(script_text),
         "wordCount": word_count,
+        "rawDurationSec": round(raw_duration, 3),
+        "rawWpm": round(raw_wpm, 1),
+        "silenceTrimmedSec": round(silence_trimmed_sec, 3),
+        "atempoApplied": atempo_applied,
         "wpm": round(wpm, 1),
         "duration": qc["duration"],
         "durationSec": qc["duration"],
@@ -791,6 +1001,10 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--language", help=f"BCP-47 language code (default: {DEFAULT_LANGUAGE}).")
     parser.add_argument("--chunk-chars", type=int, default=1800, help="Max characters per TTS request for long-form chunking (default: 1800).")
     parser.add_argument("--api-key", help="Optional explicit Gemini API key.")
+    parser.add_argument("--format", choices=["short", "longform"], default="short", help="Video format (shorts enable automatic dead-pause tightening + gentle pace floor).")
+    parser.add_argument("--target-wpm", type=float, default=DEFAULT_TARGET_WPM, help=f"Target Shorts WPM floor (default: {DEFAULT_TARGET_WPM:.0f}).")
+    parser.add_argument("--max-atempo", type=float, default=DEFAULT_MAX_ATEMPO, help=f"Max pitch-preserving ffmpeg atempo multiplier (default: {DEFAULT_MAX_ATEMPO:.2f}x).")
+    parser.add_argument("--no-tighten", action="store_true", help="Disable automatic dead-pause tightening and atempo pace floor.")
     parser.add_argument("--force", action="store_true", help="Force regeneration even if fingerprint matches.")
     parser.add_argument("--json", action="store_true", help="Print structured JSON result.")
     return parser

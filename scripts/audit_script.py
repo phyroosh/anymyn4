@@ -658,7 +658,7 @@ def audit_spoken_text(
 
     # 11. Series duration / word-budget check (Short format) + estimated duration @ 175 WPM
     slug_l = (source_slug or "").lower()
-    estimated_duration_sec = round((word_count / 175.0) * 60.0, 1) if word_count else 0.0
+    estimated_duration_sec = round((word_count / 205.0) * 60.0, 1) if word_count else 0.0
     if format_kind == "short" and word_count > 0:
         if "20-sec-" in slug_l or slug_l.startswith("20-sec"):
             if word_count > 75:
